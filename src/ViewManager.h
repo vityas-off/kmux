@@ -615,6 +615,9 @@ private:
         QDateTime rateLimitResetsAt;
         // Identifies the latest usage limit request, so older answers are ignored.
         quint64 usageLimitRequest = 0;
+        // Claude Code's hook ended the turn while background tasks run, so
+        // its root record that still reports working does not count as work.
+        bool turnEnded = false;
     };
     QHash<Session *, ProgramSessionStatus> _programSessionStatuses;
     quint64 _usageLimitRequestSerial = 0;

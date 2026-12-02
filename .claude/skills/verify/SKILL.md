@@ -110,8 +110,8 @@ to be temporary along with the Claude home:
 1. `cmake --build build --target kmux-agent-hooks`
 2. `t=$(mktemp -d)`, then
    `XDG_DATA_HOME=$t/data build/bin/kmux-agent-hooks --claude-home $t/claude-home install claude`.
-3. Run the same command with `status`. It should report 2 hook groups (Stop
-   and StopFailure) with executable scripts. Inspect
+3. Run the same command with `status`. It should report 3 hook groups (Stop,
+   StopFailure, and UserPromptSubmit) with executable scripts. Inspect
    `$t/claude-home/settings.json`.
 4. Run each generated script with representative hook JSON on stdin. Outside
    Kmux, without the `KMUX_DBUS_*` variables, it must print `{}` and exit 0.

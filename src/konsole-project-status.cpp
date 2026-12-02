@@ -28,6 +28,8 @@ namespace
 constexpr qint64 ClaudeTranscriptTailBytes = 1024 * 1024;
 constexpr auto ClaudeAgentName = "claude";
 constexpr auto RateLimitedStatus = "rateLimited";
+constexpr auto IdleStatus = "idle";
+constexpr auto RunningStatus = "running";
 
 QJsonObject hookPayload()
 {
@@ -83,6 +85,21 @@ bool hasClaudeUsageLimitWrapUp(const QJsonObject &payload)
         }
     }
     return false;
+}
+
+// Whether a Claude Code Stop hook ends a turn of the main conversation while
+// background tasks that it started, such as shells or agents, still run.
+// Claude Code then keeps reporting its OSC 7501 root record as working.
+bool hasClaudeBackgroundTasks(const QJsonObject &payload)
+{
+    if (!payload.value(QStringLiteral("agent_id")).toString().trimmed().isEmpty()) {
+        return false;
+    }
+    const QJsonArray tasks = payload.value(QStringLiteral("background_tasks")).toArray();
+    return std::any_of(tasks.cbegin(), tasks.cend(), [](const QJsonValue &task) {
+        const QString status = task.toObject().value(QStringLiteral("status")).toString();
+        return status.isEmpty() || status == QLatin1String("running");
+    });
 }
 
 // Agent hooks must never fail: a failing hook can stop the agent's action.
@@ -160,12 +177,15 @@ int main(int argc, char **argv)
                                               QStringLiteral("Report a Claude Code Stop hook that ends a turn at a usage limit."));
     const QCommandLineOption claudeStopFailureOption(QStringLiteral("claude-stop-failure"),
                                                      QStringLiteral("Report a Claude Code StopFailure hook caused by a rate limit."));
+    const QCommandLineOption claudeUserPromptSubmitOption(QStringLiteral("claude-user-prompt-submit"),
+                                                          QStringLiteral("Report a Claude Code UserPromptSubmit hook that starts a turn."));
     parser.addOption(hookModeOption);
     parser.addOption(processOption);
     parser.addOption(agentOption);
     parser.addOption(eventOption);
     parser.addOption(claudeStopOption);
     parser.addOption(claudeStopFailureOption);
+    parser.addOption(claudeUserPromptSubmitOption);
     parser.addPositionalArgument(QStringLiteral("status"), QStringLiteral("Project status: running, idle, needsInput, rateLimited, unknown, or none."));
 
     // Hooks that earlier Kmux versions installed may still pass options that
@@ -191,19 +211,30 @@ int main(int argc, char **argv)
     QString status;
     QJsonObject payload;
     if (hookMode) {
-        // Agents report their own state with OSC 7501. A hook reports only a
-        // stop at a usage limit, which Claude Code reports as an ordinary result.
+        // Agents report their own state with OSC 7501. Hooks report what the
+        // protocol cannot express: a stop at a usage limit, which Claude Code
+        // reports as an ordinary result, and the end of a turn that leaves
+        // background tasks running, which it reports as ongoing work.
         const bool claudeStop = parser.isSet(claudeStopOption);
         const bool claudeStopFailure = parser.isSet(claudeStopFailureOption);
-        if (claudeStop || claudeStopFailure) {
+        const bool claudeUserPromptSubmit = parser.isSet(claudeUserPromptSubmitOption);
+        if (claudeStop || claudeStopFailure || claudeUserPromptSubmit) {
             payload = hookPayload();
         }
         const bool rateLimited =
             (claudeStopFailure && payload.value(QStringLiteral("error")).toString().compare(QLatin1String("rate_limit"), Qt::CaseInsensitive) == 0)
             || (claudeStop && hasClaudeUsageLimitWrapUp(payload));
-        status = rateLimited ? QString::fromLatin1(RateLimitedStatus) : QStringLiteral("none");
+        if (rateLimited) {
+            status = QString::fromLatin1(RateLimitedStatus);
+        } else if (claudeStop && hasClaudeBackgroundTasks(payload)) {
+            status = QString::fromLatin1(IdleStatus);
+        } else if (claudeUserPromptSubmit) {
+            status = QString::fromLatin1(RunningStatus);
+        } else {
+            status = QStringLiteral("none");
+        }
         appendHookTrace(QStringLiteral("received"), agent, event, status, objectPath, payload);
-        if (!rateLimited) {
+        if (status == QLatin1String("none")) {
             appendHookTrace(QStringLiteral("ignored"), agent, event, status, objectPath, payload);
             return finishForHook(hookMode, 0);
         }

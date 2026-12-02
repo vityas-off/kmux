@@ -45,6 +45,7 @@ private Q_SLOTS:
     void testProgramStatusOfTaskAfterProgramRecordEnds();
     void testProgramStatusBeneathRootRecordOfAnotherApp();
     void testAgentHooksOnlyReportClaudeRateLimit();
+    void testClaudeTurnEndedWithBackgroundTasks();
     void testProgramStatusClearsWhenProgramReturnsToShell();
     void testCodexUsageLimitShowsUntilReset();
     void testUnseenResultSurvivesBackgroundWork();

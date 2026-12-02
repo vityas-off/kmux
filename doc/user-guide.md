@@ -103,15 +103,34 @@ withdrawing its status, for example after a crash, Kmux removes the status once
 the shell returns to the foreground or prints a new prompt. Agent statuses also
 have some [known limitations](#known-limitations).
 
+When a turn of Claude Code ends while background shells or agents that it
+started still run, Claude Code keeps reporting itself as working until its next
+turn. Its [hooks](#claude-code-hooks) tell Kmux when such a turn ends and when
+the next one starts, so the project shows `idle` and is marked as having a new
+result.
+
 ### Usage Limits
 
 Agents report a stop at a usage limit like any other end of work, so Kmux
 learns about the limit in other ways. The clock remains until the agent starts
 new work or exits, or, for Codex, until the limit resets.
 
-Claude Code tells Kmux about it through two of its hooks, `Stop` and
-`StopFailure`. Inside Kmux terminals, the `claude` command runs through a Kmux
-helper. The helper installs or repairs these hooks in
+Claude Code tells Kmux about it through its hooks; see
+[Claude Code Hooks](#claude-code-hooks).
+
+For Codex, after a failed turn Kmux asks the Codex in that terminal for the
+usage limits of its signed-in account. Codex keeps working on credits after its
+included usage runs out, and Kmux then shows no clock. When Codex has stopped,
+the project tooltip shows when the limit resets. At that time the clock gives
+way to the idle status and the project is marked, because Codex can work again.
+
+### Claude Code Hooks
+
+Kmux uses three Claude Code hooks for what OSC 7501 cannot express: `Stop` and
+`StopFailure` report a stop at a usage limit, and `Stop` with
+`UserPromptSubmit` tell when a turn ends with background tasks running and when
+the next turn starts. Inside Kmux terminals, the `claude` command runs through a
+Kmux helper. The helper installs or repairs these hooks in
 `~/.claude/settings.json`, then starts Claude Code from the rest of `PATH`. Set
 `KMUX_CLAUDE_HOOKS_DISABLED=1` to start Claude Code without updating the hooks.
 The hooks can also be managed explicitly:
@@ -121,12 +140,6 @@ kmux-agent-hooks install claude
 kmux-agent-hooks status claude
 kmux-agent-hooks uninstall claude
 ```
-
-For Codex, after a failed turn Kmux asks the Codex in that terminal for the
-usage limits of its signed-in account. Codex keeps working on credits after its
-included usage runs out, and Kmux then shows no clock. When Codex has stopped,
-the project tooltip shows when the limit resets. At that time the clock gives
-way to the idle status and the project is marked, because Codex can work again.
 
 ### OpenCode
 
@@ -248,8 +261,11 @@ or show a status, notification, or new tab in the wrong project.
   statuses apart, at the cost of OpenCode's tab strip.
 - Codex usage limits are read only from a Codex that runs on the same Linux
   machine as Kmux, not over SSH.
-- Claude Code usage limits, `kmux-project-status`, and sleep inhibition require
-  a build with DBus support.
+- Claude Code usage limits, the end of a Claude Code turn with background
+  tasks, `kmux-project-status`, and sleep inhibition require a build with DBus
+  support. Without the hooks, for example with `KMUX_CLAUDE_HOOKS_DISABLED=1`,
+  a Claude Code turn that leaves background tasks running shows `run` until the
+  next turn ends.
 - The embeddable terminal part, `kmuxpart`, provides plain terminals without
   the project rail. Applications such as Dolphin and Kate continue to embed
   Konsole's own part.

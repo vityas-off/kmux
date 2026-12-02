@@ -50,10 +50,13 @@ struct HookEvent {
 };
 
 // Claude Code reports its running state with OSC 7501 itself. Its hooks tell
-// Kmux only about a stop at a usage limit, which the protocol reports as an
-// ordinary result: a graceful stop ends with Stop, a failed request with
-// StopFailure.
+// Kmux only what the protocol cannot express. A stop at a usage limit looks
+// like an ordinary result: a graceful stop ends with Stop, a failed request
+// with StopFailure. A turn that ends while background tasks run still looks
+// like work: Stop ends such a turn and UserPromptSubmit starts the next one,
+// including the turn that Claude Code starts itself when a task finishes.
 const QList<HookEvent> ClaudeHookEvents = {
+    {QStringLiteral("UserPromptSubmit"), QStringLiteral("user_prompt_submit"), QStringLiteral("--claude-user-prompt-submit"), 5, QString()},
     {QStringLiteral("Stop"), QStringLiteral("stop"), QStringLiteral("--claude-stop"), 5, QString()},
     {QStringLiteral("StopFailure"), QStringLiteral("stop_failure"), QStringLiteral("--claude-stop-failure"), 5, QString()},
 };

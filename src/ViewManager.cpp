@@ -158,7 +158,15 @@ bool isProgramOwnRecord(const ProgramStatusRecords &programStatus, const Program
     return record.id.isEmpty() || !programStatus.record({}).has_value() || programStatus.app(record.id) != programStatus.app({});
 }
 
-ProjectWorkspaceContainer::ProjectStatus projectStatusFromProgramStatus(const ProgramStatusRecords &programStatus)
+// Whether the root record keeps reporting the work of a turn that a hook has
+// ended. Claude Code reports its root as working for as long as background
+// tasks that a turn started still run, while it waits for the user.
+bool isRootWorkOfEndedTurn(const ProgramStatusRecords &programStatus, const ProgramStatusRecord &record, bool turnEnded)
+{
+    return turnEnded && record.id.isEmpty() && programStatus.app({}) == QLatin1String(ClaudeProgramStatusApp);
+}
+
+ProjectWorkspaceContainer::ProjectStatus projectStatusFromProgramStatus(const ProgramStatusRecords &programStatus, bool turnEnded)
 {
     const auto records = programStatus.records();
     // A blocked program waits for the user even when it does not say why, but
@@ -171,8 +179,8 @@ ProjectWorkspaceContainer::ProjectStatus projectStatusFromProgramStatus(const Pr
     }
 
     // Only the program's own work counts as running, not the tasks it started.
-    const bool works = std::any_of(records.cbegin(), records.cend(), [&programStatus](const ProgramStatusRecord &record) {
-        return record.state == ProgramState::Working && isProgramOwnRecord(programStatus, record);
+    const bool works = std::any_of(records.cbegin(), records.cend(), [&programStatus, turnEnded](const ProgramStatusRecord &record) {
+        return record.state == ProgramState::Working && isProgramOwnRecord(programStatus, record) && !isRootWorkOfEndedTurn(programStatus, record, turnEnded);
     });
     if (works) {
         return ProjectWorkspaceContainer::ProjectStatus::Running;
@@ -3220,15 +3228,47 @@ void ViewManager::handleSessionProjectStatusChanged(const QString &status, qlong
 
     // Agents report their own state with OSC 7501. Their hooks report only
     // what that protocol cannot express: Claude Code reports a stop at a usage
-    // limit as an ordinary error or result.
+    // limit as an ordinary error or result, and the end of a turn that leaves
+    // background tasks running as ongoing work.
     const auto programStatus = _programSessionStatuses.find(session);
-    if (reportedStatus != ProjectWorkspaceContainer::ProjectStatus::RateLimited
-        || agent.trimmed().compare(QLatin1String(ClaudeAgentName), Qt::CaseInsensitive) != 0 || programStatus == _programSessionStatuses.end()
-        || session->emulation()->programStatus().app({}) != QLatin1String(ClaudeProgramStatusApp)) {
+    const ProgramStatusRecords &records = session->emulation()->programStatus();
+    if (agent.trimmed().compare(QLatin1String(ClaudeAgentName), Qt::CaseInsensitive) != 0 || programStatus == _programSessionStatuses.end()
+        || records.app({}) != QLatin1String(ClaudeProgramStatusApp)) {
         return;
     }
-    programStatus->rateLimited = true;
-    sessionStatusChanged(session, previousStatus, false);
+
+    switch (reportedStatus) {
+    case ProjectWorkspaceContainer::ProjectStatus::RateLimited:
+        programStatus->rateLimited = true;
+        sessionStatusChanged(session, previousStatus, false);
+        return;
+    case ProjectWorkspaceContainer::ProjectStatus::Idle: {
+        // The turn ended with background tasks running. A root that already
+        // reports the end of the turn needs nothing more.
+        const auto root = records.record({});
+        if (programStatus->turnEnded || !root.has_value() || root->state != ProgramState::Working) {
+            return;
+        }
+        programStatus->turnEnded = true;
+        programStatus->status = projectStatusFromProgramStatus(records, true);
+        // The end of a turn is a result that the user has not seen yet.
+        sessionStatusChanged(session, previousStatus, !isActive(programStatus->status));
+        return;
+    }
+    case ProjectWorkspaceContainer::ProjectStatus::Running:
+        if (!programStatus->turnEnded) {
+            return;
+        }
+        programStatus->turnEnded = false;
+        programStatus->status = projectStatusFromProgramStatus(records, false);
+        programStatus->rateLimited = false;
+        programStatus->rateLimitResetsAt = {};
+        programStatus->usageLimitRequest = 0;
+        sessionStatusChanged(session, previousStatus, false);
+        return;
+    default:
+        return;
+    }
 }
 
 void ViewManager::handleSessionProgramStatusChanged()
@@ -3240,8 +3280,15 @@ void ViewManager::handleSessionProgramStatusChanged()
 
     const auto previousStatus = sessionStatus(session);
     const ProgramStatusRecords &records = session->emulation()->programStatus();
-    const auto status = projectStatusFromProgramStatus(records);
-    qCInfo(KonsoleProgramStatusDebug) << "Program status of session" << session->sessionId() << "status" << status << "records" << records.records();
+    // A turn that a hook ended lasts while the root reports work or waits for
+    // the user. Any other root state ends it without the hook of the next turn.
+    const auto existingStatus = _programSessionStatuses.constFind(session);
+    const auto root = records.record({});
+    const bool turnEnded = existingStatus != _programSessionStatuses.cend() && existingStatus->turnEnded && root.has_value()
+        && (root->state == ProgramState::Working || root->state == ProgramState::Blocked);
+    const auto status = projectStatusFromProgramStatus(records, turnEnded);
+    qCInfo(KonsoleProgramStatusDebug) << "Program status of session" << session->sessionId() << "status" << status << "turn ended" << turnEnded << "records"
+                                      << records.records();
     if (status == ProjectWorkspaceContainer::ProjectStatus::None) {
         _programSessionStatuses.remove(session);
         sessionStatusChanged(session, previousStatus, false);
@@ -3272,12 +3319,12 @@ void ViewManager::handleSessionProgramStatusChanged()
         programStatus.usageLimitRequest = 0;
     }
     programStatus.status = status;
+    programStatus.turnEnded = turnEnded;
     programStatus.recordStates = recordStates;
     if (session->isRunning() && session->isForegroundProcessActive()) {
         programStatus.reportedFromForeground = true;
     }
     sessionStatusChanged(session, previousStatus, hasNewResult);
-    const auto root = records.record({});
     if (hasNewResult && root.has_value() && root->state == ProgramState::Error && records.app({}) == QLatin1String(CodexProgramStatusApp)) {
         checkCodexUsageLimit(session);
     }

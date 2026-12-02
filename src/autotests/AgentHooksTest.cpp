@@ -36,6 +36,8 @@ private Q_SLOTS:
     void testClaudeUsageLimitWrapUp();
     void testClaudeStopFailureReportsRateLimit_data();
     void testClaudeStopFailureReportsRateLimit();
+    void testClaudeTurnHooksReportBackgroundTasks_data();
+    void testClaudeTurnHooksReportBackgroundTasks();
     void testHookHelperIgnoresEarlierHookArguments();
     void testCodexUninstallRemovesEarlierHooks();
     void testCodexInstallIsRejected();
@@ -164,7 +166,7 @@ void AgentHooksTest::testClaudeHooksReplaceEarlierHooks()
     QVERIFY2(result.exitCode == 0, result.error.constData());
     QJsonObject settings = readJsonFile(settingsPath);
     QJsonObject hooks = settings.value(QStringLiteral("hooks")).toObject();
-    QCOMPARE(hooks.keys(), (QStringList{QStringLiteral("Stop"), QStringLiteral("StopFailure")}));
+    QCOMPARE(hooks.keys(), (QStringList{QStringLiteral("Stop"), QStringLiteral("StopFailure"), QStringLiteral("UserPromptSubmit")}));
     const QString stopCommand = hooks.value(QStringLiteral("Stop"))
                                     .toArray()
                                     .first()
@@ -189,7 +191,8 @@ void AgentHooksTest::testClaudeHooksReplaceEarlierHooks()
     result = runProcess(QStringLiteral(KMUX_AGENT_HOOKS_EXECUTABLE), install, environment);
     QVERIFY2(result.exitCode == 0, result.error.constData());
     hooks = readJsonFile(settingsPath).value(QStringLiteral("hooks")).toObject();
-    QCOMPARE(hooks.keys(), (QStringList{QStringLiteral("PreToolUse"), QStringLiteral("Stop"), QStringLiteral("StopFailure")}));
+    QCOMPARE(hooks.keys(),
+             (QStringList{QStringLiteral("PreToolUse"), QStringLiteral("Stop"), QStringLiteral("StopFailure"), QStringLiteral("UserPromptSubmit")}));
     QCOMPARE(hooks.value(QStringLiteral("PreToolUse")).toArray(), QJsonArray{userGroup});
     QCOMPARE(hooks.value(QStringLiteral("Stop")).toArray().size(), 1);
     QVERIFY(!QFileInfo::exists(earlierScript));
@@ -228,6 +231,55 @@ void AgentHooksTest::testClaudeStopFailureReportsRateLimit()
                                              QStringLiteral("--claude-stop-failure")},
                                             environment,
                                             payload);
+    QCOMPARE(result.exitCode, 0);
+    QCOMPARE(result.output.trimmed(), QByteArrayLiteral("{}"));
+    QCOMPARE(firstTraceRecord(tracePath).value(QStringLiteral("status")).toString(), expectedStatus);
+}
+
+void AgentHooksTest::testClaudeTurnHooksReportBackgroundTasks_data()
+{
+    QTest::addColumn<QString>("helperOption");
+    QTest::addColumn<QJsonObject>("payload");
+    QTest::addColumn<QString>("expectedStatus");
+
+    const auto task = [](const QString &status) {
+        return QJsonObject{{QStringLiteral("id"), QStringLiteral("b1")},
+                           {QStringLiteral("type"), QStringLiteral("shell")},
+                           {QStringLiteral("status"), status},
+                           {QStringLiteral("command"), QStringLiteral("sleep 25")}};
+    };
+    const QString stop = QStringLiteral("--claude-stop");
+    QTest::newRow("stop with a running shell") << stop << QJsonObject{{QStringLiteral("background_tasks"), QJsonArray{task(QStringLiteral("running"))}}}
+                                               << QStringLiteral("idle");
+    QTest::newRow("stop without tasks") << stop << QJsonObject{{QStringLiteral("background_tasks"), QJsonArray{}}} << QStringLiteral("none");
+    QTest::newRow("stop with finished tasks") << stop << QJsonObject{{QStringLiteral("background_tasks"), QJsonArray{task(QStringLiteral("completed"))}}}
+                                              << QStringLiteral("none");
+    QTest::newRow("stop of a subagent") << stop
+                                        << QJsonObject{{QStringLiteral("agent_id"), QStringLiteral("agent-1")},
+                                                       {QStringLiteral("background_tasks"), QJsonArray{task(QStringLiteral("running"))}}}
+                                        << QStringLiteral("none");
+    QTest::newRow("prompt") << QStringLiteral("--claude-user-prompt-submit") << QJsonObject{{QStringLiteral("prompt"), QStringLiteral("OK")}}
+                            << QStringLiteral("running");
+}
+
+void AgentHooksTest::testClaudeTurnHooksReportBackgroundTasks()
+{
+    QFETCH(QString, helperOption);
+    QFETCH(QJsonObject, payload);
+    QFETCH(QString, expectedStatus);
+
+    QTemporaryDir temporaryDir;
+    QVERIFY(temporaryDir.isValid());
+    const QString tracePath = temporaryDir.filePath(QStringLiteral("trace.jsonl"));
+    QProcessEnvironment environment = QProcessEnvironment::systemEnvironment();
+    environment.insert(QStringLiteral("KMUX_AGENT_HOOK_LOG"), tracePath);
+    environment.remove(QStringLiteral("KMUX_DBUS_SERVICE"));
+    environment.remove(QStringLiteral("KMUX_DBUS_SESSION"));
+
+    const ProcessResult result = runProcess(QStringLiteral(KMUX_PROJECT_STATUS_EXECUTABLE),
+                                            {QStringLiteral("--hook-output"), QStringLiteral("--agent"), QStringLiteral("claude"), helperOption},
+                                            environment,
+                                            QJsonDocument(payload).toJson(QJsonDocument::Compact));
     QCOMPARE(result.exitCode, 0);
     QCOMPARE(result.output.trimmed(), QByteArrayLiteral("{}"));
     QCOMPARE(firstTraceRecord(tracePath).value(QStringLiteral("status")).toString(), expectedStatus);
@@ -829,7 +881,7 @@ void AgentHooksTest::testHomeScopedScripts_data()
     QTest::addColumn<QString>("settingsFile");
     QTest::addColumn<int>("handlerCount");
 
-    QTest::newRow("claude") << QStringLiteral("claude") << QStringLiteral("--claude-home") << QStringLiteral("settings.json") << 2;
+    QTest::newRow("claude") << QStringLiteral("claude") << QStringLiteral("--claude-home") << QStringLiteral("settings.json") << 3;
 }
 
 void AgentHooksTest::testHomeScopedScripts()
@@ -938,7 +990,7 @@ void AgentHooksTest::testHookCommandsQuoteScriptPaths_data()
     QTest::addColumn<QString>("settingsFile");
     QTest::addColumn<int>("handlerCount");
 
-    QTest::newRow("claude") << QStringLiteral("claude") << QStringLiteral("--claude-home") << QStringLiteral("settings.json") << 2;
+    QTest::newRow("claude") << QStringLiteral("claude") << QStringLiteral("--claude-home") << QStringLiteral("settings.json") << 3;
 }
 
 void AgentHooksTest::testHookCommandsQuoteScriptPaths()
@@ -1035,7 +1087,7 @@ void AgentHooksTest::testReinstallReplacesUnquotedHookCommands_data()
     const QStringList dataDirectories = {QStringLiteral("data home"), QStringLiteral("data home's"), QStringLiteral("data 'quoted' home")};
     for (const QString &dataDirectory : dataDirectories) {
         QTest::addRow("claude, %s", qPrintable(dataDirectory))
-            << QStringLiteral("claude") << QStringLiteral("--claude-home") << QStringLiteral("settings.json") << 2 << dataDirectory;
+            << QStringLiteral("claude") << QStringLiteral("--claude-home") << QStringLiteral("settings.json") << 3 << dataDirectory;
     }
 }
 

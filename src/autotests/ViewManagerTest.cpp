@@ -2827,6 +2827,97 @@ void ViewManagerTest::testAgentHooksOnlyReportClaudeRateLimit()
     QCOMPARE(workspaces->projectStatus(project), ProjectWorkspaceContainer::ProjectStatus::NeedsInput);
 }
 
+void ViewManagerTest::testClaudeTurnEndedWithBackgroundTasks()
+{
+    auto mw = MainWindow();
+    auto *viewManager = mw.viewManager();
+    auto *workspaces = viewManager->_workspaceContainer.data();
+    QVERIFY(workspaces != nullptr);
+
+    mw.newTab();
+    auto *firstProject = viewManager->activeContainer();
+    QVERIFY(firstProject != nullptr);
+    Session *session = firstProject->activeViewSplitter()->activeTerminalDisplay()->sessionController()->session();
+    QVERIFY(session != nullptr);
+
+    viewManager->createProject();
+    auto *secondProject = viewManager->activeContainer();
+    QVERIFY(secondProject != nullptr);
+    QVERIFY(secondProject != firstProject);
+    const auto acknowledgeFirstProject = [workspaces, firstProject, secondProject]() {
+        workspaces->activateProject(firstProject);
+        workspaces->activateProject(secondProject);
+    };
+    const auto endTurn = [session]() {
+        session->setProjectStatusForAgent(QStringLiteral("idle"), QStringLiteral("claude"));
+    };
+    const auto startTurn = [session]() {
+        session->setProjectStatusForAgent(QStringLiteral("running"), QStringLiteral("claude"));
+    };
+
+    // Claude Code 2.1.332 keeps its root working when a turn ends with a
+    // background shell, and its Stop hook may arrive before that report.
+    receiveProgramStatus(session, "state=working:app=claude-code");
+    receiveProgramStatus(session, "state=working:app=claude-code:id=b1:title=U2xlZXA=");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Running);
+    endTurn();
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+    QVERIFY(workspaces->projectHasActivity(firstProject));
+    receiveProgramStatus(session, "state=working:app=claude-code:msg=MSBzaGVsbCBzdGlsbCBydW5uaW5n");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+    acknowledgeFirstProject();
+
+    // When the shell finishes, Claude Code starts a turn of its own. Its root
+    // report may arrive before the hook of the new turn.
+    receiveProgramStatus(session, "state=working:app=claude-code");
+    receiveProgramStatus(session, "state=clear:id=b1");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+    startTurn();
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Running);
+    QVERIFY(!workspaces->projectHasActivity(firstProject));
+    receiveProgramStatus(session, "state=done:app=claude-code");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+    QVERIFY(workspaces->projectHasActivity(firstProject));
+    acknowledgeFirstProject();
+
+    // A hook that arrives after the root reported the end of the turn changes
+    // nothing, so the next turn is running without its own hook.
+    endTurn();
+    receiveProgramStatus(session, "state=working:app=claude-code");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Running);
+
+    // A question during an ended turn still waits for the user, and the wait
+    // resuming afterwards is not a new turn.
+    endTurn();
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+    receiveProgramStatus(session, "state=blocked:app=claude-code:kind=permission");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::NeedsInput);
+    receiveProgramStatus(session, "state=working:app=claude-code");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+
+    // Without the hook of the next turn, a root that reports the end of a
+    // turn ends the wait as well.
+    receiveProgramStatus(session, "state=done:app=claude-code");
+    receiveProgramStatus(session, "state=working:app=claude-code");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Running);
+
+    // A new turn also clears a usage limit received while the root keeps
+    // reporting the background work of an ended turn.
+    endTurn();
+    session->setProjectStatusForAgent(QStringLiteral("rateLimited"), QStringLiteral("claude"));
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::RateLimited);
+    startTurn();
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Running);
+    receiveProgramStatus(session, "state=done:app=claude-code");
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Idle);
+
+    // Other agents' hooks do not end a turn.
+    receiveProgramStatus(session, "state=working:app=codex");
+    endTurn();
+    session->setProjectStatusForAgent(QStringLiteral("idle"), QStringLiteral("codex"));
+    QCOMPARE(workspaces->projectStatus(firstProject), ProjectWorkspaceContainer::ProjectStatus::Running);
+}
+
 void ViewManagerTest::testProgramStatusClearsWhenProgramReturnsToShell()
 {
 #ifndef Q_OS_UNIX
