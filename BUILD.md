@@ -70,9 +70,14 @@ Build options:
 ## Test
 
 ```sh
-QT_QPA_PLATFORM=offscreen dbus-run-session -- \
-    ctest --test-dir build --output-on-failure
+tools/run-tests.sh --test-dir build --output-on-failure
 ```
+
+The script runs CTest with the `offscreen` platform on a private session bus
+and in a private `XDG_RUNTIME_DIR`. Do not run the tests on your desktop's bus
+or runtime directory: they would meet the running Kmux, and the desktop
+portals they activate would take down the document portal mount that Flatpak
+applications need to start.
 
 Run the suite serially: `TerminalInterfaceTest` can time out when CTest runs
 tests in parallel with `-j`.

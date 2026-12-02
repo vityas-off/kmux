@@ -273,8 +273,8 @@ larger platform matrix can follow before beta.
 `.github/workflows/ci.yml` runs in an `archlinux:latest` container and calls
 `tools/ci/linux-build.sh`, which can also be run locally from the source root.
 The script configures a clean Release build with testing, DBus, X11, and libssh
-enabled. It runs CTest serially under `dbus-run-session` with the `offscreen`
-platform and installs into a `DESTDIR` stage. It then checks the expected
+enabled. It runs CTest serially through `tools/run-tests.sh`, on a private session bus
+and runtime directory with the `offscreen` platform, and installs into a `DESTDIR` stage. It then checks the expected
 installed paths and the absence of Konsole-named paths, validates the desktop
 file, and fails on any AppStream issue, including pedantic hints. Finally it
 checks that the newest AppStream release matches `kmux --version`.

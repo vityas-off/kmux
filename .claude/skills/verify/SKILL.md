@@ -28,11 +28,17 @@ a display, so they cover most logic changes:
 | Project icons | `ProjectIconTest`, `ProjectIconDialogTest` |
 
 ```sh
-ctest --test-dir build -R 'ViewManagerTest|ProgramStatusTest' --output-on-failure
+tools/run-tests.sh --test-dir build -R 'ViewManagerTest|ProgramStatusTest' --output-on-failure
 ```
 
 Before a commit, run the whole suite as well (about 15 seconds):
-`ctest --test-dir build --output-on-failure -j4`.
+`tools/run-tests.sh --test-dir build --output-on-failure -j4`.
+
+Always run the tests through `tools/run-tests.sh`, never bare `ctest`: it
+gives them a private session bus and `XDG_RUNTIME_DIR`. On the user's bus the
+tests meet the running Kmux, and portals activated in the user's runtime
+directory take down the user's document portal mount, after which no Flatpak
+application starts.
 
 ## UI and runtime behavior: nested KWin
 

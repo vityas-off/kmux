@@ -8,8 +8,9 @@ Usage:
                  [--command SHELL_COMMAND | --report SECONDS:PAYLOAD ...]
                  [--shot NAME:SECONDS ...] [--duration SECONDS]
 
-Kmux gets temporary XDG directories under WORK_DIR, so the user's settings,
-workspace state, and running Kmux stay untouched. The script runs
+Kmux gets temporary XDG directories under WORK_DIR and the session its own
+XDG_RUNTIME_DIR, so the user's settings, workspace state, running Kmux, and
+desktop portals stay untouched. The script runs
 --command in the first terminal through D-Bus, saves each --shot as
 WORK_DIR/NAME.png that many seconds after the command, and writes the Kmux
 debug log, including every derived program status, to WORK_DIR/kmux.log.
@@ -23,8 +24,10 @@ blocked records. End a --command that reports such states with `cat` too.
 import argparse
 import os
 import shlex
+import shutil
 import subprocess
 import sys
+import tempfile
 import time
 
 SCRIPT = os.path.abspath(__file__)
@@ -81,10 +84,26 @@ def run_outside(options):
     # Without the outer display variables, helpers that D-Bus starts on the
     # test bus, such as ksecretd, cannot show dialogs on the user's desktop.
     environment = {key: value for key, value in os.environ.items() if key not in ('WAYLAND_DISPLAY', 'DISPLAY')}
+    # The test bus activates its own xdg-desktop-portal and, through it, its
+    # own xdg-document-portal, which mounts its FUSE file system at
+    # $XDG_RUNTIME_DIR/doc. With the user's runtime directory that mount
+    # lands on /run/user/UID/doc, and when the test bus goes away the user's
+    # mount is gone too: every later `flatpak run` then fails with
+    # "bwrap: Can't find source path .../doc/by-app/...". A private runtime
+    # directory keeps the nested session's portals, sockets and pipes off the
+    # user's. It is created under /tmp, not WORK_DIR, because a Wayland socket
+    # path must stay under 108 bytes.
+    runtime_dir = tempfile.mkdtemp(prefix='kmux-verify-')
+    environment['XDG_RUNTIME_DIR'] = runtime_dir
     kwin = ['dbus-run-session', '--', 'kwin_wayland', '--virtual', '--no-lockscreen', '--width', '1400', '--height', '900',
             '--socket', f'kmux-verify-{os.getpid()}', '--exit-with-session', session]
-    with open(os.path.join(work_dir, 'kwin.log'), 'w') as log:
-        result = subprocess.run(kwin, env=environment, stdout=log, stderr=subprocess.STDOUT, timeout=600)
+    try:
+        with open(os.path.join(work_dir, 'kwin.log'), 'w') as log:
+            result = subprocess.run(kwin, env=environment, stdout=log, stderr=subprocess.STDOUT, timeout=600)
+    finally:
+        # Never recurse into a FUSE mount a portal may have left behind.
+        if not os.path.ismount(os.path.join(runtime_dir, 'doc')):
+            shutil.rmtree(runtime_dir, ignore_errors=True)
     with open(os.path.join(work_dir, 'session.log')) as log:
         sys.stdout.write(log.read())
     return result.returncode

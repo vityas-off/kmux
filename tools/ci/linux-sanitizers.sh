@@ -44,5 +44,4 @@ section "Test"
 # upstream test fixture never frees its temporary directory.
 ASAN_OPTIONS=detect_leaks=0 \
 UBSAN_OPTIONS=halt_on_error=1:print_stacktrace=1 \
-QT_QPA_PLATFORM=offscreen dbus-run-session -- \
-    ctest --test-dir "$build_dir" --output-on-failure --timeout 600
+"$source_dir/tools/run-tests.sh" --test-dir "$build_dir" --output-on-failure --timeout 600

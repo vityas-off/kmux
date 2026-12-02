@@ -74,8 +74,12 @@ Use the narrowest useful verification for the change. Typical commands are:
 
 ```sh
 cmake --build build
-ctest --test-dir build --output-on-failure
+tools/run-tests.sh --test-dir build --output-on-failure
 ```
+
+Run the tests through `tools/run-tests.sh`, not bare `ctest`: it gives them a
+private session bus and `XDG_RUNTIME_DIR`, so they neither meet the user's
+running Kmux nor take down the user's Flatpak document portal mount.
 
 If the local build directory uses a different name, adapt the path rather than
 creating unrelated build metadata in the source tree.

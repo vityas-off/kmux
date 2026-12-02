@@ -93,7 +93,19 @@ def main():
 # Starts a separate Kmux instance with the demo workspace.
 # A private session bus keeps it apart from a running Kmux; the demo state
 # directory keeps the real workspace state untouched.
+# The private bus activates its own desktop portals, so it gets a private
+# runtime directory too: a document portal started in the user's one takes
+# the user's FUSE mount at $XDG_RUNTIME_DIR/doc with it when the bus goes
+# away, after which no Flatpak application starts. The Wayland socket stays
+# in the user's runtime directory, so name it by its full path.
 demo_root=$(cd "$(dirname "$0")" && pwd)
+case ${{WAYLAND_DISPLAY:-}} in
+    ''|/*) ;;
+    *) export WAYLAND_DISPLAY="${{XDG_RUNTIME_DIR:-/run/user/$(id -u)}}/$WAYLAND_DISPLAY" ;;
+esac
+runtime_dir=$(mktemp -d "${{TMPDIR:-/tmp}}/kmux-demo-XXXXXX")
+trap 'mountpoint -q "$runtime_dir/doc" || rm -rf "$runtime_dir"' EXIT
+export XDG_RUNTIME_DIR="$runtime_dir"
 cp "$demo_root/.kmuxstaterc.template" "$demo_root/.kmux-state/kmuxstaterc"
 export XDG_CONFIG_HOME="{REAL_HOME}/.config"
 export XDG_DATA_HOME="{REAL_HOME}/.local/share"
@@ -101,7 +113,7 @@ export XDG_CACHE_HOME="{REAL_HOME}/.cache"
 export XDG_STATE_HOME="$demo_root/.kmux-state"
 export HOME="$demo_root"
 cd "$HOME"
-exec dbus-run-session -- "{KMUX_BIN_DIR}/kmux" "$@"
+dbus-run-session -- "{KMUX_BIN_DIR}/kmux" "$@"
 """)
     launcher.chmod(0o755)
     print(f"Demo created in {DEMO_ROOT}\nStart it with: {launcher}")

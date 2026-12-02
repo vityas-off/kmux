@@ -51,8 +51,7 @@ cmake --build "$build_dir"
 
 section "Test"
 # Widget tests need a platform plugin, and session/agent tests need a session bus.
-QT_QPA_PLATFORM=offscreen dbus-run-session -- \
-    ctest --test-dir "$build_dir" --output-on-failure --timeout 300
+"$source_dir/tools/run-tests.sh" --test-dir "$build_dir" --output-on-failure --timeout 300
 
 section "Staged installation"
 DESTDIR="$stage_dir" cmake --install "$build_dir"
