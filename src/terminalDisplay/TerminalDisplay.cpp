@@ -1761,7 +1761,7 @@ void TerminalDisplay::mouseReleaseEvent(QMouseEvent *ev)
     }
 }
 
-QPair<int, int> TerminalDisplay::getCharacterPosition(const QPoint &widgetPoint, bool edge) const
+std::pair<int, int> TerminalDisplay::getCharacterPosition(const QPoint &widgetPoint, bool edge) const
 {
     // the column value returned can be equal to _usedColumns (when edge == true),
     // which is the position just after the last character displayed in a line.
@@ -1788,7 +1788,7 @@ QPair<int, int> TerminalDisplay::getCharacterPosition(const QPoint &widgetPoint,
         column = line2log[vis2line[column]];
     }
 
-    return qMakePair(line, column);
+    return std::make_pair(line, column);
 }
 
 void TerminalDisplay::setExpandedMode(bool expand)
@@ -1938,8 +1938,7 @@ void TerminalDisplay::wheelEvent(QWheelEvent *ev)
             // of mouse wheel rotation.  Mouse wheels typically move in steps of 15 degrees,
             // giving a scroll of 3 lines
 
-            const int lines =
-                _scrollWheelState.consumeSteps(static_cast<int>(_terminalFont->fontHeight() * qApp->devicePixelRatio()), ScrollState::degreesToAngle(5));
+            const int lines = _scrollWheelState.consumeSteps(_terminalFont->fontHeight(), ScrollState::degreesToAngle(5));
             const int keyCode = lines > 0 ? Qt::Key_Up : Qt::Key_Down;
             QKeyEvent keyEvent(QEvent::KeyPress, keyCode, Qt::NoModifier);
 

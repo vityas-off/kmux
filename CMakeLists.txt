@@ -18,7 +18,7 @@ endif()
 # Version of the upstream Konsole base with which shell integrations and
 # terminal clients can expect compatibility. Update this when rebasing onto a
 # newer upstream release; it is intentionally independent of KMUX_VERSION.
-set(KONSOLE_COMPAT_VERSION "26.11.70")
+set(KONSOLE_COMPAT_VERSION "27.03.70")
 
 # Do not increase these requirements without a merge-request or/and
 # approval from maintainer(s).
@@ -27,8 +27,8 @@ set(KONSOLE_COMPAT_VERSION "26.11.70")
 # Keep this conservative so the fork remains easy to build on stable distributions.
 cmake_minimum_required(VERSION 3.16 FATAL_ERROR)
 
-set(QT_MIN_VERSION "6.5.0")
-set(KF6_DEP_VERSION "6.6.0")
+set(QT_MIN_VERSION "6.6.0")
+set(KF6_DEP_VERSION "6.12.0")
 
 project(kmux VERSION ${KMUX_VERSION})
 

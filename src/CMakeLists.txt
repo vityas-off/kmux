@@ -375,16 +375,15 @@ add_custom_target(kmux_git_revision_header
 )
 set_source_files_properties("${KMUX_GIT_REVISION_HEADER}" PROPERTIES GENERATED TRUE)
 
-# Sets the icon on Windows and OSX
-ecm_add_app_icon(ICONS_SOURCES ICONS ${KMUX_ICON_SVG} ${PLATFORM_ICONS_SRCS})
-
 add_executable(kmux
     LocalActivationServer.cpp
     main.cpp
-    ${ICONS_SOURCES}
     "${KMUX_GIT_REVISION_HEADER}"
 )
 add_dependencies(kmux kmux_git_revision_header)
+
+# Sets the icon on Windows and OSX
+ecm_add_app_icon(kmux ICONS ${KMUX_ICON_SVG} ${PLATFORM_ICONS_SRCS})
 
 target_link_libraries(kmux
     konsoleprivate

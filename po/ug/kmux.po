@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: konsole\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-13 00:49+0000\n"
-"PO-Revision-Date: 2026-09-23 06:56+0900\n"
+"POT-Creation-Date: 2026-11-21 01:15+0000\n"
+"PO-Revision-Date: 2026-11-02 10:21-0500\n"
 "Last-Translator: Abduqadir Abliz <sahranbay@gmail.com>\n"
 "Language-Team: Uyghur <kde-i18n-doc@kde.org>\n"
 "Language: ug\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -146,7 +146,7 @@ msgid ""
 "(by default) is pressed"
 msgstr ""
 "Konsole نى ئارقا سۇپىدا باشلايدۇ ۋە Ctrl+Shift+F12 (كۆڭۈلدىكى قىممىتى) "
-"كۇنۇپكىسى بېسىلسا ئالدى سۇپىغا ئېلىپ كېلىدۇ"
+"كۇنۇپكىسى بېسىلسا ئالدى سۇپىغا ئېلىپ كېلىدۇ."
 
 #: Application.cpp:65
 #, kde-format
@@ -229,6 +229,8 @@ msgid ""
 "Command to execute. This option will catch all following arguments, so use "
 "it as the last option."
 msgstr ""
+"ئىجرا قىلىدىغان بۇيرۇق. بۇ تاللانما تۆۋەندىكى بارلىق ئەركىن ئۆزگەرگۈچىگە "
+"ئېرىشىدۇ، شۇڭا ئەڭ ئاخىرقى تاللانما سۈپىتىدە ئىشلىتىلىدۇ."
 
 #: Application.cpp:81
 #, kde-format
@@ -237,6 +239,8 @@ msgid ""
 "Force re-using the existing instance even if it breaks functionality, e. g. "
 "--new-tab. Mostly for debugging."
 msgstr ""
+"بەزى ئىقتىدارنى بۇزغان تەقدىردىمۇ مەۋجۇت مىسالنى مەجبۇرىي قايتا ئىشلىتىدۇ. "
+"مەسىلەن، «--new-tab». ئاساسلىقى سازلاشقا ئىشلىتىلىدۇ."
 
 #: Application.cpp:88
 #, kde-format
@@ -260,7 +264,7 @@ msgstr "%2 دىكى %1"
 #, kde-format
 msgctxt "@item:inmenu The host the user is connected to via ssh"
 msgid "%1"
-msgstr ""
+msgstr "%1"
 
 #: colorscheme/ColorScheme.cpp:125
 msgctxt "@item:intable palette"
@@ -510,6 +514,10 @@ msgid ""
 "settings.\n"
 "To see any effect, set colors with saturation value greater than 0."
 msgstr ""
+"كۆڭۈلدىكى ئەھۋالدا ئالدى كۆرۈنۈش ۋە تەگلىكنىڭ رەڭ تۈسى ۋە تويۇنۇشچانلىق "
+"قىممىتى ئىختىيارىيلاشتۇرۇلىدۇ. بەزى رەڭ لايىھەسى پەرقلىق ئىختىيارىيلەشتۇرۇش "
+"تەڭشىكىنى ئىشلىتىشى مۇمكىن.\n"
+"ئۈنۈمىنى كۆرۈشتە، رەڭنىڭ تويۇنۇشچانلىقىنى 0 دىن چوڭ قىممەتكە تەڭشەڭ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, randomizedBackgroundCheck)
 #: colorscheme/ColorSchemeEditor.ui:53
@@ -564,7 +572,7 @@ msgstr "تەگلىك سۈرىتى تاللىنىدۇ"
 #. i18n: ectx: property (text), widget (QToolButton, dirSelectButton)
 #. i18n: ectx: property (text), widget (QToolButton, btnFindSshKey)
 #: colorscheme/ColorSchemeEditor.ui:154 plugins/SSHManager/sshwidget.ui:155
-#: widgets/EditProfileGeneralPage.ui:186
+#: widgets/EditProfileGeneralPage.ui:150
 #, kde-format
 msgid "..."
 msgstr "…"
@@ -662,7 +670,7 @@ msgstr "ئۈستى"
 #: colorscheme/ColorSchemeViewDelegate.cpp:52
 #, kde-format
 msgid "AaZz09..."
-msgstr ""
+msgstr "AaZz09..."
 
 #: containers/ContainerList.cpp:78
 #, kde-format
@@ -691,7 +699,7 @@ msgstr "كاپسۇل"
 #: containers/KapsuleDetector.cpp:61 containers/KapsuleDetector.cpp:64
 #, kde-format
 msgid "Kapsule Container"
-msgstr ""
+msgstr "Kapsule يۈكدان"
 
 #: containers/KapsuleDetector.cpp:99
 #, kde-format
@@ -731,7 +739,7 @@ msgstr "ھەممىنى تاللىما"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Color"
-msgstr ""
+msgstr "رەڭ كۆچۈر"
 
 #: filterHotSpots/ColorFilterHotSpot.cpp:148
 #, kde-format
@@ -801,6 +809,10 @@ msgid ""
 "equal width (monospace). Any non monospaced font may cause display issues. "
 "This should not be necessary except in rare cases."
 msgstr ""
+"ماھىيىتىدىن ئېيتقاندا، تېرمىنال پىروگراممىسىغا لازىملىق خەت نۇسخىسى تەڭ "
+"كەڭلىكتە بولىدۇ. تەڭ كەڭلىكتە بولمىغان  ھەر قانداق خەت نۇسخىسى كۆرسىتىش "
+"مەسىلىسى پەيدا قىلىشى مۇمكىن. ئىنتايىن ئاز ئۇچرايدىغان ئەھۋالنى ھېسابقا "
+"ئالمىغاندا بۇنىڭ زۆرۈرىيىتى يوق."
 
 #: HistorySizeDialog.cpp:25
 #, kde-format
@@ -848,7 +860,7 @@ msgstr "بوش چۈشەندۈرۈش بىلەن كۇنۇپكا باغلىنىش �
 #. i18n: ectx: property (text), widget (QPushButton, addEntryButton)
 #. i18n: ectx: property (text), widget (QPushButton, btnAdd)
 #: KeyBindingEditor.ui:65 plugins/QuickCommands/qcwidget.ui:246
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:341
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:344
 #: plugins/SSHManager/sshwidget.ui:310
 #, kde-format
 msgid "Add"
@@ -871,7 +883,8 @@ msgid "Test Area"
 msgstr "سىناق رايونى"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: KeyBindingEditor.ui:115
+#. i18n: ectx: property (text), widget (QLabel, inputLabel)
+#: KeyBindingEditor.ui:115 widgets/EditProfileGeneralPage.ui:482
 #, kde-format
 msgid "Input:"
 msgstr "كىرگۈزۈش:"
@@ -886,7 +899,7 @@ msgstr "چىقىرىش:"
 #, kde-format
 msgctxt "@title"
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 #: main.cpp:175
 #, kde-format
@@ -898,13 +911,13 @@ msgstr "تېرمىنال تەقلىدلىگۈچ"
 #, kde-format
 msgctxt "@info:credit"
 msgid "© 1997–%1, The Konsole Developers"
-msgstr ""
+msgstr "© 1997–%1, Konsole ئىجادكارلىرى"
 
 #: main.cpp:353
 #, kde-format
 msgctxt "@info:credit"
 msgid "Kurt Hindenburg"
-msgstr ""
+msgstr "Kurt Hindenburg"
 
 #: main.cpp:355
 #, kde-format
@@ -916,7 +929,7 @@ msgstr "ئادەتتىكى ئاسرىغۇچى، كەمتۈك تۈزىتىش ۋە
 #, kde-format
 msgctxt "@info:credit"
 msgid "Robert Knight"
-msgstr ""
+msgstr "Robert Knight"
 
 #: main.cpp:359
 #, kde-format
@@ -928,7 +941,7 @@ msgstr "ئالدىنقى ئاسرىغۇچى، KDE4 كە يۆتكىگۈچى"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Lars Doelle"
-msgstr ""
+msgstr "Lars Doelle"
 
 #: main.cpp:361
 #, kde-format
@@ -940,7 +953,7 @@ msgstr "ئەسلى يازغۇچى"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Ahmad Samir"
-msgstr ""
+msgstr "Ahmad Samir"
 
 #: main.cpp:363 main.cpp:366 main.cpp:369 main.cpp:372
 #, kde-format
@@ -952,25 +965,25 @@ msgstr "مۇھىم قايتا قۇرۇش، كەمتۈك تۈزىتىش ۋە مۇ
 #, kde-format
 msgctxt "@info:credit"
 msgid "Carlos Alves"
-msgstr ""
+msgstr "Carlos Alves"
 
 #: main.cpp:368
 #, kde-format
 msgctxt "@info:credit"
 msgid "Tomaz Canabrava"
-msgstr ""
+msgstr "Tomaz Canabrava"
 
 #: main.cpp:371
 #, kde-format
 msgctxt "@info:credit"
 msgid "Gustavo Carneiro"
-msgstr ""
+msgstr "Gustavo Carneiro"
 
 #: main.cpp:374
 #, kde-format
 msgctxt "@info:credit"
 msgid "Edwin Pujols"
-msgstr ""
+msgstr "Edwin Pujols"
 
 #: main.cpp:375 main.cpp:378 main.cpp:380 main.cpp:385 main.cpp:387
 #: main.cpp:388 main.cpp:389
@@ -983,19 +996,19 @@ msgstr "كەمتۈك تۈزىتىش ۋە ئادەتتىكى ياخشىلاش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Martin T. H. Sandsmark"
-msgstr ""
+msgstr "Martin T. H. Sandsmark"
 
 #: main.cpp:380
 #, kde-format
 msgctxt "@info:credit"
 msgid "Nate Graham"
-msgstr ""
+msgstr "Nate Graham"
 
 #: main.cpp:381
 #, kde-format
 msgctxt "@info:credit"
 msgid "Mariusz Glebocki"
-msgstr ""
+msgstr "Mariusz Glebocki"
 
 #: main.cpp:382
 #, kde-format
@@ -1007,31 +1020,31 @@ msgstr "كەمتۈك تۈزىتىش ۋە مۇھىم ياخشىلاش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Thomas Surrel"
-msgstr ""
+msgstr "Thomas Surrel"
 
 #: main.cpp:387
 #, kde-format
 msgctxt "@info:credit"
 msgid "Jekyll Wu"
-msgstr ""
+msgstr "Jekyll Wu"
 
 #: main.cpp:388
 #, kde-format
 msgctxt "@info:credit"
 msgid "Waldo Bastian"
-msgstr ""
+msgstr "Waldo Bastian"
 
 #: main.cpp:389
 #, kde-format
 msgctxt "@info:credit"
 msgid "Stephan Binner"
-msgstr ""
+msgstr "Stephan Binner"
 
 #: main.cpp:390
 #, kde-format
 msgctxt "@info:credit"
 msgid "Thomas Dreibholz"
-msgstr ""
+msgstr "Thomas Dreibholz"
 
 #: main.cpp:390
 #, kde-format
@@ -1043,7 +1056,7 @@ msgstr "ئادەتتىكى ياخشىلاش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Chris Machemer"
-msgstr ""
+msgstr "Chris Machemer"
 
 #: main.cpp:391 main.cpp:392 main.cpp:419 main.cpp:420 main.cpp:421
 #: main.cpp:422
@@ -1056,13 +1069,13 @@ msgstr "كەمتۈك تۈزىتىش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Francesco Cecconi"
-msgstr ""
+msgstr "Francesco Cecconi"
 
 #: main.cpp:393
 #, kde-format
 msgctxt "@info:credit"
 msgid "Stephan Kulow"
-msgstr ""
+msgstr "Stephan Kulow"
 
 #: main.cpp:393
 #, kde-format
@@ -1074,7 +1087,7 @@ msgstr "Solaris قوللاش ۋە تارىخ"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Alexander Neundorf"
-msgstr ""
+msgstr "Alexander Neundorf"
 
 #: main.cpp:395
 #, kde-format
@@ -1086,7 +1099,7 @@ msgstr "كەمتۈك تۈزىتىش ۋە باشلىنىش تېزلىكىنى ي�
 #, kde-format
 msgctxt "@info:credit"
 msgid "Peter Silva"
-msgstr ""
+msgstr "Peter Silva"
 
 #: main.cpp:397
 #, kde-format
@@ -1098,7 +1111,7 @@ msgstr "ياخشىلىنىشلارنى خاتىرىلەش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Lotzi Boloni"
-msgstr ""
+msgstr "Lotzi Boloni"
 
 #: main.cpp:400
 #, kde-format
@@ -1114,7 +1127,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:credit"
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: main.cpp:405
 #, kde-format
@@ -1130,7 +1143,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:credit"
 msgid "Antonio Larrosa"
-msgstr ""
+msgstr "Antonio Larrosa"
 
 #: main.cpp:408
 #, kde-format
@@ -1142,7 +1155,7 @@ msgstr "كۆرۈنۈش ئۈنۈمى"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Matthias Ettrich"
-msgstr ""
+msgstr "Matthias Ettrich"
 
 #: main.cpp:411
 #, kde-format
@@ -1158,7 +1171,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:credit"
 msgid "Warwick Allison"
-msgstr ""
+msgstr "Warwick Allison"
 
 #: main.cpp:415
 #, kde-format
@@ -1170,7 +1183,7 @@ msgstr "لايىھە ۋە تېكىست تاللاشنى ياخشىلاش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Dan Pilone"
-msgstr ""
+msgstr "Dan Pilone"
 
 #: main.cpp:417
 #, kde-format
@@ -1182,7 +1195,7 @@ msgstr "SGI غا يۆتكەش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Kevin Street"
-msgstr ""
+msgstr "Kevin Street"
 
 #: main.cpp:418
 #, kde-format
@@ -1194,25 +1207,25 @@ msgstr "FreeBSD غا يۆتكەش"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Sven Fischer"
-msgstr ""
+msgstr "Sven Fischer"
 
 #: main.cpp:420
 #, kde-format
 msgctxt "@info:credit"
 msgid "Dale M. Flaven"
-msgstr ""
+msgstr "Dale M. Flaven"
 
 #: main.cpp:421
 #, kde-format
 msgctxt "@info:credit"
 msgid "Martin Jones"
-msgstr ""
+msgstr "Martin Jones"
 
 #: main.cpp:422
 #, kde-format
 msgctxt "@info:credit"
 msgid "Lars Knoll"
-msgstr ""
+msgstr "Lars Knoll"
 
 #: main.cpp:423
 #, kde-format
@@ -1279,69 +1292,69 @@ msgctxt "@action:inmenu"
 msgid "Load Tab Layout..."
 msgstr "بەتكۈچ جايلاشتۇرۇشنى يۈكلە…"
 
-#: MainWindow.cpp:876 MainWindow.cpp:893
+#: MainWindow.cpp:879 MainWindow.cpp:896
 #, kde-format
 msgctxt "@info"
 msgid "There is a process running in this window. Do you still want to quit?"
 msgid_plural ""
 "There are %1 processes running in this window. Do you still want to quit?"
-msgstr[0] ""
+msgstr[0] "بۇ كۆزنەكتە ئىجرا قىلىنىۋاتقان %1 جەريان بار. يەنىلا چېكىنەمسىز؟"
 
-#: MainWindow.cpp:882 MainWindow.cpp:899 MainWindow.cpp:913
+#: MainWindow.cpp:885 MainWindow.cpp:902 MainWindow.cpp:916
 #, kde-format
 msgctxt "@title"
 msgid "Confirm Close"
 msgstr "يېپىشنى جەزملە"
 
-#: MainWindow.cpp:883 MainWindow.cpp:900 MainWindow.cpp:914
+#: MainWindow.cpp:886 MainWindow.cpp:903 MainWindow.cpp:917
 #, kde-format
 msgctxt "@action:button"
 msgid "Close &Window"
 msgstr "كۆزنەك ياپ(&W)"
 
-#: MainWindow.cpp:901 MainWindow.cpp:915
+#: MainWindow.cpp:904 MainWindow.cpp:918
 #, kde-format
 msgctxt "@action:button"
 msgid "Close Current &Tab"
 msgstr "نۆۋەتتىكى بەتكۈچنى ياپ(&T)"
 
-#: MainWindow.cpp:910
+#: MainWindow.cpp:913
 #, kde-format
 msgctxt "@info"
 msgid "There are %1 open terminals in this window. Do you still want to quit?"
-msgstr ""
+msgstr "بۇ كۆزنەكتە %1 ئوچۇق تېرمىنال بار. يەنىلا چېكىنەمسىز؟"
 
-#: MainWindow.cpp:1064 Part.cpp:317
+#: MainWindow.cpp:1067 Part.cpp:317
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "Profiles"
 msgstr "سەپلىمە ھۆججەت"
 
-#: MainWindow.cpp:1082
+#: MainWindow.cpp:1085
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "General"
 msgstr "ئادەتتىكى"
 
-#: MainWindow.cpp:1094
+#: MainWindow.cpp:1097
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "Memory"
 msgstr "ئەسلەك"
 
-#: MainWindow.cpp:1100
+#: MainWindow.cpp:1103
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "Tab Bar / Splitters"
 msgstr "بەتكۈچ بالداق/بۆلگۈچ"
 
-#: MainWindow.cpp:1105
+#: MainWindow.cpp:1108
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "Temporary Files"
 msgstr "ۋاقىتلىق ھۆججەت"
 
-#: MainWindow.cpp:1110
+#: MainWindow.cpp:1113
 #, kde-format
 msgctxt "@title Preferences page name"
 msgid "Thumbnails"
@@ -1431,7 +1444,7 @@ msgstr "ساقلا"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnUpdate)
 #: plugins/QuickCommands/qcwidget.ui:266
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:272
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:273
 #, kde-format
 msgid "Update"
 msgstr "يېڭىلا"
@@ -1457,6 +1470,8 @@ msgstr "تېز زىيارەتنى كۆرسەت"
 #, kde-format
 msgid "No quick commands found. You can add one on Plugins -> Quick Commands"
 msgstr ""
+"ھېچقانداق تېز بۇيرۇق تېپىلمىدى. قىستۇرما -› تېز بۇيرۇق ئارقىلىق بىرنى "
+"قوشالايسىز"
 
 #: plugins/QuickCommands/quickcommandsplugin.cpp:124
 #, kde-format
@@ -1501,9 +1516,11 @@ msgid ""
 "You are about to delete the group %1,\n"
 " with multiple configurations, are you sure?"
 msgstr ""
+"%1 گۇرۇپپىنى ئۆچۈرمەكچى بولۇۋاتىسىز،\n"
+"كۆپ سەپلىمىسى بار، راست ئۆچۈرەمسىز؟"
 
 #: plugins/QuickCommands/quickcommandswidget.cpp:243
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:222
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:223
 #, kde-format
 msgid "You are about to delete %1, are you sure?"
 msgstr "%1 نى ئۆچۈرمەكچى بولۇۋاتىسىز، راست ئۆچۈرەمسىز؟"
@@ -1556,16 +1573,16 @@ msgid "%1 is a folder for SSH entries"
 msgstr "%1 غا SSH سەپلىمە تۈرلىرى ساقلىنىدىغان قىسقۇچ"
 
 #: plugins/SSHManager/sshmanagermodel.cpp:78
-#: plugins/SSHManager/sshmanagermodel.cpp:321
-#: plugins/SSHManager/sshmanagermodel.cpp:390
-#: plugins/SSHManager/sshmanagermodel.cpp:423
+#: plugins/SSHManager/sshmanagermodel.cpp:322
+#: plugins/SSHManager/sshmanagermodel.cpp:391
+#: plugins/SSHManager/sshmanagermodel.cpp:424
 #: plugins/SSHManager/sshmanagerpluginwidget.cpp:93
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:428
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:426
 #, kde-format
 msgid "SSH Config"
 msgstr "SSH سەپلىمە"
 
-#: plugins/SSHManager/sshmanagermodel.cpp:102
+#: plugins/SSHManager/sshmanagermodel.cpp:103
 #, kde-format
 msgid "Host: %1"
 msgstr "مۇلازىمېتىر: %1"
@@ -1589,6 +1606,7 @@ msgstr "SSH مەشغۇلاتىنىڭ تېز زىيارىتىنى كۆرسەت"
 #, kde-format
 msgid "No saved SSH config found. You can add one on Plugins -> SSH Manager"
 msgstr ""
+"`ساقلانغان SSH سەپلىمىسى تېپىلمىدى. قىستۇرما -› SSH باشقۇرغۇچتىن قوشالايسىز"
 
 #: plugins/SSHManager/sshmanagerplugin.cpp:146
 #, kde-format
@@ -1634,83 +1652,85 @@ msgctxt "@action:inmenu"
 msgid "Delete"
 msgstr "ئۆچۈر"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:150
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:151
 #, kde-format
 msgid "Don't Change"
 msgstr "ئۆزگەرتمە"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:221
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:222
 #, kde-format
 msgid ""
 "You are about to delete the folder %1,\n"
 " with multiple SSH Configurations, are you sure?"
 msgstr ""
+"%1 قىسقۇچنى ئۆچۈرمەكچى بولۇۋاتىسىز،\n"
+"كۆپ SSH سەپلىمىسى بار، راست ئۆچۈرەمسىز؟"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:229
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:230
 #, kde-format
 msgctxt "@title:window"
 msgid "Delete SSH Configurations"
 msgstr "SSH سەپلىمىسىنى ئۆچۈر"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:283
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:284
 #, kde-format
 msgid "Imported SSH Profile <br/> Some settings are read only."
 msgstr "SSH سەپلىمىسىنى ئەكىردى<br/>بەزى تەڭشەك ئوقۇشقىلا بولىدۇ."
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:378
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:381
 #, kde-format
 msgid "Missing Hostname"
 msgstr "مۇلازىمېتىر ئاتى كەم"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:383
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:386
 #, kde-format
 msgid "Missing Name"
 msgstr "ئاتى كەم"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:390
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:393
 #, kde-format
 msgid "If Use Ssh Config is set, do not specify sshkey or username."
 msgstr ""
 "ئەگەر تەڭشەلگەن SSH سەپلىمىسىنى ئىشلىتىشنى تاللىغان بولسىڭىز، SSH ئاچقۇچى "
 "ياكى ئىشلەتكۈچى ئاتىنى بەلگىلىمەڭ."
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:395
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:398
 #, kde-format
 msgid "At least Username or SSHKey must be set"
 msgstr ""
 "ھېچ بولمىغاندا ئىشلەتكۈچى ئاتى ياكى SSH ئاچقۇچىدىن بىرى تەڭشىلىشى كېرەك"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:401
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:404
 #, kde-format
 msgid "Missing Folder"
 msgstr "قىسقۇچ كەم"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:406
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:409
 #, kde-format
 msgid "An SSH session must have a profile"
 msgstr "SSH جەريانچاقنىڭ چوقۇم سەپلىمە ھۆججىتى بولۇشى كېرەك"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:430
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:428
 #, kde-format
 msgid "Cannot delete this folder"
 msgstr "بۇ قىسقۇچنى ئۆچۈرەلمەيدۇ"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:433
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:431
 #, kde-format
 msgid "Delete folder and all of its contents"
 msgstr "قىسقۇچ ۋە ئۇنىڭ مەزمۇنىنىڭ ھەممىسىنى ئۆچۈرىدۇ"
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:437
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:435
 #, kde-format
 msgid "Double click to change the folder name."
 msgstr "قىسقۇچ ئاتىنى ئۆزگەرتىشتە قوش چېكىلىدۇ."
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:444
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:442
 #, kde-format
 msgid "You can't delete an automatically added entry."
 msgstr "ئۆزلۈكىدىن قوشۇلغان تۈرنى ئۆچۈرەلمەيسىز."
 
-#: plugins/SSHManager/sshmanagerpluginwidget.cpp:444
+#: plugins/SSHManager/sshmanagerpluginwidget.cpp:442
 #, kde-format
 msgid "Delete selected entry"
 msgstr "تاللانغان تۈرنى ئۆچۈر"
@@ -1786,7 +1806,7 @@ msgstr "مۇلازىمېتىر ئېغىزى، ssh باغلىنىشىنىڭ كۆ�
 #: plugins/SSHManager/sshwidget.ui:126
 #, kde-format
 msgid "22"
-msgstr ""
+msgstr "22"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, sshkey)
 #: plugins/SSHManager/sshwidget.ui:142
@@ -1921,7 +1941,7 @@ msgctxt "Name of the built-in profile"
 msgid "Built-in"
 msgstr "ئىچكى"
 
-#: profile/ProfileList.cpp:37 widgets/EditProfileDialog.cpp:581
+#: profile/ProfileList.cpp:37 widgets/EditProfileDialog.cpp:578
 #, kde-format
 msgid "Default profile"
 msgstr "كۆڭۈلدىكى سەپلىمە ھۆججەت"
@@ -1967,13 +1987,13 @@ msgstr " [كۆڭۈلدىكى]"
 #, kde-format
 msgctxt "@label:textbox added to profile name when used for light system theme"
 msgid " [Light]"
-msgstr ""
+msgstr " [يورۇق]"
 
 #: profile/ProfileModel.cpp:94
 #, kde-format
 msgctxt "@label:textbox added to profile name when used for dark system theme"
 msgid " [Dark]"
-msgstr ""
+msgstr " [قاراڭغۇ]"
 
 #: profile/ProfileModel.cpp:110
 #, kde-format
@@ -2031,6 +2051,8 @@ msgid ""
 "A problem occurred when saving the output.\n"
 "%1"
 msgstr ""
+"چىقىرىشنى ساقلاۋاتقاندا مەسىلە كۆرۈلدى.\n"
+"%1"
 
 #: schemas.cpp:1
 #, kde-format
@@ -2060,7 +2082,7 @@ msgstr "مەيىن شامال"
 #: schemas.cpp:6
 #, kde-format
 msgid "Campbell"
-msgstr ""
+msgstr "Campbell"
 
 #: schemas.cpp:7
 #, kde-format
@@ -2110,7 +2132,7 @@ msgstr "Linux تىزگىن سۇپىسى"
 #: schemas.cpp:16
 #, kde-format
 msgid "macOS"
-msgstr ""
+msgstr "macOS"
 
 #: schemas.cpp:17
 #, kde-format
@@ -2156,6 +2178,7 @@ msgid ""
 "Could not find '%1', starting '%2' instead.  Please check your profile "
 "settings."
 msgstr ""
+"«%1» تېپىلمىدى، شۇڭا «%2» نى باشلاڭ. سەپلىمە ھۆججەت تەڭشىكىنى تەكشۈرۈڭ."
 
 #: session/Session.cpp:642
 #, kde-format
@@ -2168,7 +2191,7 @@ msgid "Silence in '%1' (Session '%2')"
 msgstr "«%1» دا جىمجىت (جەريانچاق «%2»)"
 
 #: session/Session.cpp:819 session/Session.cpp:2355
-#: session/SessionController.cpp:382 session/SessionController.cpp:1928
+#: session/SessionController.cpp:382 session/SessionController.cpp:1932
 #: terminalDisplay/TerminalBell.cpp:44 Vt102Emulation.cpp:1281
 #: Vt102Emulation.cpp:1536
 #, kde-format
@@ -2209,7 +2232,7 @@ msgstr "بىخەتەرلىكى سەزگۈر DBus API تەڭشەكتە چەكلە
 #: session/SessionController.cpp:144
 #, kde-format
 msgid "Konsole"
-msgstr ""
+msgstr "Konsole"
 
 #: session/SessionController.cpp:381
 #, kde-format
@@ -2437,7 +2460,7 @@ msgstr "خەت نۇسخا چوڭلۇقى تەڭشەك"
 #: session/SessionController.cpp:960
 #, kde-format
 msgid "Send Signal"
-msgstr "سىگنال ئەۋەت"
+msgstr "سىگنال يوللا"
 
 #: session/SessionController.cpp:964
 #, kde-format
@@ -2495,6 +2518,8 @@ msgid ""
 "A program is currently running in this session.  Are you sure you want to "
 "close it?"
 msgstr ""
+"نۆۋەتتىكى جەريانچاق ئىچىدە بىر پىروگرامما ئىجرا بولۇۋاتىدۇ. ئۇنى راستتىنلا "
+"ياپامسىز؟"
 
 #: session/SessionController.cpp:1163
 #, kde-format
@@ -2502,6 +2527,8 @@ msgid ""
 "The program '%1' is currently running in this session.  Are you sure you "
 "want to close it?"
 msgstr ""
+"نۆۋەتتىكى جەريانچاق ئىچىدە «%1» پىروگرامما ئىجرا بولۇۋاتىدۇ. ئۇنى راستتىنلا "
+"ياپامسىز؟"
 
 #: session/SessionController.cpp:1170 session/SessionController.cpp:1205
 #, kde-format
@@ -2520,6 +2547,8 @@ msgid ""
 "A program in this session would not die.  Are you sure you want to kill it "
 "by force?"
 msgstr ""
+"بۇ جەريانچاقتىكى بىر پىروگرامما تېخىچە ئىجرا قىلىنىۋاتىدۇ. ئۇنى راستتىنلا "
+"مەجبۇرىي ئاخىرلاشتۇرامسىز؟"
 
 #: session/SessionController.cpp:1198
 #, kde-format
@@ -2527,6 +2556,8 @@ msgid ""
 "The program '%1' in this session would not die.  Are you sure you want to "
 "kill it by force?"
 msgstr ""
+"بۇ جەريانچاقتىكى «%1» پىروگرامما تېخىچە ئىجرا قىلىنىۋاتىدۇ. ئۇنى راستتىنلا "
+"مەجبۇرىي ئاخىرلاشتۇرامسىز؟"
 
 #: session/SessionController.cpp:1206
 #, kde-format
@@ -2534,22 +2565,22 @@ msgctxt "@action:button"
 msgid "Kill Program"
 msgstr "پىروگراممىنى ئولتۇر"
 
-#: session/SessionController.cpp:1927
+#: session/SessionController.cpp:1931
 #, kde-format
 msgid "The shell prompt is displayed in session '%1'"
 msgstr "shell ئەسكەرتىشى «%1» جەريانچاقتا كۆرسىتىلدى"
 
-#: session/SessionController.cpp:2157
+#: session/SessionController.cpp:2161
 #, kde-format
 msgid "Open Current Folder With"
 msgstr "نۆۋەتتىكى قىسقۇچنى ئاچقۇز"
 
-#: session/SessionController.cpp:2227
+#: session/SessionController.cpp:2231
 #, kde-format
 msgid "Save ZModem Download to..."
 msgstr "ZModem دا چۈشۈرگەننى ساقلا…"
 
-#: session/SessionController.cpp:2237
+#: session/SessionController.cpp:2241
 #, kde-format
 msgid ""
 "<p>A ZModem file transfer attempt has been detected, but no suitable ZModem "
@@ -2560,7 +2591,7 @@ msgstr ""
 "يۇمشاق دېتالى يوق ئىكەن.\n"
 "</p><p>«rzsz» ياكى «lrzsz» بوغچىسىنى ئورنىتىڭ.</p>"
 
-#: session/SessionController.cpp:2247
+#: session/SessionController.cpp:2251
 #, kde-format
 msgid ""
 "<p>The current session already has a ZModem file transfer in progress.</p>"
@@ -2568,7 +2599,7 @@ msgstr ""
 "<p>نۆۋەتتىكى جەريانچاقتا ZModem ھۆججەت يوللاش مەشغۇلاتى ئېلىپ بېرىلىۋاتىدۇ.</"
 "p>"
 
-#: session/SessionController.cpp:2260
+#: session/SessionController.cpp:2264
 #, kde-format
 msgid ""
 "<p>No suitable ZModem software was found on this system.</p><p>You may wish "
@@ -2577,7 +2608,7 @@ msgstr ""
 "<p>سىستېمىدا مۇۋاپىق ZModem يۇمشاق دېتالى يوق ئىكەن.</p><p>«rzsz» ياكى "
 "«lrzsz» بوغچىسىنى ئورنىتىڭ.</p>"
 
-#: session/SessionController.cpp:2265
+#: session/SessionController.cpp:2269
 #, kde-format
 msgid "Select Files for ZModem Upload"
 msgstr "ZModem دا يۈكلەيدىغان ھۆججەت تاللىنىدۇ"
@@ -2600,175 +2631,175 @@ msgctxt "@title:window"
 msgid "Configure"
 msgstr "سەپلە"
 
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: settings/GeneralSettings.ui:46
+#, kde-format
+msgid "Process and window:"
+msgstr "جەريان ۋە كۆزنەك:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_RememberWindowSize)
+#: settings/GeneralSettings.ui:64
+#, kde-format
+msgid "If enabled, profile settings will be ignored"
+msgstr "ئەگەر قوزغىتىلسا، سەپلىمە ھۆججەت تەڭشىكىگە پەرۋا قىلمايدۇ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RememberWindowSize)
+#: settings/GeneralSettings.ui:67
+#, kde-format
+msgid "Remember window size"
+msgstr "كۆزنەك چوڭلۇقىنى ئەستە تۇت"
+
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_UseSingleInstance)
 #. i18n: ectx: tooltip, entry (UseSingleInstance), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:49 settings/konsole.kcfg:33
+#: settings/GeneralSettings.ui:80 settings/konsole.kcfg:33
 #, kde-format
 msgid "When launching Konsole re-use existing process if possible"
 msgstr "Konsole قوزغالغاندا مۇمكىن بولسىلا مەۋجۇت جەرياننى قايتا ئىشلىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseSingleInstance)
 #. i18n: ectx: label, entry (UseSingleInstance), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:52 settings/konsole.kcfg:32
+#: settings/GeneralSettings.ui:83 settings/konsole.kcfg:32
 #, kde-format
 msgid "Run all Konsole windows in a single process"
 msgstr "ئايرىم جەرياندا بارلىق Konsole كۆزنىكىنى ئىجرا قىلىدۇ"
 
-#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_RememberWindowSize)
-#: settings/GeneralSettings.ui:81
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AllowMenuAccelerators)
+#. i18n: ectx: label, entry (AllowMenuAccelerators), group (KonsoleWindow)
+#: settings/GeneralSettings.ui:96 settings/konsole.kcfg:22
 #, kde-format
-msgid "If enabled, profile settings will be ignored"
-msgstr "ئەگەر قوزغىتىلسا، سەپلىمە ھۆججەت تەڭشىكىگە پەرۋا قىلمايدۇ"
+msgid "Enable menu accelerators"
+msgstr "تىزىملىك تېزلەتكۈچنى قوزغات"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RememberWindowSize)
-#: settings/GeneralSettings.ui:84
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowWindowTitleOnTitleBar)
+#. i18n: ectx: label, entry (ShowWindowTitleOnTitleBar), group (KonsoleWindow)
+#: settings/GeneralSettings.ui:109 settings/konsole.kcfg:17
 #, kde-format
-msgid "Remember window size"
-msgstr "كۆزنەك چوڭلۇقىنى ئەستە تۇت"
+msgid "Show window title on the titlebar"
+msgstr "ماۋزۇ بالداقتا كۆزنەك ماۋزۇسىنى كۆرسىتىدۇ"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ForceNewTabs)
-#. i18n: ectx: label, entry (ForceNewTabs), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:91 settings/konsole.kcfg:37
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RemoveWindowTitleBarAndFrame)
+#. i18n: ectx: label, entry (RemoveWindowTitleBarAndFrame), group (KonsoleWindow)
+#: settings/GeneralSettings.ui:116 settings/konsole.kcfg:9
 #, kde-format
-msgid "Force new tabs"
-msgstr "مەجبۇرىي يېڭى بەتكۈچتە ئاچ"
+msgid "Remove window titlebar and frame"
+msgstr "كۆزنەك ماۋزۇ بالداق ۋە كاندۇكىنى چىقىرىۋېتىدۇ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FocusFollowsMouse)
+#. i18n: ectx: label, entry (FocusFollowsMouse), group (KonsoleWindow)
+#: settings/GeneralSettings.ui:123 settings/konsole.kcfg:13
+#, kde-format
+msgid "Focus terminals when the mouse pointer is moved over them"
+msgstr "چاشقىنەك نىشانلىغۇچ تېرمىنال ئۈستىدىن ئۆتكەندە فوكۇسلىنىدۇ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableSecuritySensitiveDBusAPI)
+#. i18n: ectx: label, entry (EnableSecuritySensitiveDBusAPI), group (KonsoleWindow)
+#: settings/GeneralSettings.ui:130 settings/konsole.kcfg:47
+#, kde-format
+msgid "Enable the security sensitive parts of the DBus API"
+msgstr "DBus API دىكى بىخەتەرلىكى سەزگۈر بۆلىكىنى قوزغىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ListenForZModemTerminalCodes)
-#: settings/GeneralSettings.ui:98
+#: settings/GeneralSettings.ui:137
 #, kde-format
 msgid "Listen for ZModem terminal codes"
 msgstr "ZModem تېرمىنال كودىنى ئاڭلايدۇ"
 
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ForceNewTabs)
+#. i18n: ectx: label, entry (ForceNewTabs), group (KonsoleWindow)
+#: settings/GeneralSettings.ui:144 settings/konsole.kcfg:37
+#, kde-format
+msgid "Force new tabs"
+msgstr "مەجبۇرىي يېڭى بەتكۈچتە ئاچ"
+
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowProgressInTaskBar)
-#: settings/GeneralSettings.ui:105
+#: settings/GeneralSettings.ui:151
 #, kde-format
 msgid "Show progress in taskbar"
 msgstr "ئىلگىرىلەشنى ۋەزىپە بالداقتا كۆرسىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SyncProfileWithSystemTheme)
-#: settings/GeneralSettings.ui:112
+#: settings/GeneralSettings.ui:158
 #, kde-format
 msgid "Automatically switch profile based on system theme"
-msgstr ""
+msgstr "سىستېما ئۆرنىكىگە ئاساسەن سەپلىمە ھۆججەتنى ئۆزلۈكىدىن ئالماشتۇرىدۇ"
 
-#. i18n: ectx: property (text), widget (QLabel, label_3)
-#: settings/GeneralSettings.ui:119
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: settings/GeneralSettings.ui:183
 #, kde-format
-msgid "Notifications:"
-msgstr "ئۇقتۇرۇش:"
+msgctxt "@item:intext Search options"
+msgid "Search:"
+msgstr "ئىزدە:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_SearchCaseSensitive)
+#. i18n: ectx: tooltip, entry (SearchCaseSensitive), group (SearchSettings)
+#: settings/GeneralSettings.ui:198 settings/konsole.kcfg:85
+#, kde-format
+msgid "Sets whether the search is case sensitive"
+msgstr "ئىزدىگەندە چوڭ كىچىك ھەرپكە سەزگۈرلۈكىنى تەڭشەيدۇ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchCaseSensitive)
+#: settings/GeneralSettings.ui:201
+#, kde-format
+msgid "Case sensitive"
+msgstr "چوڭ كىچىك ھەرپنى پەرقلەندۈر"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchRegExpression)
+#. i18n: ectx: label, entry (SearchRegExpression), group (SearchSettings)
+#: settings/GeneralSettings.ui:214 settings/konsole.kcfg:89
+#, kde-format
+msgid "Match using regular expressions"
+msgstr "مۇنتىزىم ئىپادە ئىشلىتىپ ماس كەلگەن تۈرنى ئىزدەيدۇ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchHighlightMatches)
+#: settings/GeneralSettings.ui:227
+#, kde-format
+msgid "Highlight all matches"
+msgstr "ماس كەلگەننىڭ ھەممىسىنى يورۇت"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_SearchReverseSearch)
 #. i18n: ectx: tooltip, entry (SearchReverseSearch), group (SearchSettings)
-#: settings/GeneralSettings.ui:132 settings/konsole.kcfg:99
+#: settings/GeneralSettings.ui:240 settings/konsole.kcfg:99
 #, kde-format
 msgid "Sets whether search should start from the bottom"
 msgstr "ئاخىرىدىن باشلاپ ئىزدەشنى تەڭشەيدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchReverseSearch)
 #. i18n: ectx: label, entry (SearchReverseSearch), group (SearchSettings)
-#: settings/GeneralSettings.ui:135 settings/konsole.kcfg:98
+#: settings/GeneralSettings.ui:243 settings/konsole.kcfg:98
 #, kde-format
 msgid "Search backwards"
 msgstr "ئارقىغا ئىزدە"
 
-#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_SearchCaseSensitive)
-#. i18n: ectx: tooltip, entry (SearchCaseSensitive), group (SearchSettings)
-#: settings/GeneralSettings.ui:148 settings/konsole.kcfg:85
-#, kde-format
-msgid "Sets whether the search is case sensitive"
-msgstr "ئىزدىگەندە چوڭ كىچىك ھەرپكە سەزگۈرلۈكىنى تەڭشەيدۇ"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchCaseSensitive)
-#: settings/GeneralSettings.ui:151
-#, kde-format
-msgid "Case sensitive"
-msgstr "چوڭ كىچىك ھەرپنى پەرقلەندۈر"
-
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: settings/GeneralSettings.ui:158
-#, kde-format
-msgid "Process and window:"
-msgstr "جەريان ۋە كۆزنەك:"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchHighlightMatches)
-#: settings/GeneralSettings.ui:174
-#, kde-format
-msgid "Highlight all matches"
-msgstr "ماس كەلگەننىڭ ھەممىسىنى يورۇت"
-
-#. i18n: ectx: property (text), widget (QLabel, label_2)
-#: settings/GeneralSettings.ui:181
-#, kde-format
-msgctxt "@item:intext Search options"
-msgid "Search:"
-msgstr "ئىزدە:"
-
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_SearchNoWrap)
 #. i18n: ectx: tooltip, entry (SearchNoWrap), group (SearchSettings)
-#: settings/GeneralSettings.ui:210 settings/konsole.kcfg:104
+#: settings/GeneralSettings.ui:256 settings/konsole.kcfg:104
 #, kde-format
 msgid "Sets whether search should stop instead of wrapping"
 msgstr "ئىزدەشنى قايتا باشلىماي توختاش توختىماسلىقنى تەڭشەيدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchNoWrap)
-#: settings/GeneralSettings.ui:213
+#: settings/GeneralSettings.ui:259
 #, kde-format
 msgid "No wrap"
 msgstr "باشتىن باشلاپ ئىزدىمە"
 
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AllowMenuAccelerators)
-#. i18n: ectx: label, entry (AllowMenuAccelerators), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:226 settings/konsole.kcfg:22
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: settings/GeneralSettings.ui:284
 #, kde-format
-msgid "Enable menu accelerators"
-msgstr "تىزىملىك تېزلەتكۈچنى قوزغات"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_FocusFollowsMouse)
-#. i18n: ectx: label, entry (FocusFollowsMouse), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:233 settings/konsole.kcfg:13
-#, kde-format
-msgid "Focus terminals when the mouse pointer is moved over them"
-msgstr "چاشقىنەك نىشانلىغۇچ تېرمىنال ئۈستىدىن ئۆتكەندە فوكۇسلىنىدۇ"
+msgid "Notifications:"
+msgstr "ئۇقتۇرۇش:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, enableAllMessagesButton)
-#: settings/GeneralSettings.ui:251
+#: settings/GeneralSettings.ui:297
 #, kde-format
 msgid "All dialogs will be shown again"
 msgstr "ھەممە سۆزلەشكۈ قايتا كۆرۈنىدۇ"
 
 #. i18n: ectx: property (text), widget (QPushButton, enableAllMessagesButton)
-#: settings/GeneralSettings.ui:254
+#: settings/GeneralSettings.ui:300
 #, kde-format
 msgid "Enable all \"Don't Ask Again\" messages"
 msgstr "بارلىق ««قايتا سورىما» ئەسكەرتىشىنى قوزغىتىدۇ"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowWindowTitleOnTitleBar)
-#. i18n: ectx: label, entry (ShowWindowTitleOnTitleBar), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:282 settings/konsole.kcfg:17
-#, kde-format
-msgid "Show window title on the titlebar"
-msgstr "ماۋزۇ بالداقتا كۆزنەك ماۋزۇسىنى كۆرسىتىدۇ"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableSecuritySensitiveDBusAPI)
-#. i18n: ectx: label, entry (EnableSecuritySensitiveDBusAPI), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:289 settings/konsole.kcfg:47
-#, kde-format
-msgid "Enable the security sensitive parts of the DBus API"
-msgstr "DBus API دىكى بىخەتەرلىكى سەزگۈر بۆلىكىنى قوزغىتىدۇ"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RemoveWindowTitleBarAndFrame)
-#. i18n: ectx: label, entry (RemoveWindowTitleBarAndFrame), group (KonsoleWindow)
-#: settings/GeneralSettings.ui:296 settings/konsole.kcfg:9
-#, kde-format
-msgid "Remove window titlebar and frame"
-msgstr "كۆزنەك ماۋزۇ بالداق ۋە كاندۇكىنى چىقىرىۋېتىدۇ"
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_SearchRegExpression)
-#. i18n: ectx: label, entry (SearchRegExpression), group (SearchSettings)
-#: settings/GeneralSettings.ui:309 settings/konsole.kcfg:89
-#, kde-format
-msgid "Match using regular expressions"
-msgstr "مۇنتىزىم ئىپادە ئىشلىتىپ ماس كەلگەن تۈرنى ئىزدەيدۇ"
 
 #. i18n: ectx: tooltip, entry (ShowWindowTitleOnTitleBar), group (KonsoleWindow)
 #: settings/konsole.kcfg:18
@@ -2986,32 +3017,36 @@ msgstr "بەتكۈچ كەڭلىكىنى يايىدۇ"
 #: settings/konsole.kcfg:208
 #, kde-format
 msgid "Color-code tab when running inside a container"
-msgstr ""
+msgstr "يۈكداندا ئىجرا قىلغاندا بەتكۈچكە رەڭ كودى بېرىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ShowContainerTabColor)
 #. i18n: ectx: tooltip, entry (ShowContainerTabColor), group (TabBar)
-#: settings/konsole.kcfg:209 settings/TabBarSettings.ui:301
+#: settings/konsole.kcfg:209 settings/TabBarSettings.ui:322
 #, kde-format
 msgid ""
 "When running inside a container (e.g. Distrobox or Toolbox), color-code the "
 "tab with a container-specific color"
 msgstr ""
+"يۈكداندا ئىجرا قىلغاندا (مەسىلەن، Distrobox ياكى Toolbox)، يۈكدانغا خاس رەڭ "
+"بىلەن بەتكۈچكە رەڭ كودى بېرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowContainerStatusBar)
 #. i18n: ectx: label, entry (ShowContainerStatusBar), group (TabBar)
-#: settings/konsole.kcfg:213 settings/TabBarSettings.ui:314
+#: settings/konsole.kcfg:213 settings/TabBarSettings.ui:335
 #, kde-format
 msgid "Show container label in terminal footer"
-msgstr ""
+msgstr "تېرمىنالنىڭ بەت ئاستىدا يۈكدان بەلگىسىنى كۆرسىتىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ShowContainerStatusBar)
 #. i18n: ectx: tooltip, entry (ShowContainerStatusBar), group (TabBar)
-#: settings/konsole.kcfg:214 settings/TabBarSettings.ui:311
+#: settings/konsole.kcfg:214 settings/TabBarSettings.ui:332
 #, kde-format
 msgid ""
 "When running inside a container (e.g. Distrobox or Toolbox), show a label "
 "with the container name at the bottom of the terminal"
 msgstr ""
+"يۈكداندا ئىجرا قىلغاندا (مەسىلەن، Distrobox ياكى Toolbox)، تېرمىنالنىڭ بەت "
+"ئاستىدا يۈكدان ئىسمى بار بەلگىنى كۆرسىتىدۇ"
 
 #. i18n: ectx: label, entry (scrollbackUseSystemLocation), group (FileLocation)
 #: settings/konsole.kcfg:230
@@ -3047,19 +3082,19 @@ msgstr "تارىخ خاتىرىسىنى كەينىگە ياندۇرۇش ھۆجج
 #: settings/konsole.kcfg:248
 #, kde-format
 msgid "Sync profile with system theme"
-msgstr ""
+msgstr "سەپلىمە ھۆججەت بىلەن سىستېما ئۆرنىكىنى قەدەمداشلايدۇ"
 
 #. i18n: ectx: label, entry (LightThemeProfile), group (LightDarkTheme)
 #: settings/konsole.kcfg:252
 #, kde-format
 msgid "Profile to use for light system theme"
-msgstr ""
+msgstr "يورۇق سىستېما ئۆرنىكىگە ئىشلىتىدىغان سەپلىمە ھۆججەت"
 
 #. i18n: ectx: label, entry (DarkThemeProfile), group (LightDarkTheme)
 #: settings/konsole.kcfg:256
 #, kde-format
 msgid "Profile to use for dark system theme"
-msgstr ""
+msgstr "قاراڭغۇ سىستېما ئۆرنىكىگە ئىشلىتىدىغان سەپلىمە ھۆججەت"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableMemoryMonitoring)
 #: settings/MemorySettings.ui:17
@@ -3077,18 +3112,24 @@ msgid ""
 "enabling might cause greater slowdowns during high memory consumption and "
 "specifying excessively low values might still cause Konsole to be killed."
 msgstr ""
+"ئۆزگىرىش قايتا قوزغالغاندا كۈچكە ئىگە بولىدۇ. ئەگەر قوزغىتىلسا، Konsole سەرپ "
+"قىلغان ئەسلەك بەلگىلەنگەن چەكتىن ئېشىپ كەتسە، systemd-oomd ئەسلەكنى كۆپ سەرپ "
+"قىلغان جەريان بار بەتكۈچنى تازىلايدۇ. ئەسكەرتىش: بۇ تاللانما قوزغىتىلسا، "
+"ئەسلەكنى كۆپ سەرپ قىلسا سىستېما ئىنتايىن ئاستىلاپ كېتىشى مۇمكىن. ئەگەر "
+"يۇقىرى چېكى بەك تۆۋەن بولسا، سىستېما Konsole نىڭ ئۆزىنى ئاخىرلاشتۇرۇۋېتىشى "
+"مۇمكىن."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: settings/MemorySettings.ui:37
+#: settings/MemorySettings.ui:59
 #, kde-format
 msgid "Memory limit:"
 msgstr "ئەسلەك چېكى:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_MemoryLimitValue)
-#: settings/MemorySettings.ui:44
+#: settings/MemorySettings.ui:66
 #, kde-format
 msgid " MB"
-msgstr ""
+msgstr " MB"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: settings/PartInfo.ui:17
@@ -3167,25 +3208,25 @@ msgstr "كۆڭۈلدىكى قىلىپ بەلگىلە(&S)"
 #: settings/ProfileSettings.ui:103
 #, kde-format
 msgid "Set the selected profile as the light theme profile"
-msgstr ""
+msgstr "تاللىغان ئۆرنەكنى يورۇق ئۆرنەك سەپلىمە ھۆججىتىگە تەڭشەيدۇ"
 
 #. i18n: ectx: property (text), widget (QPushButton, setLightProfileButton)
 #: settings/ProfileSettings.ui:106
 #, kde-format
 msgid "&Set as Light"
-msgstr ""
+msgstr "يورۇق ئۆرنەككە تەڭشە(&S)"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, setDarkProfileButton)
 #: settings/ProfileSettings.ui:116
 #, kde-format
 msgid "Set the selected profile as the dark theme profile"
-msgstr ""
+msgstr "تاللىغان ئۆرنەكنى قاراڭغۇ ئۆرنەك سەپلىمە ھۆججىتىگە تەڭشەيدۇ"
 
 #. i18n: ectx: property (text), widget (QPushButton, setDarkProfileButton)
 #: settings/ProfileSettings.ui:119
 #, kde-format
 msgid "&Set as Dark"
-msgstr ""
+msgstr "قاراڭغۇ ئۆرنەككە تەڭشە(&S)"
 
 #. i18n: ectx: attribute (title), widget (QWidget, appearanceTab)
 #: settings/TabBarSettings.ui:39
@@ -3195,231 +3236,231 @@ msgid "Appearance"
 msgstr "قىياپەت"
 
 #. i18n: ectx: property (text), widget (QLabel, showTabBarLabel)
-#: settings/TabBarSettings.ui:53
+#: settings/TabBarSettings.ui:56
 #, kde-format
 msgid "Show:"
 msgstr "كۆرسەت:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, ShowTabBarWhenNeeded)
-#: settings/TabBarSettings.ui:63
+#: settings/TabBarSettings.ui:68
 #, kde-format
 msgid "When needed"
 msgstr "ئېھتىياجلىق بولغاندا"
 
 #. i18n: ectx: property (text), widget (QRadioButton, AlwaysShowTabBar)
-#: settings/TabBarSettings.ui:73
+#: settings/TabBarSettings.ui:78
 #, kde-format
 msgid "Alwa&ys"
 msgstr "ھەمىشە(&Y)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, AlwaysHideTabBar)
-#: settings/TabBarSettings.ui:83
+#: settings/TabBarSettings.ui:88
 #, kde-format
 msgid "&Never"
 msgstr "ھەرگىز(&N)"
 
 #. i18n: ectx: property (text), widget (QLabel, positionLabel)
-#: settings/TabBarSettings.ui:109
+#: settings/TabBarSettings.ui:116
 #, kde-format
 msgid "Position:"
 msgstr "ئورنى:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, Top)
-#: settings/TabBarSettings.ui:119
+#: settings/TabBarSettings.ui:128
 #, kde-format
 msgid "Above terminal area"
 msgstr "تېرمىنالنىڭ ئۈستىدە"
 
 #. i18n: ectx: property (text), widget (QRadioButton, Bottom)
-#: settings/TabBarSettings.ui:129
+#: settings/TabBarSettings.ui:138
 #, kde-format
 msgid "Be&low terminal area"
 msgstr "تېرمىنالنىڭ ئاستىدا(&L)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, Left)
-#: settings/TabBarSettings.ui:139
+#: settings/TabBarSettings.ui:148
 #, kde-format
 msgid "To the left of terminal area"
 msgstr "تېرمىنالنىڭ سول تەرىپىدە"
 
 #. i18n: ectx: property (text), widget (QRadioButton, Right)
-#: settings/TabBarSettings.ui:149
+#: settings/TabBarSettings.ui:158
 #, kde-format
 msgid "To the &right of terminal area"
 msgstr "تېرمىنالنىڭ ئوڭ تەرىپىدە(&R)"
 
 #. i18n: ectx: property (text), widget (QLabel, showCloseTabButtonLabel)
-#: settings/TabBarSettings.ui:175
+#: settings/TabBarSettings.ui:186
 #, kde-format
 msgid "Show Close Tab button:"
 msgstr "بەتكۈچ ياپ توپچىنى كۆرسەت:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, OnEachTab)
-#: settings/TabBarSettings.ui:185
+#: settings/TabBarSettings.ui:198
 #, kde-format
 msgid "On ea&ch tab"
 msgstr "ھەر بىر بەتكۈچتە(&C)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, OnTabBar)
-#: settings/TabBarSettings.ui:195
+#: settings/TabBarSettings.ui:208
 #, kde-format
 msgid "On &the tab bar"
 msgstr "بەتكۈچ بالداقتا(&T)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, None)
-#: settings/TabBarSettings.ui:205
+#: settings/TabBarSettings.ui:218
 #, kde-format
 msgctxt "Do not show a close button"
 msgid "None"
 msgstr "يوق"
 
 #. i18n: ectx: property (text), widget (QLabel, showSearchTabsButtonLabel)
-#: settings/TabBarSettings.ui:231
+#: settings/TabBarSettings.ui:246
 #, kde-format
 msgid "Show Search Tabs button:"
 msgstr "ئىزدە بەتكۈچ توپچەنى كۆرسەت:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, ShowSearchTabsButton)
-#: settings/TabBarSettings.ui:241
+#: settings/TabBarSettings.ui:258
 #, kde-format
 msgid "Always"
 msgstr "ھەمىشە"
 
 #. i18n: ectx: property (text), widget (QRadioButton, HideSearchTabsButton)
-#: settings/TabBarSettings.ui:251
+#: settings/TabBarSettings.ui:268
 #, kde-format
 msgid "Never"
 msgstr "ھەرگىز"
 
 #. i18n: ectx: property (text), widget (QLabel, miscellaneousAppearanceLabel)
 #. i18n: ectx: property (text), widget (QLabel, miscellaneousBehaviorLabel)
-#: settings/TabBarSettings.ui:277 settings/TabBarSettings.ui:430
+#: settings/TabBarSettings.ui:296 settings/TabBarSettings.ui:464
 #, kde-format
 msgctxt "@item:intext Miscellaneous Options"
 msgid "Miscellaneous:"
 msgstr "باشقىلار:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_NewTabButton)
-#: settings/TabBarSettings.ui:287
+#: settings/TabBarSettings.ui:308
 #, kde-format
 msgid "Show 'New Tab' button"
 msgstr "«يېڭى بەتكۈچ» توپچەنى كۆرسەت"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ExpandTabWidth)
-#: settings/TabBarSettings.ui:294
+#: settings/TabBarSettings.ui:315
 #, kde-format
 msgid "Expand individual tab widths to full window"
 msgstr "ئايرىم بەتكۈچ كەڭلىكىنى پۈتۈن كۆزنەككە  ياي"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowContainerTabColor)
-#: settings/TabBarSettings.ui:304
+#: settings/TabBarSettings.ui:325
 #, kde-format
 msgid "Color-code tab when inside a container"
-msgstr ""
+msgstr "يۈكدان ئىچىدە بولغاندا بەتكۈچكە رەڭ كودى بېرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabBarUseUserStyleSheet)
-#: settings/TabBarSettings.ui:321
+#: settings/TabBarSettings.ui:342
 #, kde-format
 msgid "Use user-defined stylesheet:"
 msgstr "ئىشلەتكۈچى بەلگىلىگەن ئۇسلۇب جەدۋىلىنى ئىشلەت:"
 
 #. i18n: ectx: property (placeholderText), widget (KUrlRequester, kcfg_TabBarUserStyleSheetFile)
-#: settings/TabBarSettings.ui:347
+#: settings/TabBarSettings.ui:370
 #, kde-format
 msgctxt "@item:intext Optional file path is empty"
 msgid "(none)"
 msgstr "(يوق)"
 
 #. i18n: ectx: attribute (title), widget (QWidget, behaviorTab)
-#: settings/TabBarSettings.ui:370
+#: settings/TabBarSettings.ui:397
 #, kde-format
 msgctxt "@title:tab Tab bar settings"
 msgid "Behavior"
 msgstr "قىلمىش"
 
 #. i18n: ectx: property (text), widget (QLabel, putNewTabsLabel)
-#: settings/TabBarSettings.ui:384
+#: settings/TabBarSettings.ui:414
 #, kde-format
 msgid "Put new tabs:"
 msgstr "يېڭى بەتكۈچ ئورنى:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, PutNewTabAtTheEnd)
-#: settings/TabBarSettings.ui:394
+#: settings/TabBarSettings.ui:426
 #, kde-format
 msgid "At &the end"
 msgstr "ئەڭ ئاخىرىغا(&T)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, PutNewTabAfterCurrentTab)
-#: settings/TabBarSettings.ui:404
+#: settings/TabBarSettings.ui:436
 #, kde-format
 msgid "After current &tab"
 msgstr "نۆۋەتتىكى بەتكۈچتىن كېيىن(&T)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_CloseTabOnMiddleMouseButton)
-#: settings/TabBarSettings.ui:440
+#: settings/TabBarSettings.ui:474
 #, kde-format
 msgid "Close tab on middle-click"
 msgstr "ئوتتۇرا توپچە چېكىلسە بەتكۈچ ياپ"
 
 #. i18n: ectx: attribute (title), widget (QWidget, splitTab)
-#: settings/TabBarSettings.ui:463
+#: settings/TabBarSettings.ui:497
 #, kde-format
 msgid "Splits"
 msgstr "پارچىلا"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: settings/TabBarSettings.ui:469
+#: settings/TabBarSettings.ui:505
 #, kde-format
 msgid "Show Header:"
 msgstr "ماۋزۇنى كۆرسەت:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, ShowSplitHeaderWhenNeeded)
-#: settings/TabBarSettings.ui:476
+#: settings/TabBarSettings.ui:514
 #, kde-format
 msgctxt "@option:radio When needed show the split header"
 msgid "When needed"
 msgstr "ئېھتىياجلىق بولغاندا"
 
+#. i18n: ectx: property (text), widget (QRadioButton, AlwaysShowSplitHeader)
+#: settings/TabBarSettings.ui:524
+#, kde-format
+msgctxt "@option:radio Always show the split header"
+msgid "Always"
+msgstr "ھەمىشە"
+
 #. i18n: ectx: property (text), widget (QRadioButton, AlwaysHideSplitHeader)
-#: settings/TabBarSettings.ui:486
+#: settings/TabBarSettings.ui:534
 #, kde-format
 msgctxt "@option:radio Never show the split header"
 msgid "Never"
 msgstr "ھەرگىز"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: settings/TabBarSettings.ui:512
+#: settings/TabBarSettings.ui:562
 #, kde-format
 msgid "Drag Handle Size:"
 msgstr "سۆرەش تۇتقۇچ چوڭلۇقى:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, SplitDragHandleSmall)
-#: settings/TabBarSettings.ui:522
+#: settings/TabBarSettings.ui:574
 #, kde-format
 msgctxt "@option:radio Small height/width of splitter widget"
 msgid "Small"
 msgstr "كىچىك"
 
 #. i18n: ectx: property (text), widget (QRadioButton, SplitDragHandleMedium)
-#: settings/TabBarSettings.ui:532
+#: settings/TabBarSettings.ui:584
 #, kde-format
 msgctxt "@option:radio Medium height/width of splitter widget"
 msgid "Medium"
-msgstr "ئوتتۇراھال"
+msgstr "ئوتتۇرا ھال"
 
 #. i18n: ectx: property (text), widget (QRadioButton, SplitDragHandleLarge)
-#: settings/TabBarSettings.ui:542
+#: settings/TabBarSettings.ui:594
 #, kde-format
 msgctxt "@option:radio Large height/width of splitter widget"
 msgid "Large"
 msgstr "چوڭ"
-
-#. i18n: ectx: property (text), widget (QRadioButton, AlwaysShowSplitHeader)
-#: settings/TabBarSettings.ui:565
-#, kde-format
-msgctxt "@option:radio Always show the split header"
-msgid "Always"
-msgstr "ھەمىشە"
 
 #: settings/TemporaryFilesSettings.cpp:31
 #, kde-format
@@ -3438,32 +3479,26 @@ msgid "User cache directory (%1)"
 msgstr "ئىشلەتكۈچى غەملەك قىسقۇچى (%1)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: settings/TemporaryFilesSettings.ui:25
+#: settings/TemporaryFilesSettings.ui:28
 #, kde-format
 msgid "Scrollback file location:"
 msgstr "تارىخ خاتىرىسى ھۆججىتىنىڭ ئورنى:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_scrollbackUseSpecifiedLocation)
-#: settings/TemporaryFilesSettings.ui:64
+#: settings/TemporaryFilesSettings.ui:72
 #, kde-format
 msgctxt "@option:radio Custom (file location); followed by text entry field"
 msgid "Custom:"
 msgstr "ئىختىيارى:"
 
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: settings/ThumbnailsSettings.ui:17
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableThumbnails)
+#: settings/ThumbnailsSettings.ui:19
 #, kde-format
-msgid "Size:"
-msgstr "چوڭلۇقى:"
-
-#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_ThumbnailSize)
-#: settings/ThumbnailsSettings.ui:24
-#, kde-format
-msgid "px"
-msgstr ""
+msgid "Enable thumbnails generation"
+msgstr "كىچىك سۈرەت ھاسىللاشنى قوزغىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: settings/ThumbnailsSettings.ui:37
+#: settings/ThumbnailsSettings.ui:28
 #, kde-format
 msgid ""
 "<html><head/><body><p>To use this feature, enable <span style=\" font-"
@@ -3474,99 +3509,105 @@ msgstr ""
 "<span style=\" font-weight:600;\">چاشقىنەك-&gt;باشقىلار-&gt;ھۆججەت ئاستى "
 "سىزىق</span> نى قوزغىتىڭ.</p></body></html>"
 
-#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: settings/ThumbnailsSettings.ui:46
+#, kde-format
+msgid "Size:"
+msgstr "چوڭلۇقى:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_ThumbnailSize)
 #: settings/ThumbnailsSettings.ui:53
+#, kde-format
+msgid "px"
+msgstr "px"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: settings/ThumbnailsSettings.ui:66
 #, kde-format
 msgid "Activation:"
 msgstr "ئاكتىپلاش:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: settings/ThumbnailsSettings.ui:63
+#: settings/ThumbnailsSettings.ui:78
 #, kde-format
 msgid "Mouse hover plus"
 msgstr "چاشقىنەكتە نىشانلاپ+"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ThumbnailShift)
-#: settings/ThumbnailsSettings.ui:70
+#: settings/ThumbnailsSettings.ui:85
 #, kde-format
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ThumbnailAlt)
-#: settings/ThumbnailsSettings.ui:77
+#: settings/ThumbnailsSettings.ui:92
 #, kde-format
 msgid "Alt"
-msgstr ""
+msgstr "Alt"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ThumbnailCtrl)
-#: settings/ThumbnailsSettings.ui:84
+#: settings/ThumbnailsSettings.ui:99
 #, kde-format
 msgid "Ctrl"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EnableThumbnails)
-#: settings/ThumbnailsSettings.ui:93
-#, kde-format
-msgid "Enable thumbnails generation"
-msgstr "كىچىك سۈرەت ھاسىللاشنى قوزغىتىدۇ"
+msgstr "Ctrl"
 
 #: terminalDisplay/TerminalDisplay.cpp:708
 #, kde-format
 msgid "Size: %1 x %2"
 msgstr "چوڭلۇقى: %1 x %2"
 
-#: terminalDisplay/TerminalDisplay.cpp:2448
+#: terminalDisplay/TerminalDisplay.cpp:2447
 #, kde-format
 msgid "Are you sure you want to paste %1 character?"
 msgid_plural "Are you sure you want to paste %1 characters?"
 msgstr[0] "راستتىنلا %1 ھەرپنى چاپلامسىز؟"
 
-#: terminalDisplay/TerminalDisplay.cpp:2449
+#: terminalDisplay/TerminalDisplay.cpp:2448
 #, kde-format
 msgid "Confirm Paste"
 msgstr "چاپلاشنى جەزملە"
 
-#: terminalDisplay/TerminalDisplay.cpp:2482
+#: terminalDisplay/TerminalDisplay.cpp:2481
 #, kde-format
 msgid "End Of Text/Interrupt: may exit the current process"
 msgstr "تېكىست ئاخىرى/ئۈز: نۆۋەتتىكى جەرياندىن چېكىنىشى مۇمكىن"
 
-#: terminalDisplay/TerminalDisplay.cpp:2483
+#: terminalDisplay/TerminalDisplay.cpp:2482
 #, kde-format
 msgid "End Of Transmission: may exit the current process"
 msgstr "يەتكۈزۈش ئاخىرى: نۆۋەتتىكى جەرياندىن چېكىنىشى مۇمكىن"
 
-#: terminalDisplay/TerminalDisplay.cpp:2484
+#: terminalDisplay/TerminalDisplay.cpp:2483
 #, kde-format
 msgid "Bell: will try to emit an audible warning"
 msgstr "قوڭغۇراق: ئاۋازلىق ئاگاھلاندۇرۇش چىقىرىشنى سىنىشى مۇمكىن"
 
-#: terminalDisplay/TerminalDisplay.cpp:2485
+#: terminalDisplay/TerminalDisplay.cpp:2484
 #, kde-format
 msgid "Backspace"
-msgstr ""
+msgstr "Backspace"
 
-#: terminalDisplay/TerminalDisplay.cpp:2486
+#: terminalDisplay/TerminalDisplay.cpp:2485
 #, kde-format
 msgid "Device Control Three/XOFF: suspends output"
 msgstr "ئۈسكۈنە تىزگىنلەش 3/XOFF: چىقىرىشنى كېچىكتۈر"
 
-#: terminalDisplay/TerminalDisplay.cpp:2487
+#: terminalDisplay/TerminalDisplay.cpp:2486
 #, kde-format
 msgid "Substitute/Suspend: may suspend current process"
 msgstr "ئالماشتۇر/كېچىكتۈر: نۆۋەتتىكى جەرياننى كېچىكتۈرۈشى مۇمكىن"
 
-#: terminalDisplay/TerminalDisplay.cpp:2488
+#: terminalDisplay/TerminalDisplay.cpp:2487
 #, kde-format
 msgid "Escape: used for manipulating terminal state"
 msgstr "Escape: تېرمىنال ھالىتىگە مەشغۇلات قىلىشقا ئىشلىتىلىدۇ"
 
-#: terminalDisplay/TerminalDisplay.cpp:2489
+#: terminalDisplay/TerminalDisplay.cpp:2488
 #, kde-format
 msgid "File Separator/Quit: may abort the current process"
 msgstr "ھۆججەت بۆلگۈچ/چېكىن: نۆۋەتتىكى جەرياننى ئاخىرلاشتۇرۇشى مۇمكىن"
 
-#: terminalDisplay/TerminalDisplay.cpp:2512
+#: terminalDisplay/TerminalDisplay.cpp:2511
 #, kde-format
 msgid ""
 "The text you're trying to paste contains hidden control characters, do you "
@@ -3574,49 +3615,52 @@ msgid ""
 msgstr ""
 "چاپلىماقچى بولغان تېكىستتە يوشۇرۇن تىزگىنلەش ھەرپى بار، ئۇلارنى سۈزۈۋېتەمسىز؟"
 
-#: terminalDisplay/TerminalDisplay.cpp:2515
+#: terminalDisplay/TerminalDisplay.cpp:2514
 #, kde-format
 msgctxt "@title"
 msgid "Confirm Paste"
 msgstr "چاپلاشنى جەزملە"
 
-#: terminalDisplay/TerminalDisplay.cpp:2516
+#: terminalDisplay/TerminalDisplay.cpp:2515
 #, kde-format
 msgctxt "@action:button"
 msgid "Paste &without control characters"
 msgstr "تىزگىنلەش بەلگىسىنى چىقىرىۋېتىپ چاپلا(&W)"
 
-#: terminalDisplay/TerminalDisplay.cpp:2517
+#: terminalDisplay/TerminalDisplay.cpp:2516
 #, kde-format
 msgctxt "@action:button"
 msgid "&Paste everything"
 msgstr "ھەممىنى چاپلا(&P)"
 
-#: terminalDisplay/TerminalDisplay.cpp:2518
+#: terminalDisplay/TerminalDisplay.cpp:2517
 #, kde-format
 msgctxt "@action:button"
 msgid "&Cancel"
 msgstr "ۋاز كەچ(&C)"
 
-#: terminalDisplay/TerminalDisplay.cpp:2752
+#: terminalDisplay/TerminalDisplay.cpp:2751
 #, kde-format
 msgid ""
 "<qt>Output has been <a href=\"https://en.wikipedia.org/wiki/"
 "Software_flow_control\">suspended</a> by pressing Ctrl+S. Press <b>Ctrl+Q</"
 "b> to resume.</qt>"
 msgstr ""
+"<qt>چىقىرىشنى Ctrl+S <a href=\"https://en.wikipedia.org/wiki/"
+"Software_flow_control\">كېچىكتۈر</a> دى. <b>Ctrl+Q</b> بېسىلسا "
+"داۋاملاشتۇرىدۇ.</qt>"
 
-#: terminalDisplay/TerminalDisplay.cpp:2807
+#: terminalDisplay/TerminalDisplay.cpp:2806
 #, kde-format
 msgid "This terminal is read-only."
 msgstr "بۇ تېرمىنالنى ئوقۇشقىلا بولىدۇ."
 
-#: terminalDisplay/TerminalDisplay.cpp:3213
+#: terminalDisplay/TerminalDisplay.cpp:3212
 #, kde-format
 msgid "Change &Directory To"
 msgstr "مۇندەرىجە ئۆزگەرت(&D)"
 
-#: terminalDisplay/TerminalDisplay.cpp:3248
+#: terminalDisplay/TerminalDisplay.cpp:3247
 #, kde-format
 msgid "&Paste Location"
 msgstr "چاپلاش ئورنى(&P)"
@@ -3872,6 +3916,8 @@ msgid ""
 "A problem occurred when saving the Layout.\n"
 "%1"
 msgstr ""
+"جايلاشتۇرۇشنى ساقلاۋاتقاندا مەسىلە كۆرۈلدى.\n"
+"%1"
 
 #: ViewManager.cpp:1399
 #, kde-format
@@ -3880,6 +3926,8 @@ msgid ""
 "A problem occurred when loading the Layout.\n"
 "%1"
 msgstr ""
+"جايلاشتۇرۇشنى يۈكلەۋاتقاندا مەسىلە كۆرۈلدى.\n"
+"%1"
 
 #: ViewManager.cpp:1410
 #, kde-format
@@ -3893,6 +3941,8 @@ msgid ""
 "No keyboard translator available.  The information needed to convert key "
 "presses into characters to send to the terminal is missing."
 msgstr ""
+"ھەرپتاختا تەرجىمانى تېپىلمىدى. بېسىلغان كۇنۇپكىنى ھەرپكە ئايلاندۇرۇپ "
+"تېرمىنالغا يوللاپ بېرىدىغان چاغدىكى ئۇچۇر يوق."
 
 #. i18n: ectx: property (text), widget (QLabel, urlHintsLabel)
 #: widgets/EditProfileAdvancedPage.ui:19
@@ -3905,28 +3955,28 @@ msgstr "تور ئادرېس ئەسكەرتىشىنى كۆرسىتىدىغان ب
 #, kde-format
 msgctxt "key on keyboard"
 msgid "Shift"
-msgstr ""
+msgstr "Shift"
 
 #. i18n: ectx: property (text), widget (QToolButton, urlHintsModifierCtrl)
 #: widgets/EditProfileAdvancedPage.ui:70
 #, kde-format
 msgctxt "key on keyboard"
 msgid "Ctrl"
-msgstr ""
+msgstr "Ctrl"
 
 #. i18n: ectx: property (text), widget (QToolButton, urlHintsModifierAlt)
 #: widgets/EditProfileAdvancedPage.ui:89
 #, kde-format
 msgctxt "key on keyboard"
 msgid "Alt"
-msgstr ""
+msgstr "Alt"
 
 #. i18n: ectx: property (text), widget (QToolButton, urlHintsModifierMeta)
 #: widgets/EditProfileAdvancedPage.ui:108
 #, kde-format
 msgctxt "key on keyboard"
 msgid "Meta"
-msgstr ""
+msgstr "Meta"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: widgets/EditProfileAdvancedPage.ui:154
@@ -3936,102 +3986,104 @@ msgid "Miscellaneous:"
 msgstr "باشقىلار:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableReverseUrlHints)
-#: widgets/EditProfileAdvancedPage.ui:164
+#: widgets/EditProfileAdvancedPage.ui:166
 #, kde-format
 msgid "Number URL hints in reverse, starting from the bottom"
 msgstr ""
 "ئاستىدىن باشلاپ تور ئادرېس ئەسكەرتىشىگە ئەكسى يۆنىلىشتە تەرتىپ نومۇرى بېرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableReverseUrlHints)
-#: widgets/EditProfileAdvancedPage.ui:167
+#: widgets/EditProfileAdvancedPage.ui:169
 #, kde-format
 msgid "Reverse URL hint numbering"
 msgstr "تور ئادرېسى ئەسكەرتىشىنى ئەكسى يۆنىلىشتە تەرتىپ نومۇرى بېرىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableBlinkingTextButton)
-#: widgets/EditProfileAdvancedPage.ui:180
+#: widgets/EditProfileAdvancedPage.ui:182
 #, kde-format
 msgid "Allow terminal programs to create blinking sections of text"
 msgstr "تېرمىنال پىروگراممىسى بۆلەك تېكىستنى لىپىلداتسا بولىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableBlinkingTextButton)
-#: widgets/EditProfileAdvancedPage.ui:183
+#: widgets/EditProfileAdvancedPage.ui:185
 #, kde-format
 msgid "Allow blinking text"
 msgstr "تېكىستنىڭ لىپىلدىشىغا يول قويىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableFlowControlButton)
-#: widgets/EditProfileAdvancedPage.ui:196
+#: widgets/EditProfileAdvancedPage.ui:198
 #, kde-format
 msgid "Allow the output to be suspended by pressing Ctrl+S"
 msgstr "ئېكراندا ئۇچۇر چىقىۋاتقاندا Ctrl+S نى بېسىپ توڭلىتىشىغا يول قويىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableFlowControlButton)
-#: widgets/EditProfileAdvancedPage.ui:199
+#: widgets/EditProfileAdvancedPage.ui:201
 #, kde-format
 msgid "Flow control"
 msgstr "ئېقىمنى تىزگىنلەش"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableKittyKeyboardButton)
-#: widgets/EditProfileAdvancedPage.ui:212
+#: widgets/EditProfileAdvancedPage.ui:214
 #, kde-format
 msgid ""
 "Allow terminal programs to use the Kitty keyboard protocol for enhanced "
 "keyboard input"
 msgstr ""
+"تېرمىنال پىروگراممىسىنىڭ Kitty ھەرپتاختا كېلىشىمىنى ئىشلىتىپ ھەرپتاختا "
+"كىرگۈزۈش ئىقتىدارىنى كۈچەيتىشىگە يول قويىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableKittyKeyboardButton)
-#: widgets/EditProfileAdvancedPage.ui:215
+#: widgets/EditProfileAdvancedPage.ui:217
 #, kde-format
 msgid "Kitty keyboard protocol"
-msgstr ""
+msgstr "Kitty ھەرپتاختا كېلىشىمى"
 
 #. i18n: ectx: property (text), widget (QLabel, label_14)
-#: widgets/EditProfileAdvancedPage.ui:238
+#: widgets/EditProfileAdvancedPage.ui:242
 #, kde-format
 msgid "&Default character encoding:"
 msgstr "كۆڭۈلدىكى ھەرپ كودلىنىشى(&D):"
 
 #. i18n: ectx: property (text), widget (QLabel, peekPrimaryLabel)
-#: widgets/EditProfileAdvancedPage.ui:258
+#: widgets/EditProfileAdvancedPage.ui:262
 #, kde-format
 msgid "Shortcut for peeking the primary screen:"
 msgstr "ئاساسىي ئېكراننى تېز زىيارەت تېزلەتمىسى:"
 
 #. i18n: ectx: property (text), widget (QLabel, autoSaveIntervalLabel)
-#: widgets/EditProfileAdvancedPage.ui:271
+#: widgets/EditProfileAdvancedPage.ui:282
 #, kde-format
 msgid "Set interval between autosaves:"
 msgstr "ئۆزلۈكىدىن ساقلاش ئارىلىقىنىڭ تەڭشىكى:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, autoSaveIntervalWidget)
-#: widgets/EditProfileAdvancedPage.ui:278
+#: widgets/EditProfileAdvancedPage.ui:289
 #, kde-format
 msgid " ms"
-msgstr ""
+msgstr " ms"
 
 #. i18n: ectx: property (text), widget (QLabel, label_linenums)
-#: widgets/EditProfileAdvancedPage.ui:291
+#: widgets/EditProfileAdvancedPage.ui:302
 #, kde-format
 msgid "Line Numbers:"
 msgstr "قۇر نومۇرى:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, lineNumsNever)
-#: widgets/EditProfileAdvancedPage.ui:301
+#: widgets/EditProfileAdvancedPage.ui:314
 #, kde-format
 msgctxt "Never"
 msgid "&Never"
 msgstr "ھەرگىز(&N)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, lineNumsURL)
-#: widgets/EditProfileAdvancedPage.ui:311
+#: widgets/EditProfileAdvancedPage.ui:324
 #, kde-format
 msgctxt "When showing URL hints"
 msgid "When &URL hints show"
 msgstr "تور ئادرېس ئەسكەرتىشى كۆرۈنگەندە(&U)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, lineNumsAlways)
-#: widgets/EditProfileAdvancedPage.ui:321
+#: widgets/EditProfileAdvancedPage.ui:334
 #, kde-format
 msgctxt "Always"
 msgid "A&lways"
@@ -4067,8 +4119,8 @@ msgstr "تاللانغان رەڭ لايىھەسىنى تەھرىرلەيدۇ"
 #. i18n: ectx: property (text), widget (QPushButton, textEditorCustomBtn)
 #. i18n: ectx: property (text), widget (QPushButton, editColorSchemeButton)
 #: widgets/EditProfileAppearancePage.ui:82
-#: widgets/EditProfileGeneralPage.ui:276 widgets/EditProfileKeyboardPage.ui:73
-#: widgets/EditProfileMousePage.ui:395
+#: widgets/EditProfileGeneralPage.ui:231 widgets/EditProfileKeyboardPage.ui:73
+#: widgets/EditProfileMousePage.ui:433
 #, kde-format
 msgid "Edit..."
 msgstr "تەھرىر…"
@@ -4160,96 +4212,96 @@ msgid "Cursor"
 msgstr "نۇربەلگە"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: widgets/EditProfileAppearancePage.ui:229
+#: widgets/EditProfileAppearancePage.ui:245
 #, kde-format
 msgid "Shape:"
 msgstr "شەكىل:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cursorShapeBlock)
-#: widgets/EditProfileAppearancePage.ui:239
+#: widgets/EditProfileAppearancePage.ui:257
 #, kde-format
 msgctxt "A solid rectangular"
 msgid "Block"
 msgstr "بۆلەك"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cursorShapeIBeam)
-#: widgets/EditProfileAppearancePage.ui:249
+#: widgets/EditProfileAppearancePage.ui:267
 #, kde-format
 msgctxt "A vertical line on the left edge"
 msgid "I-Beam"
-msgstr ""
+msgstr "I-Beam"
 
 #. i18n: ectx: property (text), widget (QRadioButton, cursorShapeUnderline)
-#: widgets/EditProfileAppearancePage.ui:259
+#: widgets/EditProfileAppearancePage.ui:277
 #, kde-format
 msgctxt "A hortizonal line on the bottom edge"
 msgid "Underline"
 msgstr "ئاستى سىزىق"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: widgets/EditProfileAppearancePage.ui:291
+#: widgets/EditProfileAppearancePage.ui:295
 #, kde-format
 msgctxt "Cursor color options"
 msgid "Color:"
 msgstr "رەڭ:"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, autoCursorColorButton)
-#: widgets/EditProfileAppearancePage.ui:307
+#: widgets/EditProfileAppearancePage.ui:313
 #, kde-format
 msgid "Set the cursor to match the color of the character underneath it."
 msgstr ""
 "نۇر بەلگىنىڭ ئاستىدىكى ھەرپنىڭ رەڭگىگە ماسلاشتۇرۇپ نۇر بەلگىنى بەلگىلەيدۇ."
 
 #. i18n: ectx: property (text), widget (QRadioButton, autoCursorColorButton)
-#: widgets/EditProfileAppearancePage.ui:310
+#: widgets/EditProfileAppearancePage.ui:316
 #, kde-format
 msgid "Match current character"
 msgstr "نۆۋەتتىكى ھەرپكە ماسلاش"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, customCursorColorButton)
-#: widgets/EditProfileAppearancePage.ui:326
+#: widgets/EditProfileAppearancePage.ui:332
 #, kde-format
 msgid "Use a custom, fixed color for the cursor"
 msgstr "نۇربەلگە ئۈچۈن ئىختىيارى، مۇقىم رەڭ ئىشلىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, customCursorColorButton)
-#: widgets/EditProfileAppearancePage.ui:329
+#: widgets/EditProfileAppearancePage.ui:335
 #, kde-format
 msgid "Custom cursor color"
 msgstr "ئىختىيارى نۇر بەلگە رەڭگى"
 
 #. i18n: ectx: property (text), widget (QLabel, customCursorColorLabel)
-#: widgets/EditProfileAppearancePage.ui:360
+#: widgets/EditProfileAppearancePage.ui:366
 #, kde-format
 msgid "Cursor:"
 msgstr "نۇر بەلگە:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customColorSelectButton)
-#: widgets/EditProfileAppearancePage.ui:373
+#: widgets/EditProfileAppearancePage.ui:379
 #, kde-format
 msgid "Select the color used to draw the cursor"
 msgstr "نۇربەلگىنى سىزىشتا ئىشلىتىدىغان رەڭنى تاللايدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, customCursorTextColorLabel)
-#: widgets/EditProfileAppearancePage.ui:393
+#: widgets/EditProfileAppearancePage.ui:399
 #, kde-format
 msgid "Text:"
 msgstr "تېكىست:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, customTextColorSelectButton)
-#: widgets/EditProfileAppearancePage.ui:406
+#: widgets/EditProfileAppearancePage.ui:412
 #, kde-format
 msgid "Select the color used to draw the character underneath the cursor"
 msgstr "نۇر بەلگىنىڭ ئاستىدىكى ھەرپنى سىزىشتا ئىشلىتىدىغان رەڭنى تاللايدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: widgets/EditProfileAppearancePage.ui:431
+#: widgets/EditProfileAppearancePage.ui:423
 #, kde-format
 msgid "Blinking:"
 msgstr "چاقناش:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableBlinkingCursorButton)
-#: widgets/EditProfileAppearancePage.ui:447
+#: widgets/EditProfileAppearancePage.ui:439
 #, kde-format
 msgid "Make the cursor blink regularly"
 msgstr "نۇربەلگىنى قەرەللىك چاقنىتىدۇ"
@@ -4257,41 +4309,83 @@ msgstr "نۇربەلگىنى قەرەللىك چاقنىتىدۇ"
 #. i18n: ectx: property (text), widget (QCheckBox, enableBlinkingCursorButton)
 #. i18n: ectx: property (text), widget (QCheckBox, enableAnimatingCursorButton)
 #. i18n: ectx: property (text), widget (QCheckBox, alignToCenterButton)
-#: widgets/EditProfileAppearancePage.ui:450
-#: widgets/EditProfileAppearancePage.ui:476
-#: widgets/EditProfileAppearancePage.ui:759
+#: widgets/EditProfileAppearancePage.ui:442
+#: widgets/EditProfileAppearancePage.ui:468
+#: widgets/EditProfileAppearancePage.ui:546
 #, kde-format
 msgid "Enabled"
 msgstr "قوزغىتىلغان"
 
 #. i18n: ectx: property (text), widget (QLabel, label_12)
-#: widgets/EditProfileAppearancePage.ui:457
+#: widgets/EditProfileAppearancePage.ui:449
 #, kde-format
 msgid "Animation:"
 msgstr "جانلاندۇرۇم:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableAnimatingCursorButton)
-#: widgets/EditProfileAppearancePage.ui:473
+#: widgets/EditProfileAppearancePage.ui:465
 #, kde-format
 msgid "Make the cursor animate smoothly"
 msgstr "نۇر بەلگىنى سىلىق ھەرىكەتلەندۈرىدۇ"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_2)
 #. i18n: ectx: attribute (title), widget (QWidget, miscTab)
-#: widgets/EditProfileAppearancePage.ui:499 widgets/EditProfileMousePage.ui:327
+#: widgets/EditProfileAppearancePage.ui:510 widgets/EditProfileMousePage.ui:346
 #, kde-format
 msgctxt "Items that do not fit in other categories"
 msgid "Miscellaneous"
 msgstr "باشقا"
 
+#. i18n: ectx: property (title), widget (QGroupBox, contentsGroup)
+#: widgets/EditProfileAppearancePage.ui:521
+#, kde-format
+msgctxt "@title:group"
+msgid "Terminal contents"
+msgstr "تېرمىنال مەزمۇنى"
+
+#. i18n: ectx: property (text), widget (QLabel, lineSpacingLabel)
+#: widgets/EditProfileAppearancePage.ui:533
+#, kde-format
+msgid "Line spacing:"
+msgstr "قۇر ئارىلىقى:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: widgets/EditProfileAppearancePage.ui:559
+#, kde-format
+msgid "Margins:"
+msgstr "ھاشىيە:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, marginsSpinner)
+#. i18n: ectx: property (suffix), widget (QSpinBox, lineSpacingSpinner)
+#. i18n: ectx: property (suffix), widget (QSpinBox, badgeFontSizeSpinner)
+#: widgets/EditProfileAppearancePage.ui:577
+#: widgets/EditProfileAppearancePage.ui:613
+#: widgets/EditProfileAppearancePage.ui:1302
+#, kde-format
+msgctxt "(pixels) visual size unit"
+msgid " px"
+msgstr " px"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, lineSpacingSpinner)
+#: widgets/EditProfileAppearancePage.ui:610
+#, kde-format
+msgid "The number of pixels between two lines"
+msgstr "ئىككى قۇر ئارىسىدىكى پىكسېل سانى"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: widgets/EditProfileAppearancePage.ui:647
+#, kde-format
+msgid "Align to center:"
+msgstr "ئوتتۇرىغا توغرىلا:"
+
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: widgets/EditProfileAppearancePage.ui:510
+#: widgets/EditProfileAppearancePage.ui:681
 #, kde-format
 msgid "Window:"
 msgstr "كۆزنەك:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, showTerminalSizeHintButton)
-#: widgets/EditProfileAppearancePage.ui:517
+#: widgets/EditProfileAppearancePage.ui:690
 #, kde-format
 msgid ""
 "Show terminal size in columns and lines in the center of window after "
@@ -4301,149 +4395,114 @@ msgstr ""
 "سانىنى كۆرسىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, showTerminalSizeHintButton)
-#: widgets/EditProfileAppearancePage.ui:520
+#: widgets/EditProfileAppearancePage.ui:693
 #, kde-format
 msgid "Show hint for terminal size after resizing"
 msgstr ""
 "كۆزنەك چوڭلۇقىنى تەڭشىگەندىن كېيىن تېرمىنال چوڭلۇقىنىڭ ئەسكەرتىشىنى كۆرسىتىدۇ"
 
-#. i18n: ectx: property (text), widget (QCheckBox, invertSelectionColorsCheckbox)
-#: widgets/EditProfileAppearancePage.ui:527
+#. i18n: ectx: property (text), widget (QCheckBox, displayVerticalLine)
+#: widgets/EditProfileAppearancePage.ui:702
 #, kde-format
-msgid "Always invert the colors of selected text"
-msgstr "تاللانغان تېكىستنىڭ رەڭگىنى ھەمىشە ئەكسىگە ئايلاندۇرىدۇ"
-
-#. i18n: ectx: property (text), widget (QLabel, dimLabel)
-#: widgets/EditProfileAppearancePage.ui:536
-#, kde-format
-msgid "Darkening strength:"
-msgstr "قارايتىش كۈچلۈكلۈكى:"
-
-#. i18n: ectx: property (text), widget (QLabel, borderLabel)
-#: widgets/EditProfileAppearancePage.ui:569
-#, kde-format
-msgctxt "Border color options"
-msgid "Color:"
-msgstr "رەڭ:"
-
-#. i18n: ectx: property (toolTip), widget (KColorButton, focusBorderColor)
-#: widgets/EditProfileAppearancePage.ui:585
-#, kde-format
-msgid "Select the color used to draw the border"
-msgstr "گىرۋەك سىزىشتا ئىشلىتىدىغان رەڭنى تاللايدۇ"
+msgid "Display Vertical line at column:"
+msgstr "رەتتە تىك سىزىق كۆرسىتىدۇ:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_10)
-#: widgets/EditProfileAppearancePage.ui:607
+#: widgets/EditProfileAppearancePage.ui:733
 #, kde-format
 msgid "Inactive Terminals:"
 msgstr "پاسسىپ تېرمىنال:"
 
-#. i18n: ectx: property (text), widget (QLabel, label_11)
-#: widgets/EditProfileAppearancePage.ui:617
-#, kde-format
-msgid "Active Terminals:"
-msgstr "ئاكتىپ تېرمىنال:"
-
-#. i18n: ectx: property (title), widget (QGroupBox, contentsGroup)
-#: widgets/EditProfileAppearancePage.ui:627
-#, kde-format
-msgctxt "@title:group"
-msgid "Terminal contents"
-msgstr "تېرمىنال مەزمۇنى"
-
-#. i18n: ectx: property (text), widget (QLabel, lineSpacingLabel)
-#: widgets/EditProfileAppearancePage.ui:639
-#, kde-format
-msgid "Line spacing:"
-msgstr "قۇر ئارىلىقى:"
-
-#. i18n: ectx: property (toolTip), widget (QSpinBox, lineSpacingSpinner)
-#: widgets/EditProfileAppearancePage.ui:657
-#, kde-format
-msgid "The number of pixels between two lines"
-msgstr "ئىككى قۇر ئارىسىدىكى پىكسېل سانى"
-
-#. i18n: ectx: property (suffix), widget (QSpinBox, lineSpacingSpinner)
-#. i18n: ectx: property (suffix), widget (QSpinBox, marginsSpinner)
-#. i18n: ectx: property (suffix), widget (QSpinBox, badgeFontSizeSpinner)
-#: widgets/EditProfileAppearancePage.ui:660
-#: widgets/EditProfileAppearancePage.ui:712
-#: widgets/EditProfileAppearancePage.ui:1239
-#, kde-format
-msgctxt "(pixels) visual size unit"
-msgid " px"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QLabel, label_4)
-#: widgets/EditProfileAppearancePage.ui:694
-#, kde-format
-msgid "Margins:"
-msgstr "ھاشىيە:"
-
-#. i18n: ectx: property (text), widget (QLabel, label_5)
-#: widgets/EditProfileAppearancePage.ui:746
-#, kde-format
-msgid "Align to center:"
-msgstr "ئوتتۇرىغا توغرىلا:"
-
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dimWhenInactiveCheckbox)
-#: widgets/EditProfileAppearancePage.ui:769
+#: widgets/EditProfileAppearancePage.ui:745
 #, kde-format
 msgid "Indicate whether the window is active by dimming the colors"
 msgstr ""
 "رەڭنى غۇۋالاشتۇرۇش ئارقىلىق كۆزنەكنىڭ ئاكتىپ ياكى ئەمەسلىكىنى ئەكس ئەتتۈرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, dimWhenInactiveCheckbox)
-#: widgets/EditProfileAppearancePage.ui:772
+#: widgets/EditProfileAppearancePage.ui:748
 #, kde-format
 msgid "Darken"
 msgstr "قارايت"
 
+#. i18n: ectx: property (text), widget (QLabel, dimLabel)
+#: widgets/EditProfileAppearancePage.ui:757
+#, kde-format
+msgid "Darkening strength:"
+msgstr "قارايتىش كۈچلۈكلۈكى:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: widgets/EditProfileAppearancePage.ui:784
+#, kde-format
+msgid "Active Terminals:"
+msgstr "ئاكتىپ تېرمىنال:"
+
 #. i18n: ectx: property (toolTip), widget (QCheckBox, borderWhenActiveCheckbox)
-#: widgets/EditProfileAppearancePage.ui:779
+#: widgets/EditProfileAppearancePage.ui:796
 #, kde-format
 msgid "Indicate whether the window is active by drawing a border"
 msgstr ""
 "گىرۋەكنى سىزىش ئارقىلىق كۆزنەكنىڭ ئاكتىپ ياكى ئەمەسلىكىنى ئەكس ئەتتۈرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, borderWhenActiveCheckbox)
-#: widgets/EditProfileAppearancePage.ui:782
+#: widgets/EditProfileAppearancePage.ui:799
 #, kde-format
 msgid "Border"
 msgstr "گىرۋەك"
 
-#. i18n: ectx: property (text), widget (QCheckBox, displayVerticalLine)
-#: widgets/EditProfileAppearancePage.ui:824
+#. i18n: ectx: property (text), widget (QLabel, borderLabel)
+#: widgets/EditProfileAppearancePage.ui:814
 #, kde-format
-msgid "Display Vertical line at column:"
-msgstr "رەتتە تىك سىزىق كۆرسىتىدۇ:"
+msgctxt "Border color options"
+msgid "Color:"
+msgstr "رەڭ:"
+
+#. i18n: ectx: property (toolTip), widget (KColorButton, focusBorderColor)
+#: widgets/EditProfileAppearancePage.ui:830
+#, kde-format
+msgid "Select the color used to draw the border"
+msgstr "گىرۋەك سىزىشتا ئىشلىتىدىغان رەڭنى تاللايدۇ"
+
+#. i18n: ectx: property (text), widget (QCheckBox, invertSelectionColorsCheckbox)
+#: widgets/EditProfileAppearancePage.ui:854
+#, kde-format
+msgid "Always invert the colors of selected text"
+msgstr "تاللانغان تېكىستنىڭ رەڭگىنى ھەمىشە ئەكسىگە ئايلاندۇرىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QWidget, CTLtab)
-#: widgets/EditProfileAppearancePage.ui:869
+#: widgets/EditProfileAppearancePage.ui:882
 #, kde-format
 msgid "<html><head/><body><p>Complex Text Layout</p></body></html>"
 msgstr "<html><head/><body><p>مۇرەككەپ تېكىست جايلاشتۇرۇش</p></body></html>"
 
 #. i18n: ectx: attribute (title), widget (QWidget, CTLtab)
-#: widgets/EditProfileAppearancePage.ui:872
+#: widgets/EditProfileAppearancePage.ui:885
 #, kde-format
 msgid "Complex Text Layout"
 msgstr "مۇرەككەپ تېكىست جايلاشتۇرۇش"
 
+#. i18n: ectx: property (text), widget (QLabel, charactersLabel)
+#: widgets/EditProfileAppearancePage.ui:909
+#, fuzzy, kde-format
+#| msgid "Word characters:"
+msgid "Characters:"
+msgstr "سۆزدىكى ھەرپ:"
+
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordMode)
-#: widgets/EditProfileAppearancePage.ui:887
+#: widgets/EditProfileAppearancePage.ui:924
 #, kde-format
 msgid "Enable word mode text rendering"
 msgstr "سۆز شەكلىدە تېكىست شەكىللەندۈرۈشنى قوزغىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, wordMode)
-#: widgets/EditProfileAppearancePage.ui:890
+#: widgets/EditProfileAppearancePage.ui:927
 #, kde-format
 msgid "Word mode"
 msgstr "سۆز شەكلى"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordModeAttr)
-#: widgets/EditProfileAppearancePage.ui:903
+#: widgets/EditProfileAppearancePage.ui:940
 #, kde-format
 msgid ""
 "Ignore attribute changes mid-word (otherwise, attribute changes break word "
@@ -4453,71 +4512,83 @@ msgstr ""
 "شەكىللەندۈرۈۋاتقاندا خاسلىق ئۆزگىرىشىگە يولۇقسا سۆزنى پارچىلايدۇ)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, wordModeAttr)
-#: widgets/EditProfileAppearancePage.ui:906
+#: widgets/EditProfileAppearancePage.ui:943
 #, kde-format
 msgid "Use the same attributes for whole word"
 msgstr "پۈتكۈل سۆزگە ئوخشاش خاسلىقنى ئىشلىتىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordModeAscii)
-#: widgets/EditProfileAppearancePage.ui:919
+#: widgets/EditProfileAppearancePage.ui:956
 #, kde-format
 msgid "Render words of ASCII characters together"
 msgstr "ASCII ھەرپلىك سۆزنى بىرلىكتە شەكىللەندۈرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, wordModeAscii)
-#: widgets/EditProfileAppearancePage.ui:922
+#: widgets/EditProfileAppearancePage.ui:959
 #, kde-format
 msgid "ASCII characters "
 msgstr "ASCII ھەرپ "
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordModeCoding)
-#: widgets/EditProfileAppearancePage.ui:935
+#: widgets/EditProfileAppearancePage.ui:972
 #, kde-format
 msgid ""
 "Render words made of characters that usually appear in coding ligatures "
 "together."
 msgstr ""
+"ئادەتتە پىروگرامما تۈزۈشتە كۆرۈلىدىغان ھەرپ بىرىكمىسىنى سۆز سۈپىتىدە "
+"ھاسىللايدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, wordModeCoding)
-#: widgets/EditProfileAppearancePage.ui:938
+#: widgets/EditProfileAppearancePage.ui:975
 #, kde-format
 msgid "Coding ligatures characters"
-msgstr ""
+msgstr "بىرىكمە ھەرپنى كودلاش"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, wordModeBrahmic)
-#: widgets/EditProfileAppearancePage.ui:951
+#: widgets/EditProfileAppearancePage.ui:988
 #, kde-format
 msgid "Render words of Brahmic scripts characters together"
 msgstr "بىراھمى يېزىقىدىكى ھەرپنى بىرلىكتە سۆز بويىچە شەكىللەندۈرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, wordModeBrahmic)
-#: widgets/EditProfileAppearancePage.ui:954
+#: widgets/EditProfileAppearancePage.ui:991
 #, kde-format
 msgid "Brahmic scripts characters"
 msgstr "بىراھمى يېزىقىدىكى ھەرپ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, fontHinting)
-#: widgets/EditProfileAppearancePage.ui:967
+#: widgets/EditProfileAppearancePage.ui:1004
 #, kde-format
 msgid ""
 "Apply hinting to glyphs when rendering, which may improve the legibility of "
 "certain fonts with some displays"
 msgstr ""
+"خەت نۇسخىسىنى ھاسىللىغاندا زىل تەڭشەشنى قوللىنىدۇ، بۇ بەزى خەت نۇسخىسىنىڭ "
+"بەزى ئېكراندىكى ئوقۇشچانلىقىنى ياخشىلايدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, fontHinting)
-#: widgets/EditProfileAppearancePage.ui:970
+#: widgets/EditProfileAppearancePage.ui:1007
 #, kde-format
 msgid "Font hinting"
-msgstr ""
+msgstr "خەت نۇسخا زىل تەڭشەش"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
-#: widgets/EditProfileAppearancePage.ui:983
+#: widgets/EditProfileAppearancePage.ui:1022
 #, kde-format
 msgid "Emoji Font:"
 msgstr "چىراي ئىپادە خەت نۇسخا:"
 
+#. i18n: ectx: property (text), widget (QLabel, renderingLabel)
+#: widgets/EditProfileAppearancePage.ui:1048
+#, fuzzy, kde-format
+#| msgctxt "A hortizonal line on the bottom edge"
+#| msgid "Underline"
+msgid "Rendering:"
+msgstr "ئاستى سىزىق"
+
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableBidiRenderingButton)
-#: widgets/EditProfileAppearancePage.ui:1009
+#: widgets/EditProfileAppearancePage.ui:1063
 #, kde-format
 msgid ""
 "Enable Bi-Directional display on terminals (valid for Arabic, Farsi or "
@@ -4527,91 +4598,79 @@ msgstr ""
 "ۋە ئۇيغۇرچىغا ئىناۋەتلىك)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableBidiRenderingButton)
-#: widgets/EditProfileAppearancePage.ui:1012
+#: widgets/EditProfileAppearancePage.ui:1066
 #, kde-format
 msgid "Bi-Directional text rendering"
 msgstr "قوش يۆنىلىش بويىچە تېكىست شەكىللەندۈرۈش"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, bidiLineLTR)
-#: widgets/EditProfileAppearancePage.ui:1025
+#: widgets/EditProfileAppearancePage.ui:1079
 #, kde-format
 msgid "Lines are always LTR, rather than determined by first strong character"
 msgstr "قۇر دائىم سولدىن ئوڭغا، مۇناسىۋەتلىك تىزگىنلەش ھەرپىگە پەرۋا قىلمايدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, bidiLineLTR)
-#: widgets/EditProfileAppearancePage.ui:1028
+#: widgets/EditProfileAppearancePage.ui:1082
 #, kde-format
 msgid "force LTR line direction"
 msgstr "مەجبۇرىي سولدىن ئوڭغا يۆنىلىشتە"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableBidiTableDirOverrideButton)
-#: widgets/EditProfileAppearancePage.ui:1041
+#: widgets/EditProfileAppearancePage.ui:1095
 #, kde-format
 msgid "Treat table drawing characters as strong LTR."
 msgstr ""
 "جەدۋەل سىزىش بەلگىسىنى مەجبۇرىي سولدىن ئوڭغا يۆنىلىشتە دەپ مۇئامىلە قىلىدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableBidiTableDirOverrideButton)
-#: widgets/EditProfileAppearancePage.ui:1044
+#: widgets/EditProfileAppearancePage.ui:1098
 #, kde-format
 msgid "Table characters BiDi mode override"
 msgstr "جەدۋەل بەلگىسى قوش يۆنىلىش ھالىتىدە قاپلايدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ignoreWcWidth)
-#: widgets/EditProfileAppearancePage.ui:1057
+#: widgets/EditProfileAppearancePage.ui:1111
 #, kde-format
 msgid "Ignore wcwidth of problematic characters"
 msgstr "مەسىلە بار ھەرپنىڭ wcwidth غا پەرۋا قىلمايدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, ignoreWcWidth)
-#: widgets/EditProfileAppearancePage.ui:1060
+#: widgets/EditProfileAppearancePage.ui:1114
 #, kde-format
 msgid "Override wcwidth"
 msgstr "wcwidth نى قاپلايدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QWidget, badgeTab)
-#: widgets/EditProfileAppearancePage.ui:1081
+#: widgets/EditProfileAppearancePage.ui:1158
 #, kde-format
 msgid "<html><head/><body><p>Badge overlay options</p></body></html>"
 msgstr "<html><head/><body><p>تارتۇق دەستىلەش تاللانمىسى</p></body></html>"
 
 #. i18n: ectx: attribute (title), widget (QWidget, badgeTab)
 #. i18n: ectx: property (text), widget (QCheckBox, badgeEnabled)
-#: widgets/EditProfileAppearancePage.ui:1084
-#: widgets/EditProfileAppearancePage.ui:1114
+#: widgets/EditProfileAppearancePage.ui:1161
+#: widgets/EditProfileAppearancePage.ui:1425
 #, kde-format
 msgid "Badge Overlay"
 msgstr "تارتۇق دەستىلەش"
 
-#. i18n: ectx: property (text), widget (QLabel, badgeOverlayLabel)
-#: widgets/EditProfileAppearancePage.ui:1094
-#, kde-format
-msgid "Badge Overlay Options"
-msgstr "تارتۇق دەستىلەش تاللانمىسى"
-
-#. i18n: ectx: property (toolTip), widget (QCheckBox, badgeEnabled)
-#: widgets/EditProfileAppearancePage.ui:1111
-#, kde-format
-msgid "Enable badge overlay rendering"
-msgstr "تارتۇق دەستىلەپ شەكىللەندۈرۈشنى قوزغىتىدۇ"
-
 #. i18n: ectx: property (toolTip), widget (QLabel, badge_label_1)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, badgeTextEdit)
-#: widgets/EditProfileAppearancePage.ui:1121
-#: widgets/EditProfileAppearancePage.ui:1142
+#: widgets/EditProfileAppearancePage.ui:1185
+#: widgets/EditProfileAppearancePage.ui:1208
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Default text of badge."
 msgstr "تارتۇقنىڭ كۆڭۈلدىكى تېكىستى."
 
 #. i18n: ectx: property (text), widget (QLabel, badge_label_1)
-#: widgets/EditProfileAppearancePage.ui:1124
+#: widgets/EditProfileAppearancePage.ui:1188
 #, kde-format
 msgid "Badge text:"
 msgstr "تارتۇق تېكىستى:"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeVariablesHelpLabel)
-#: widgets/EditProfileAppearancePage.ui:1150
+#: widgets/EditProfileAppearancePage.ui:1215
 #, kde-format
 msgid ""
 "<html><head/><body><p><small><b>Available variables:</b> \\(session.title), "
@@ -4625,7 +4684,7 @@ msgstr ""
 "html>"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeEscapeSequenceHelpLabel)
-#: widgets/EditProfileAppearancePage.ui:1170
+#: widgets/EditProfileAppearancePage.ui:1234
 #, kde-format
 msgid ""
 "<html><head/><body><p><small><b>Badge configuration:</b><br/>Use profile "
@@ -4638,66 +4697,72 @@ msgstr ""
 
 #. i18n: ectx: property (toolTip), widget (QLabel, badge_label_2)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, badgeFontEdit)
-#: widgets/EditProfileAppearancePage.ui:1190
-#: widgets/EditProfileAppearancePage.ui:1211
+#: widgets/EditProfileAppearancePage.ui:1255
+#: widgets/EditProfileAppearancePage.ui:1276
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Badge font family."
 msgstr "تارتۇق خەت نۇسخا ئائىلىسى."
 
 #. i18n: ectx: property (text), widget (QLabel, badge_label_2)
-#: widgets/EditProfileAppearancePage.ui:1193
+#: widgets/EditProfileAppearancePage.ui:1258
 #, kde-format
 msgid "Badge font family:"
 msgstr "تارتۇق خەت نۇسخا ئائىلىسى:"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeFontSizeLabel)
-#: widgets/EditProfileAppearancePage.ui:1226
+#: widgets/EditProfileAppearancePage.ui:1289
 #, kde-format
 msgid "Badge font size:"
 msgstr "تارتۇق خەت چوڭلۇقى:"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeColorLabel)
-#: widgets/EditProfileAppearancePage.ui:1256
+#: widgets/EditProfileAppearancePage.ui:1318
 #, kde-format
 msgid "Badge color:"
 msgstr "تارتۇق رەڭگى:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, badgeColorSelectButton)
-#: widgets/EditProfileAppearancePage.ui:1269
+#: widgets/EditProfileAppearancePage.ui:1333
 #, kde-format
 msgid "Select the color used to draw the badge"
 msgstr "تارتۇق سىزىشتا ئىشلىتىدىغان رەڭ تاللىنىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, badgeTextOnlyCheckBox)
-#: widgets/EditProfileAppearancePage.ui:1283
+#: widgets/EditProfileAppearancePage.ui:1346
 #, kde-format
 msgid "Display badge as text only without background rectangle"
 msgstr "تەگلىككە چاسا ئىشلەتمەستىن تارتۇقنى تېكىستتەكلا كۆرسىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, badgeTextOnlyCheckBox)
-#: widgets/EditProfileAppearancePage.ui:1286
+#: widgets/EditProfileAppearancePage.ui:1349
 #, kde-format
 msgid "Text only (no background)"
 msgstr "تېكىستلا (تەگلىك يوق)"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeTransparencyLabel)
-#: widgets/EditProfileAppearancePage.ui:1300
+#: widgets/EditProfileAppearancePage.ui:1364
 #, kde-format
 msgid "Transparency:"
 msgstr "سۈزۈكلۈك:"
 
 #. i18n: ectx: property (toolTip), widget (QSlider, badgeTransparencySlider)
-#: widgets/EditProfileAppearancePage.ui:1327
+#: widgets/EditProfileAppearancePage.ui:1379
 #, kde-format
 msgid "Set badge transparency (0 = fully transparent, 255 = opaque)"
 msgstr "تارتۇق سۈزۈكلۈكىنى تەڭشەيدۇ (0 = تولۇق سۈزۈك، 255 = تۇتۇق)"
 
 #. i18n: ectx: property (text), widget (QLabel, badgeTransparencyValueLabel)
-#: widgets/EditProfileAppearancePage.ui:1334
+#: widgets/EditProfileAppearancePage.ui:1404
 #, kde-format
 msgid "180"
-msgstr ""
+msgstr "180"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, badgeEnabled)
+#: widgets/EditProfileAppearancePage.ui:1422
+#, kde-format
+msgid "Enable badge overlay rendering"
+msgstr "تارتۇق دەستىلەپ شەكىللەندۈرۈشنى قوزغىتىدۇ"
 
 #: widgets/EditProfileDialog.cpp:73
 #, kde-format
@@ -4725,28 +4790,28 @@ msgstr "قىياپەت"
 msgid "Scrolling"
 msgstr "سىيرىش"
 
-#: widgets/EditProfileDialog.cpp:162
+#: widgets/EditProfileDialog.cpp:159
 #, kde-format
 msgid "Keyboard"
 msgstr "ھەرپتاختا"
 
-#: widgets/EditProfileDialog.cpp:163
+#: widgets/EditProfileDialog.cpp:160
 #, kde-format
 msgid "Key bindings"
 msgstr "كۇنۇپكا باغلىنىشى"
 
-#: widgets/EditProfileDialog.cpp:174
+#: widgets/EditProfileDialog.cpp:171
 #, kde-format
 msgid "Mouse"
 msgstr "چاشقىنەك"
 
-#: widgets/EditProfileDialog.cpp:192
+#: widgets/EditProfileDialog.cpp:189
 #, kde-format
 msgctxt "@title:tab Complex options"
 msgid "Advanced"
 msgstr "ئالىي"
 
-#: widgets/EditProfileDialog.cpp:300
+#: widgets/EditProfileDialog.cpp:297
 #, kde-kuit-format
 msgctxt "@info"
 msgid ""
@@ -4758,124 +4823,131 @@ msgstr ""
 ">ھۆججەتنىڭ ئىجازىتىنى ئۆزگەرتىڭ ياكى سەپلىمە ھۆججەتنىڭ ئاتىنى ئۆزگەرتىپ يېڭى "
 "سەپلىمە ھۆججەتكە ساقلاڭ."
 
-#: widgets/EditProfileDialog.cpp:317
+#: widgets/EditProfileDialog.cpp:314
 #, kde-format
 msgctxt "@info"
 msgid "Profile Name was empty; please set a name to be able to save settings."
 msgstr "سەپلىمە ھۆججەت ئاتى بوش؛ تەڭشەكنى ساقلىغىلى بولۇشى ئۈچۈن ئات  قويۇڭ."
 
-#: widgets/EditProfileDialog.cpp:325
+#: widgets/EditProfileDialog.cpp:322
 #, kde-format
 msgctxt "@info"
 msgid "A profile with the name \"%1\" already exists."
 msgstr "«%1» ئاتتىكى سەپلىمە ھۆججەت مەۋجۇت."
 
-#: widgets/EditProfileDialog.cpp:355
+#: widgets/EditProfileDialog.cpp:352
 #, kde-format
 msgctxt "@info"
 msgid "Profile name exceeded maximum allowed length (%1)."
 msgstr "سەپلىمە ھۆججەت ئاتى يول قويىدىغان ئۇزۇنلۇق چېكى (%1) دىن ئېشىپ كەتتى."
 
-#: widgets/EditProfileDialog.cpp:393
+#: widgets/EditProfileDialog.cpp:390
 #, kde-format
 msgctxt "@info"
 msgid "The highlighted characters are invalid in profile names: %1."
 msgstr "سەپلىمە ھۆججەت ئاتىدىكى يوشۇرۇش ھەرپى ئىناۋەتسىز: %1."
 
-#: widgets/EditProfileDialog.cpp:429
+#: widgets/EditProfileDialog.cpp:426
 #, kde-format
 msgid "Editing profile: %2"
 msgid_plural "Editing %1 profiles: %2"
 msgstr[0] "%1 سەپلىمە ھۆججەتنى تەھرىرلەۋاتىدۇ: %2"
 
-#: widgets/EditProfileDialog.cpp:433
+#: widgets/EditProfileDialog.cpp:430
 #, kde-format
 msgid "Create New Profile"
 msgstr "يېڭى سەپلىمە ھۆججەت قۇر"
 
-#: widgets/EditProfileDialog.cpp:436
+#: widgets/EditProfileDialog.cpp:433
 #, kde-format
 msgid "Edit Profile \"%1\""
 msgstr "«%1» سەپلىمە ھۆججەتنى تەھرىرلە"
 
-#: widgets/EditProfileDialog.cpp:538
+#: widgets/EditProfileDialog.cpp:535
 #, kde-format
 msgid "None"
 msgstr "يوق"
 
-#: widgets/EditProfileDialog.cpp:557
+#: widgets/EditProfileDialog.cpp:554
 #, kde-format
 msgctxt "@item number of columns"
 msgid "%v column"
 msgid_plural "%v columns"
-msgstr[0] ""
+msgstr[0] "%v رەت"
 
-#: widgets/EditProfileDialog.cpp:558
+#: widgets/EditProfileDialog.cpp:555
 #, kde-format
 msgctxt "@item number of rows"
 msgid "%v row"
 msgid_plural "%v rows"
-msgstr[0] ""
+msgstr[0] "%v قۇر"
 
-#: widgets/EditProfileDialog.cpp:570
+#: widgets/EditProfileDialog.cpp:567
 #, kde-format
 msgid "System Bell"
 msgstr "سىستېما قوڭغۇراق"
 
-#: widgets/EditProfileDialog.cpp:570
+#: widgets/EditProfileDialog.cpp:567
 #, kde-format
 msgid "System Notifications"
 msgstr "سىستېما ئۇقتۇرۇشى"
 
-#: widgets/EditProfileDialog.cpp:570
+#: widgets/EditProfileDialog.cpp:567
 #, kde-format
 msgid "Visual Bell"
 msgstr "كۆرۈنۈشچان قوڭغۇراق"
 
-#: widgets/EditProfileDialog.cpp:570
+#: widgets/EditProfileDialog.cpp:567
 #, kde-format
 msgid "Ignore Bell Events"
 msgstr "قوڭغۇراق ھادىسىسىگە پەرۋا قىلما"
 
-#: widgets/EditProfileDialog.cpp:579
+#: widgets/EditProfileDialog.cpp:576
 #, kde-format
 msgid "Default profile for new terminal sessions in %1"
 msgstr "%1 دىكى يېڭى تېرمىنالنىڭ كۆڭۈلدىكى سەپلىمە ھۆججىتى"
 
-#: widgets/EditProfileDialog.cpp:686
+#: widgets/EditProfileDialog.cpp:683
 #, kde-format
 msgid "Edit Environment"
 msgstr "مۇھىت ئۆزگەرگۈچىنى تەھرىرلە"
 
-#: widgets/EditProfileDialog.cpp:687
+#: widgets/EditProfileDialog.cpp:684
 #, kde-format
 msgid "One environment variable per line"
 msgstr "ھەر قۇردا بىردىن مۇھىت ئۆزگەرگۈچى"
 
-#: widgets/EditProfileDialog.cpp:720
+#: widgets/EditProfileDialog.cpp:717
 #, kde-format
 msgctxt "@item number of seconds"
 msgid "%v second"
 msgid_plural "%v seconds"
 msgstr[0] "%v سېكۇنت"
 
-#: widgets/EditProfileDialog.cpp:850
+#: widgets/EditProfileDialog.cpp:847
 #, kde-format
 msgid "Select Initial Directory"
 msgstr "دەسلەپكى مۇندەرىجە تاللىنىدۇ"
 
-#: widgets/EditProfileDialog.cpp:1012
+#: widgets/EditProfileDialog.cpp:1001
 #, kde-format
 msgid "Get New..."
 msgstr "يېڭىسىغا ئېرىش…"
 
-#: widgets/EditProfileDialog.cpp:1461
+#: widgets/EditProfileDialog.cpp:1422
+#, fuzzy, kde-format
+#| msgid "System Bell"
+msgctxt "Default emoji font placeholder"
+msgid "System Default"
+msgstr "سىستېما قوڭغۇراق"
+
+#: widgets/EditProfileDialog.cpp:1455
 #, kde-kuit-format
 msgctxt "@info"
 msgid "Scheme <resource>%1</resource> failed to load."
 msgstr "<resource>%1</resource> لايىھەنى يۈكلىيەلمىدى."
 
-#: widgets/EditProfileDialog.cpp:1643
+#: widgets/EditProfileDialog.cpp:1637
 #, kde-format
 msgid ""
 "This color scheme uses a transparent background which does not appear to be "
@@ -4884,19 +4956,21 @@ msgstr ""
 "بۇ رەڭ لايىھەسىدە سىزنىڭ ئۈستەلئۈستىڭىز قوللىمايدىغان سۈزۈك تەگلىك "
 "ئىشلىتىلگەن"
 
-#: widgets/EditProfileDialog.cpp:1649
+#: widgets/EditProfileDialog.cpp:1643
 #, kde-format
 msgid ""
 "Konsole was started before desktop effects were enabled. You need to restart "
 "Konsole to see transparent background."
 msgstr ""
+"Konsole ئۈستەلئۈستى ئۈنۈمى قوزغىلىشتىن ئىلگىرى قوزغالغان. سۈزۈك تەگلىكنى "
+"كۆرۈش ئۈچۈن Konsole نى قايتا قوزغىتىشىڭىز كېرەك."
 
-#: widgets/EditProfileDialog.cpp:2061
+#: widgets/EditProfileDialog.cpp:2055
 #, kde-format
 msgid "Default for file type"
 msgstr "ھۆججەت تۈرىنىڭ كۆڭۈلدىكى قىممىتى"
 
-#: widgets/EditProfileDialog.cpp:2087
+#: widgets/EditProfileDialog.cpp:2081
 #, kde-format
 msgid ""
 "The format is e.g. 'editorExec PATH:LINE:COLUMN'\n"
@@ -4924,7 +4998,7 @@ msgstr ""
 "ئەگەر PATH ياكى LINE بۇيرۇق قۇرىدا كۆرۈنمىگەن بولسا، ئۇنداقتا بۇ تەڭشەككە "
 "پەرۋا قىلماي، كۆڭۈلدىكى تېكىست تەھرىرلىگۈچتە ئاچىدۇ."
 
-#: widgets/EditProfileDialog.cpp:2100
+#: widgets/EditProfileDialog.cpp:2094
 #, kde-format
 msgid "Text Editor Custom Command"
 msgstr "تېكىست تەھرىرلىگۈچنىڭ ئىختىيارى بۇيرۇقى"
@@ -4935,39 +5009,14 @@ msgstr "تېكىست تەھرىرلىگۈچنىڭ ئىختىيارى بۇيرۇ�
 msgid "General Settings"
 msgstr "ئادەتتىكى تەڭشەك"
 
-#. i18n: ectx: property (toolTip), widget (QPushButton, iconSelectButton)
-#: widgets/EditProfileGeneralPage.ui:66
-#, kde-format
-msgid "Select the icon displayed on tabs using this profile"
-msgstr "بۇ سەپلىمە ھۆججەتنى ئىشلىتىپ بەتكۈچتە كۆرۈنگەن سىنبەلگىنى تاللايدۇ"
-
-#. i18n: ectx: property (toolTip), widget (QLineEdit, profileNameEdit)
-#: widgets/EditProfileGeneralPage.ui:84
-#, kde-format
-msgid "A descriptive name for the profile"
-msgstr "سەپلىمە ھۆججەتنىڭ چۈشەندۈرۈش خاراكتېرىدىكى ئاتى"
-
-#. i18n: ectx: property (placeholderText), widget (QLineEdit, profileNameEdit)
-#: widgets/EditProfileGeneralPage.ui:87
-#, kde-format
-msgctxt "@label:textbox"
-msgid "Profile name"
-msgstr "سەپلىمە ھۆججەت ئاتى"
-
-#. i18n: ectx: property (text), widget (QCheckBox, setAsDefaultButton)
-#: widgets/EditProfileGeneralPage.ui:94
-#, kde-format
-msgid "Default Profile"
-msgstr "كۆڭۈلدىكى سەپلىمە ھۆججەت"
-
 #. i18n: ectx: property (text), widget (QLabel, label_3)
-#: widgets/EditProfileGeneralPage.ui:125
+#: widgets/EditProfileGeneralPage.ui:85
 #, kde-format
 msgid "Command:"
 msgstr "بۇيرۇق:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, commandEdit)
-#: widgets/EditProfileGeneralPage.ui:138
+#: widgets/EditProfileGeneralPage.ui:98
 #, kde-format
 msgid ""
 "The command to execute when new terminal sessions are created using this "
@@ -4977,19 +5026,19 @@ msgstr ""
 "قىلىدىغان بۇيرۇق"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, commandEdit)
-#: widgets/EditProfileGeneralPage.ui:144
+#: widgets/EditProfileGeneralPage.ui:104
 #, kde-format
 msgid "/bin/sh"
-msgstr ""
+msgstr "/bin/sh"
 
 #. i18n: ectx: property (text), widget (QLabel, label_9)
-#: widgets/EditProfileGeneralPage.ui:157
+#: widgets/EditProfileGeneralPage.ui:117
 #, kde-format
 msgid "I&nitial directory:"
 msgstr "دەسلەپكى مۇندەرىجە(&N):"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, initialDirEdit)
-#: widgets/EditProfileGeneralPage.ui:170
+#: widgets/EditProfileGeneralPage.ui:134
 #, kde-format
 msgid ""
 "The initial working directory for new terminal sessions using this profile"
@@ -4997,25 +5046,25 @@ msgstr ""
 "بۇ سەپلىمە ھۆججەتنى ئىشلەتكەن يېڭى تېرمىنال جەريانچاقنىڭ خىزمەت قىسقۇچى"
 
 #. i18n: ectx: property (placeholderText), widget (QLineEdit, initialDirEdit)
-#: widgets/EditProfileGeneralPage.ui:176
+#: widgets/EditProfileGeneralPage.ui:140
 #, kde-format
 msgid "/home/username"
-msgstr ""
+msgstr "/home/username"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, dirSelectButton)
-#: widgets/EditProfileGeneralPage.ui:183
+#: widgets/EditProfileGeneralPage.ui:147
 #, kde-format
 msgid "Choose the initial directory"
 msgstr "دەسلەپكى قىسقۇچ تاللىنىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, startInSameDirButton)
-#: widgets/EditProfileGeneralPage.ui:193
+#: widgets/EditProfileGeneralPage.ui:159
 #, kde-format
 msgid "Start in same directory as current session"
 msgstr "نۆۋەتتىكى جەريانچاق بىلەن ئوخشاش مۇندەرىجە باشلايدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, inheritContainerButton)
-#: widgets/EditProfileGeneralPage.ui:200
+#: widgets/EditProfileGeneralPage.ui:166
 #, kde-format
 msgid ""
 "When opening a new tab or split, automatically enter the same container "
@@ -5025,19 +5074,19 @@ msgstr ""
 "ئوخشاش يۈكدان (قورال قۇتىسى، تارقىتىش قۇتىسى) غا كىرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, inheritContainerButton)
-#: widgets/EditProfileGeneralPage.ui:203
+#: widgets/EditProfileGeneralPage.ui:169
 #, kde-format
 msgid "Enter same container as current session"
 msgstr "نۆۋەتتىكى جەريانچاق سۈپىتىدە ئوخشاش يۈكدانغا كىرىدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, containerLabel)
-#: widgets/EditProfileGeneralPage.ui:229
+#: widgets/EditProfileGeneralPage.ui:184
 #, kde-format
 msgid "Always start in container:"
 msgstr "ھەمىشە يۈكداندا باشلايدۇ:"
 
 #. i18n: ectx: property (toolTip), widget (QComboBox, containerCombo)
-#: widgets/EditProfileGeneralPage.ui:242
+#: widgets/EditProfileGeneralPage.ui:197
 #, kde-format
 msgid ""
 "Always start new sessions using this profile inside the selected container"
@@ -5046,25 +5095,25 @@ msgstr ""
 "جەريانچاقنى باشلايدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
-#: widgets/EditProfileGeneralPage.ui:255
+#: widgets/EditProfileGeneralPage.ui:210
 #, kde-format
 msgid "Environment:"
 msgstr "مۇھىت ئۆزگەرگۈچى:"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, environmentEditButton)
-#: widgets/EditProfileGeneralPage.ui:273
+#: widgets/EditProfileGeneralPage.ui:228
 #, kde-format
 msgid "Edit the list of environment variables and associated values"
 msgstr "مۇھىت ئۆزگەرگۈچى تىزىمى ۋە ئۇلارنىڭ قىممىتىنى تەھرىرلەيدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
-#: widgets/EditProfileGeneralPage.ui:320
+#: widgets/EditProfileGeneralPage.ui:259
 #, kde-format
 msgid "Initial terminal si&ze:"
 msgstr "دەسلەپكى تېرمىنال چوڭلۇقى(&Z):"
 
 #. i18n: ectx: property (text), widget (QLabel, useCurrentWindowSizeNote)
-#: widgets/EditProfileGeneralPage.ui:395
+#: widgets/EditProfileGeneralPage.ui:336
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -5077,31 +5126,56 @@ msgstr ""
 "تاللانما ئاندىن ئادەتتىكىدەك ئىشلەيدۇ.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, terminalBellLabel)
-#: widgets/EditProfileGeneralPage.ui:411
+#: widgets/EditProfileGeneralPage.ui:354
 #, kde-format
 msgid "&Terminal bell mode:"
 msgstr "تېرمىنال قوڭغۇرال ھالىتى(&T):"
 
+#. i18n: ectx: property (toolTip), widget (QPushButton, iconSelectButton)
+#: widgets/EditProfileGeneralPage.ui:389
+#, kde-format
+msgid "Select the icon displayed on tabs using this profile"
+msgstr "بۇ سەپلىمە ھۆججەتنى ئىشلىتىپ بەتكۈچتە كۆرۈنگەن سىنبەلگىنى تاللايدۇ"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, profileNameEdit)
+#: widgets/EditProfileGeneralPage.ui:407
+#, kde-format
+msgid "A descriptive name for the profile"
+msgstr "سەپلىمە ھۆججەتنىڭ چۈشەندۈرۈش خاراكتېرىدىكى ئاتى"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, profileNameEdit)
+#: widgets/EditProfileGeneralPage.ui:410
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Profile name"
+msgstr "سەپلىمە ھۆججەت ئاتى"
+
+#. i18n: ectx: property (text), widget (QCheckBox, setAsDefaultButton)
+#: widgets/EditProfileGeneralPage.ui:417
+#, kde-format
+msgid "Default Profile"
+msgstr "كۆڭۈلدىكى سەپلىمە ھۆججەت"
+
 #. i18n: ectx: attribute (title), widget (QWidget, semantic)
-#: widgets/EditProfileGeneralPage.ui:429
+#: widgets/EditProfileGeneralPage.ui:461
 #, kde-format
 msgid "Semantic Integration"
 msgstr "مەنە يۈرۈشلەشتۈرۈلۈشى"
 
 #. i18n: ectx: property (text), widget (QCheckBox, semanticUpDown)
-#: widgets/EditProfileGeneralPage.ui:435
+#: widgets/EditProfileGeneralPage.ui:491
 #, kde-format
 msgid "Up/Down Arrows emulation"
 msgstr "ئۈستى/ئاستى يا ئوق تەقلىدلىگۈچ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, semanticInputClick)
-#: widgets/EditProfileGeneralPage.ui:442
+#: widgets/EditProfileGeneralPage.ui:498
 #, kde-format
 msgid "Mouse click in input line moves cursor"
 msgstr "كىرگۈزۈۋاتقان قۇردا چاشقىنەك چېكىلسە نۇر بەلگىسى يۆتكىلىدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, label_8)
-#: widgets/EditProfileGeneralPage.ui:455
+#: widgets/EditProfileGeneralPage.ui:513
 #, kde-format
 msgid "Semantic hints:"
 msgstr "مەنە ئەسكەرتىش:"
@@ -5111,9 +5185,9 @@ msgstr "مەنە ئەسكەرتىش:"
 #. i18n: ectx: property (text), widget (QRadioButton, errorBackgroundNever)
 #. i18n: ectx: property (text), widget (QRadioButton, alternatingBarsNever)
 #. i18n: ectx: property (text), widget (QRadioButton, alternatingBackgroundNever)
-#: widgets/EditProfileGeneralPage.ui:465 widgets/EditProfileGeneralPage.ui:511
-#: widgets/EditProfileGeneralPage.ui:557 widgets/EditProfileGeneralPage.ui:603
-#: widgets/EditProfileGeneralPage.ui:649
+#: widgets/EditProfileGeneralPage.ui:525 widgets/EditProfileGeneralPage.ui:575
+#: widgets/EditProfileGeneralPage.ui:625 widgets/EditProfileGeneralPage.ui:675
+#: widgets/EditProfileGeneralPage.ui:725
 #, kde-format
 msgctxt "Never"
 msgid "Never"
@@ -5124,9 +5198,9 @@ msgstr "ھەرگىز"
 #. i18n: ectx: property (text), widget (QRadioButton, errorBackgroundURL)
 #. i18n: ectx: property (text), widget (QRadioButton, alternatingBarsURL)
 #. i18n: ectx: property (text), widget (QRadioButton, alternatingBackgroundURL)
-#: widgets/EditProfileGeneralPage.ui:475 widgets/EditProfileGeneralPage.ui:521
-#: widgets/EditProfileGeneralPage.ui:567 widgets/EditProfileGeneralPage.ui:613
-#: widgets/EditProfileGeneralPage.ui:659
+#: widgets/EditProfileGeneralPage.ui:535 widgets/EditProfileGeneralPage.ui:585
+#: widgets/EditProfileGeneralPage.ui:635 widgets/EditProfileGeneralPage.ui:685
+#: widgets/EditProfileGeneralPage.ui:735
 #, kde-format
 msgctxt "When showing URL hints"
 msgid "When URL hints show"
@@ -5137,34 +5211,34 @@ msgstr "تور ئادرېس ئەسكەرتىشى كۆرۈنگەندە"
 #. i18n: ectx: property (text), widget (QRadioButton, errorBackgroundAlways)
 #. i18n: ectx: property (text), widget (QRadioButton, alternatingBarsAlways)
 #. i18n: ectx: property (text), widget (QRadioButton, alternatingBackgroundAlways)
-#: widgets/EditProfileGeneralPage.ui:485 widgets/EditProfileGeneralPage.ui:531
-#: widgets/EditProfileGeneralPage.ui:577 widgets/EditProfileGeneralPage.ui:623
-#: widgets/EditProfileGeneralPage.ui:669
+#: widgets/EditProfileGeneralPage.ui:545 widgets/EditProfileGeneralPage.ui:595
+#: widgets/EditProfileGeneralPage.ui:645 widgets/EditProfileGeneralPage.ui:695
+#: widgets/EditProfileGeneralPage.ui:745
 #, kde-format
 msgctxt "Always"
 msgid "Always"
 msgstr "ھەمىشە"
 
 #. i18n: ectx: property (text), widget (QLabel, label_20)
-#: widgets/EditProfileGeneralPage.ui:501
+#: widgets/EditProfileGeneralPage.ui:563
 #, kde-format
 msgid "Red error bars:"
 msgstr "قىزىل خاتالىق بالداق:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_30)
-#: widgets/EditProfileGeneralPage.ui:547
+#: widgets/EditProfileGeneralPage.ui:613
 #, kde-format
 msgid "Red error background:"
 msgstr "قىزىل خاتالىق تەگلىك:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_40)
-#: widgets/EditProfileGeneralPage.ui:593
+#: widgets/EditProfileGeneralPage.ui:663
 #, kde-format
 msgid "Alternating bars:"
 msgstr "ئالماشتۇرىدىغان بالداق:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_50)
-#: widgets/EditProfileGeneralPage.ui:639
+#: widgets/EditProfileGeneralPage.ui:713
 #, kde-format
 msgid "Alternating background:"
 msgstr "ئالماشتۇرىدىغان تەگلىك:"
@@ -5179,6 +5253,10 @@ msgid ""
 "terminal program. For more information on how to customize the key bindings "
 "check the Konsole Handbook."
 msgstr ""
+"كۇنۇپكا باغلىنىشى — تېرمىنال كۆزنىكىدە بېسىلغان بىرىكمە كۇنۇپكىلارنى قانداق "
+"شەكىلدىكى ھەرپ ئېقىمىغا ئايلاندۇرىدۇ ۋە ئۇلارنى نۆۋەتتىكى تېرمىنال "
+"پىروگراممىسىغا قانداق يوللاپ بېرىدۇ دېگەننى تىزگىنلەيدۇ. كۇنۇپكا باغلىنىشىنى "
+"قانداق خاسلاشتۇرۇش ھەققىدىكى تەپسىلاتنى Konsole قوللانمىسىدىن كۆرۈڭ."
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, newKeyBindingsButton)
 #: widgets/EditProfileKeyboardPage.ui:60
@@ -5221,7 +5299,7 @@ msgstr "تېكىست تەسىرلىشىش"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, label_11)
 #. i18n: ectx: property (toolTip), widget (QLineEdit, wordCharacterEdit)
-#: widgets/EditProfileMousePage.ui:50 widgets/EditProfileMousePage.ui:71
+#: widgets/EditProfileMousePage.ui:53 widgets/EditProfileMousePage.ui:74
 #, kde-format
 msgctxt "@info:tooltip"
 msgid ""
@@ -5231,156 +5309,156 @@ msgstr ""
 "تېرمىنالدا سۆزنى قوش چېكىپ تاللىغاندا ھەرپنى سۆزنىڭ بىر پارچىسى دەپ قارايدۇ."
 
 #. i18n: ectx: property (text), widget (QLabel, label_11)
-#: widgets/EditProfileMousePage.ui:53
+#: widgets/EditProfileMousePage.ui:56
 #, kde-format
 msgid "Word characters:"
 msgstr "سۆزدىكى ھەرپ:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_17)
-#: widgets/EditProfileMousePage.ui:94
+#: widgets/EditProfileMousePage.ui:97
 #, kde-format
 msgid "Triple-click selects:"
 msgstr "ئۈچ چېكىلسە تاللايدىغىنى:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, tripleClickSelectsTheWholeLine)
-#: widgets/EditProfileMousePage.ui:104
+#: widgets/EditProfileMousePage.ui:109
 #, kde-format
 msgid "&The whole line"
 msgstr "پۈتۈن قۇر(&T)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, tripleClickSelectsFromMousePosition)
-#: widgets/EditProfileMousePage.ui:114
+#: widgets/EditProfileMousePage.ui:119
 #, kde-format
 msgid "From mouse position to the end of &line"
 msgstr "چاشقىنەك نۇر بەلگىسىدىن قۇر ئاخىرىغىچە(&L)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_13)
-#: widgets/EditProfileMousePage.ui:140
+#: widgets/EditProfileMousePage.ui:147
 #, kde-format
 msgid "Middle-click pastes:"
 msgstr "ئوتتۇرا چېكىشتە چاپلايدۇ:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, pasteFromClipboardButton)
-#: widgets/EditProfileMousePage.ui:150
+#: widgets/EditProfileMousePage.ui:159
 #, kde-format
 msgid "From clipboard"
 msgstr "چاپلاش تاختىسىدىن"
 
 #. i18n: ectx: property (text), widget (QRadioButton, pasteFromX11SelectionButton)
-#: widgets/EditProfileMousePage.ui:160
+#: widgets/EditProfileMousePage.ui:169
 #, kde-format
 msgid "From selection"
 msgstr "تاللانغاندىن"
 
 #. i18n: ectx: property (text), widget (QLabel, rightClickPasteLabel)
-#: widgets/EditProfileMousePage.ui:186
+#: widgets/EditProfileMousePage.ui:197
 #, kde-format
 msgid "Right-click:"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteDisabledButton)
-#: widgets/EditProfileMousePage.ui:196
-#, kde-format
-msgid "Opens context menu"
-msgstr ""
+msgstr "ئوڭ چېكىش:"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rightClickPasteDisabledButton)
-#: widgets/EditProfileMousePage.ui:199
+#: widgets/EditProfileMousePage.ui:209
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Right-click shows context menu"
-msgstr ""
+msgstr "ئوڭ چېكىلسە مەزمۇن تىزىملىكىنى كۆرسىتىدۇ"
 
-#. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteFromClipboardButton)
-#: widgets/EditProfileMousePage.ui:209
+#. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteDisabledButton)
+#: widgets/EditProfileMousePage.ui:212
 #, kde-format
-msgid "Pastes from clipboard"
-msgstr ""
+msgid "Opens context menu"
+msgstr "مەزمۇن تىزىملىكىنى ئاچىدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rightClickPasteFromClipboardButton)
 #. i18n: ectx: property (toolTip), widget (QRadioButton, rightClickPasteFromX11SelectionButton)
-#: widgets/EditProfileMousePage.ui:212 widgets/EditProfileMousePage.ui:225
+#: widgets/EditProfileMousePage.ui:222 widgets/EditProfileMousePage.ui:235
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Control+right-click shows context menu"
-msgstr ""
+msgstr "Ctrl +ئوڭ چېكىلسە مەزمۇن تىزىملىكىنى كۆرسىتىدۇ"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteFromClipboardButton)
+#: widgets/EditProfileMousePage.ui:225
+#, kde-format
+msgid "Pastes from clipboard"
+msgstr "چاپلاش تاختىسىدىن چاپلايدۇ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, rightClickPasteFromX11SelectionButton)
-#: widgets/EditProfileMousePage.ui:222
+#: widgets/EditProfileMousePage.ui:238
 #, kde-format
 msgid "Pastes from selection"
-msgstr ""
+msgstr "تاللىغاندىن چاپلايدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
-#: widgets/EditProfileMousePage.ui:251
+#: widgets/EditProfileMousePage.ui:266
 #, kde-format
 msgid "Copy options:"
 msgstr "كۆچۈرۈش تاللانمىسى:"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, copyTextToClipboardButton)
-#: widgets/EditProfileMousePage.ui:261
+#: widgets/EditProfileMousePage.ui:278
 #, kde-format
 msgid "Automatically copy selected text into clipboard"
 msgstr "تاللىغان تېكىستنى ئۆزلۈكىدىن چاپلاش تاختىسىغا كۆچۈرىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, copyTextToClipboardButton)
-#: widgets/EditProfileMousePage.ui:264
+#: widgets/EditProfileMousePage.ui:281
 #, kde-format
 msgid "Copy on select"
 msgstr "تاللىغاننى كۆچۈر"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, copyTextAsHTMLButton)
-#: widgets/EditProfileMousePage.ui:271
+#: widgets/EditProfileMousePage.ui:288
 #, kde-format
 msgid "Copy text as HTML (including formatting, font faces, colors... etc)"
 msgstr "تېكىستنى HTML سۈپىتىدە كۆچۈر(پىچىم، خەت نۇسخا، رەڭ قاتارلىقلار ئىچىدە)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, copyTextAsHTMLButton)
-#: widgets/EditProfileMousePage.ui:274
+#: widgets/EditProfileMousePage.ui:291
 #, kde-format
 msgid "Copy text as HTML"
 msgstr "تېكىستنى HTML سۈپىتىدە كۆچۈر"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, trimLeadingSpacesButton)
-#: widgets/EditProfileMousePage.ui:281
+#: widgets/EditProfileMousePage.ui:298
 #, kde-format
 msgid "Trim leading spaces in selected text, useful in some instances"
 msgstr ""
 "تاللانغان تېكىستنىڭ بېشىدىكى بوشلۇقنى چىقىرىۋېتىدۇ، بەزى ئەھۋالدا پايدىلىق"
 
 #. i18n: ectx: property (text), widget (QCheckBox, trimLeadingSpacesButton)
-#: widgets/EditProfileMousePage.ui:284
+#: widgets/EditProfileMousePage.ui:301
 #, kde-format
 msgid "Trim leading spaces"
 msgstr "بېشىدىكى بوشلۇقنى چىقىرىۋەت"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, trimTrailingSpacesButton)
-#: widgets/EditProfileMousePage.ui:291
+#: widgets/EditProfileMousePage.ui:308
 #, kde-format
 msgid "Trim trailing spaces in selected text, useful in some instances"
 msgstr ""
 "تاللانغان تېكىستنىڭ ئاخىرىدىكى بوشلۇقنى چىقىرىۋېتىدۇ، بەزى ئەھۋالدا پايدىلىق"
 
 #. i18n: ectx: property (text), widget (QCheckBox, trimTrailingSpacesButton)
-#: widgets/EditProfileMousePage.ui:294
+#: widgets/EditProfileMousePage.ui:311
 #, kde-format
 msgid "Trim trailing spaces"
 msgstr "ئاخىرىدىكى بوشلۇقنى چىقىرىۋەت"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, clearSelectionButton)
-#: widgets/EditProfileMousePage.ui:301
+#: widgets/EditProfileMousePage.ui:318
 #, kde-format
 msgid "Clear selection after copying"
-msgstr ""
+msgstr "كۆچۈرگەندىن كېيىن تاللىغاننى تازىلا"
 
 #. i18n: ectx: property (text), widget (QCheckBox, clearSelectionButton)
-#: widgets/EditProfileMousePage.ui:304
+#: widgets/EditProfileMousePage.ui:321
 #, kde-format
 msgid "Clear selection"
-msgstr ""
+msgstr "تاللىغاننى تازىلا"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, underlineLinksButton)
-#: widgets/EditProfileMousePage.ui:341
+#: widgets/EditProfileMousePage.ui:360
 #, kde-format
 msgid ""
 "Text recognized as a link or an email address will be underlined when "
@@ -5390,13 +5468,13 @@ msgstr ""
 "نىشانلىغۇچ توغرىلانغاندا ئاستىغا سىزىق سىزىدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, underlineLinksButton)
-#: widgets/EditProfileMousePage.ui:344
+#: widgets/EditProfileMousePage.ui:363
 #, kde-format
 msgid "Underline links"
 msgstr "ئۇلانما ئاستى سىزىقى"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, underlineFilesButton)
-#: widgets/EditProfileMousePage.ui:351
+#: widgets/EditProfileMousePage.ui:370
 #, kde-format
 msgid ""
 "Text recognized as a file will be underlined when hovered by the mouse "
@@ -5406,29 +5484,13 @@ msgstr ""
 "ئاستىغا سىزىق سىزىدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, underlineFilesButton)
-#: widgets/EditProfileMousePage.ui:354
+#: widgets/EditProfileMousePage.ui:373
 #, kde-format
 msgid "Underline files"
 msgstr "ھۆججەت ئاستى سىزىقى"
 
-#. i18n: ectx: property (toolTip), widget (QLabel, textEditorCommandLabel)
-#. i18n: ectx: property (toolTip), widget (QComboBox, textEditorCombo)
-#: widgets/EditProfileMousePage.ui:363 widgets/EditProfileMousePage.ui:382
-#, kde-format
-msgctxt "@info:tooltip"
-msgid "Text editor to use when opening text file URLs at a given line/column."
-msgstr ""
-"بېرىلگەن قۇر/رەتتە تېكىست ھۆججەت تور ئادرېسىنى ئاچقاندا ئىشلىتىدىغان تېكىست "
-"تەھرىرلىگۈچ."
-
-#. i18n: ectx: property (text), widget (QLabel, textEditorCommandLabel)
-#: widgets/EditProfileMousePage.ui:366
-#, kde-format
-msgid "Text Editor Command: "
-msgstr "تېكىست تەھرىرلىگۈچنىڭ بۇيرۇقى: "
-
 #. i18n: ectx: property (toolTip), widget (QCheckBox, openLinksByDirectClickButton)
-#: widgets/EditProfileMousePage.ui:410
+#: widgets/EditProfileMousePage.ui:386
 #, kde-format
 msgid ""
 "Text recognized as a file, link or an email address can be opened by direct "
@@ -5438,19 +5500,35 @@ msgstr ""
 "ئاچقىلى بولىدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, openLinksByDirectClickButton)
-#: widgets/EditProfileMousePage.ui:413
+#: widgets/EditProfileMousePage.ui:389
 #, kde-format
 msgid "Open underlined files/links by direct click"
+msgstr "بىۋاسىتە چېكىلسە ئاستى سىزىق ھۆججەت/ئۇلانمىنى ئاچىدۇ"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, textEditorCommandLabel)
+#. i18n: ectx: property (toolTip), widget (QComboBox, textEditorCombo)
+#: widgets/EditProfileMousePage.ui:398 widgets/EditProfileMousePage.ui:420
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Text editor to use when opening text file URLs at a given line/column."
 msgstr ""
+"بېرىلگەن قۇر/رەتتە تېكىست ھۆججەت تور ئادرېسىنى ئاچقاندا ئىشلىتىدىغان تېكىست "
+"تەھرىرلىگۈچ."
+
+#. i18n: ectx: property (text), widget (QLabel, textEditorCommandLabel)
+#: widgets/EditProfileMousePage.ui:401
+#, kde-format
+msgid "Text Editor Command: "
+msgstr "تېكىست تەھرىرلىگۈچنىڭ بۇيرۇقى: "
 
 #. i18n: ectx: property (text), widget (QCheckBox, allowLinkEscapeSequenceButton)
-#: widgets/EditProfileMousePage.ui:424
+#: widgets/EditProfileMousePage.ui:446
 #, kde-format
 msgid "Allow escape sequences for links"
 msgstr "ئۇلانمىنىڭ كۆچمە مەنىلىك تەرتىپىگە يول قويىدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, allowLinkEscapeSequenceButtonWarning)
-#: widgets/EditProfileMousePage.ui:431
+#: widgets/EditProfileMousePage.ui:453
 #, kde-format
 msgid ""
 "<b>WARNING</b>: This has security implications as it allows malicious URLs "
@@ -5462,48 +5540,51 @@ msgstr ""
 "<br>بۇنى ئېچىشتىن ئىلگىرى ئۇنىڭ تەسىرىنى چۈشىنىدىغانلىقىڭىزنى جەزملەڭ."
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: widgets/EditProfileMousePage.ui:449
+#: widgets/EditProfileMousePage.ui:471
 #, kde-format
 msgid "Allowed link formats: "
 msgstr "يول قويىدىغان ئۇلانما پىچىمى: "
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, linkEscapeSequenceTexts)
-#: widgets/EditProfileMousePage.ui:459
+#: widgets/EditProfileMousePage.ui:481
 #, kde-format
 msgid "The formats of possible links, like http://, https:// and file://"
 msgstr "مۇمكىن بولغان ئۇلانمىنىڭ پىچىمى، مەسىلەن، http://، https:// ۋە file://"
 
+#. i18n: ectx: property (toolTip), widget (QCheckBox, allowMouseTrackingButton)
+#: widgets/EditProfileMousePage.ui:492
+#, kde-format
+msgid ""
+"Some terminal applications have mouse support, this allows them to get it by "
+"default. It can be toggled on/off while running as well."
+msgstr ""
+"بەزى تېرمىنال پىروگراممىسى چاشقىنەكنى قوللايدۇ، بۇ تاللانما كۆڭۈلدى ئەھۋالدا "
+"ئۇلارنىڭ چاشقىنەك ئۇچۇرىغا ئېرىشىشىگە يول قويىدۇ. ئىجرا قىلىنىۋاتقاندا ئۇنىڭ "
+"ئوچۇق/تاقاق ھالىتىنى ئالماشتۇرالايسىز."
+
+#. i18n: ectx: property (text), widget (QCheckBox, allowMouseTrackingButton)
+#: widgets/EditProfileMousePage.ui:495
+#, kde-format
+msgid "Allow terminal applications to handle clicks and drags"
+msgstr ""
+"تېرمىنال پىروگراممىسىنىڭ چېكىش ۋە سۆرەش مەشغۇلاتىنى بىر تەرەپ قىلىشىغا يول "
+"قويىدۇ"
+
 #. i18n: ectx: property (toolTip), widget (QCheckBox, ctrlRequiredForDragButton)
-#: widgets/EditProfileMousePage.ui:470
+#: widgets/EditProfileMousePage.ui:502
 #, kde-format
 msgid "Selected text will require control key plus click to drag."
 msgstr ""
 "تاللانغان تېكىستنى Ctrl كۇنۇپكىسى چاشقىنەك كۇنۇپكىسىنى چېكىپ سۆرىگىلى بولىدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, ctrlRequiredForDragButton)
-#: widgets/EditProfileMousePage.ui:473
+#: widgets/EditProfileMousePage.ui:505
 #, kde-format
 msgid "Require Ctrl key for drag && drop"
 msgstr "سۆرەپ تاشلىغاندا Ctrl كۇنۇپكىسىنى بېسىش زۆرۈر"
 
-#. i18n: ectx: property (toolTip), widget (QCheckBox, enableAlternateScrollingButton)
-#: widgets/EditProfileMousePage.ui:480
-#, kde-format
-msgid ""
-"Mouse scroll wheel will emulate up/down key presses in programs that use the "
-"Alternate Screen buffer (e.g. less)"
-msgstr ""
-"چاشقىنەك غالتىكى زاپاس ئېكران يىغلەكتىكى پىروگراممىدا ئۈستى/ئاستى يا ئوق "
-"كۇنۇپكىسى (مەسىلەن، less) نى تەقلىدلەيدۇ."
-
-#. i18n: ectx: property (text), widget (QCheckBox, enableAlternateScrollingButton)
-#: widgets/EditProfileMousePage.ui:483
-#, kde-format
-msgid "Enable Alternate Screen buffer scrolling"
-msgstr "زاپاس ئېكران يىغلەكتە سىيرىشنى قوزغىتىدۇ"
-
 #. i18n: ectx: property (toolTip), widget (QCheckBox, dropUrlsAsText)
-#: widgets/EditProfileMousePage.ui:490
+#: widgets/EditProfileMousePage.ui:512
 #, kde-format
 msgid ""
 "Always paste dropped files and URLs as text without offering move, copy and "
@@ -5513,13 +5594,13 @@ msgstr ""
 "يۆتكەش، كۆچۈرۈش ۋە ئۇلانما مەشغۇلاتى بىلەن تەمىنلىمەيدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, dropUrlsAsText)
-#: widgets/EditProfileMousePage.ui:493
+#: widgets/EditProfileMousePage.ui:515
 #, kde-format
 msgid "Disable drag && drop menu for files && URLs"
 msgstr "ھۆججەت ۋە تور ئادرېسىنىڭ سۆرەپ تاشلاش تىزىملىكىنى چەكلەيدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, enableMouseWheelZoomButton)
-#: widgets/EditProfileMousePage.ui:500
+#: widgets/EditProfileMousePage.ui:522
 #, kde-format
 msgid "Pressing Ctrl+scrollwheel will increase/decrease the text size."
 msgstr ""
@@ -5527,7 +5608,7 @@ msgstr ""
 "كىچىكلىتەلەيدۇ."
 
 #. i18n: ectx: property (text), widget (QCheckBox, enableMouseWheelZoomButton)
-#: widgets/EditProfileMousePage.ui:503
+#: widgets/EditProfileMousePage.ui:525
 #, kde-format
 msgid "Allow Ctrl+scrollwheel to zoom text size"
 msgstr ""
@@ -5535,7 +5616,7 @@ msgstr ""
 "تەڭشىيەلەيدۇ"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, allowColorFilters)
-#: widgets/EditProfileMousePage.ui:510
+#: widgets/EditProfileMousePage.ui:532
 #, kde-format
 msgid ""
 "When positioning the mouse over a hexadecimal color it will be displayed in "
@@ -5545,155 +5626,162 @@ msgstr ""
 "نۇر بەلگىسىنىڭ يېنىدىكى كاندۇكتا كۆرۈنىدۇ"
 
 #. i18n: ectx: property (text), widget (QCheckBox, allowColorFilters)
-#: widgets/EditProfileMousePage.ui:513
+#: widgets/EditProfileMousePage.ui:535
 #, kde-format
 msgid "Preview Colors on hover"
 msgstr "نىشانلانغاندا رەڭنى ئالدىن كۆزىتىدۇ"
 
-#. i18n: ectx: property (toolTip), widget (QCheckBox, allowMouseTrackingButton)
-#: widgets/EditProfileMousePage.ui:533
+#. i18n: ectx: property (toolTip), widget (QCheckBox, enableAlternateScrollingButton)
+#: widgets/EditProfileMousePage.ui:542
 #, kde-format
 msgid ""
-"Some terminal applications have mouse support, this allows them to get it by "
-"default. It can be toggled on/off while running as well."
+"Mouse scroll wheel will emulate up/down key presses in programs that use the "
+"Alternate Screen buffer (e.g. less)"
 msgstr ""
+"چاشقىنەك غالتىكى زاپاس ئېكران يىغلەكتىكى پىروگراممىدا ئۈستى/ئاستى يا ئوق "
+"كۇنۇپكىسى (مەسىلەن، less) نى تەقلىدلەيدۇ."
 
-#. i18n: ectx: property (text), widget (QCheckBox, allowMouseTrackingButton)
-#: widgets/EditProfileMousePage.ui:536
+#. i18n: ectx: property (text), widget (QCheckBox, enableAlternateScrollingButton)
+#: widgets/EditProfileMousePage.ui:545
 #, kde-format
-msgid "Allow terminal applications to handle clicks and drags"
-msgstr ""
-"تېرمىنال پىروگراممىسىنىڭ چېكىش ۋە سۆرەش مەشغۇلاتىنى بىر تەرەپ قىلىشىغا يول "
-"قويىدۇ"
+msgid "Enable Alternate Screen buffer scrolling"
+msgstr "زاپاس ئېكران يىغلەكتە سىيرىشنى قوزغىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QLabel, historySizeLabel)
-#: widgets/EditProfileScrollingPage.ui:25
+#: widgets/EditProfileScrollingPage.ui:19
 #, kde-format
 msgid "Scrollback:"
 msgstr "تارىخ خاتىرىسى:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
-#: widgets/EditProfileScrollingPage.ui:41
+#: widgets/EditProfileScrollingPage.ui:58
 #, kde-format
 msgid "Scroll Page Up/Down:"
 msgstr "بەتنى ئۈستى/ئاستى سىيرىلدۇرىدۇ:"
 
-#. i18n: ectx: property (text), widget (QCheckBox, highlightScrolledLinesButton)
-#: widgets/EditProfileScrollingPage.ui:51
-#, kde-format
-msgid "Highlight the lines coming into view"
-msgstr "كۆرۈنۈشكە كىرگەن قۇرنى يورۇتىدۇ"
-
-#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, markerSizeWidget)
-#: widgets/EditProfileScrollingPage.ui:58
-#, no-c-format, kde-format
-msgid " %"
-msgstr ""
-
-#. i18n: ectx: property (text), widget (QRadioButton, scrollBarHiddenButton)
-#: widgets/EditProfileScrollingPage.ui:74
-#, kde-format
-msgctxt "@option:radio Hide the scroll bar"
-msgid "Hidden"
-msgstr "يوشۇرۇن"
-
-#. i18n: ectx: property (text), widget (QLabel, labelMarkerSize)
-#: widgets/EditProfileScrollingPage.ui:84
-#, kde-format
-msgid "Size of each marker (as a percentage of scrollbar length):"
-msgstr "ھەر بىر بەلگىنىڭ چوڭلۇقى (سىيرىغۇچ بالداق ئۇزۇنلۇقىنىڭ پىرسەنتى):"
-
-#. i18n: ectx: property (text), widget (QLabel, label)
-#: widgets/EditProfileScrollingPage.ui:97
-#, kde-format
-msgid "Highlighting:"
-msgstr "يورۇتۇش:"
-
 #. i18n: ectx: property (toolTip), widget (QRadioButton, scrollHalfPage)
-#: widgets/EditProfileScrollingPage.ui:129
+#: widgets/EditProfileScrollingPage.ui:76
 #, kde-format
 msgid "Scroll the page the half height of window"
 msgstr "بەتنى يېرىم كۆزنەك ئېگىزلىكىدە سىيرىيدۇ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, scrollHalfPage)
-#: widgets/EditProfileScrollingPage.ui:132
+#: widgets/EditProfileScrollingPage.ui:79
 #, kde-format
 msgid "Half screen heigh&t"
 msgstr "يېرىم ئېكران ئېگىزلىكى(&T)"
 
-#. i18n: ectx: property (text), widget (QLabel, labelMarkerColor)
-#: widgets/EditProfileScrollingPage.ui:142
-#, kde-format
-msgid "Color of scrollbar markers:"
-msgstr "سىيرىغۇچ بالداق بەلگىسىنىڭ رەڭگى:"
-
-#. i18n: ectx: property (text), widget (QLabel, labelSearhcHighlighterColor)
-#: widgets/EditProfileScrollingPage.ui:168
-#, kde-format
-msgid "Color of scrollbar search highlighting lines:"
-msgstr "ئىزدىگەندە سىيرىغۇچ بالداق قۇر رەڭگىنى يورۇتىدۇ:"
-
-#. i18n: ectx: property (text), widget (QLabel, labelReflowLines)
-#: widgets/EditProfileScrollingPage.ui:181
-#, kde-format
-msgid "Reflow Lines:"
-msgstr "قۇرنى قايتا رەتلەيدۇ:"
-
 #. i18n: ectx: property (toolTip), widget (QRadioButton, scrollFullPage)
-#: widgets/EditProfileScrollingPage.ui:191
+#: widgets/EditProfileScrollingPage.ui:89
 #, kde-format
 msgid "Scroll the page the full height of window"
 msgstr "بەتنى تولۇق كۆزنەك ئېگىزلىكىدە سىيرىيدۇ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, scrollFullPage)
-#: widgets/EditProfileScrollingPage.ui:194
+#: widgets/EditProfileScrollingPage.ui:92
 #, kde-format
 msgid "F&ull screen height"
 msgstr "تولۇق ئېكران ئېگىزلىكى(&U)"
 
+#. i18n: ectx: property (text), widget (QLabel, labelSize)
+#: widgets/EditProfileScrollingPage.ui:126
+#, kde-format
+msgid "Scrollbar position:"
+msgstr "سىيرىغۇچ بالداق ئورنى:"
+
 #. i18n: ectx: property (toolTip), widget (QRadioButton, scrollBarRightButton)
-#: widgets/EditProfileScrollingPage.ui:215
+#: widgets/EditProfileScrollingPage.ui:138
 #, kde-format
 msgid "Show the scroll bar on the right side of the terminal window"
 msgstr "سىيرىغۇچ بالداقنى تېرمىنال كۆزنىكىنىڭ ئوڭ يېنىدا كۆرسىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, scrollBarRightButton)
-#: widgets/EditProfileScrollingPage.ui:218
+#: widgets/EditProfileScrollingPage.ui:141
 #, kde-format
 msgctxt "@option:radio Show scrollbar on the right side"
 msgid "Ri&ght side"
 msgstr "ئوڭ تەرەپ(&G)"
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, scrollBarLeftButton)
-#: widgets/EditProfileScrollingPage.ui:238
+#: widgets/EditProfileScrollingPage.ui:151
 #, kde-format
 msgid "Show the scroll bar on the left side of the terminal window"
 msgstr "سىيرىغۇچ بالداقنى تېرمىنال كۆزنىكىنىڭ سول يېنىدا كۆرسىتىدۇ"
 
 #. i18n: ectx: property (text), widget (QRadioButton, scrollBarLeftButton)
-#: widgets/EditProfileScrollingPage.ui:241
+#: widgets/EditProfileScrollingPage.ui:154
 #, kde-format
 msgctxt "@option:radio Show scrollbar on the left side"
 msgid "&Left side"
 msgstr "سول تەرەپ(&L)"
 
+#. i18n: ectx: property (text), widget (QRadioButton, scrollBarHiddenButton)
+#: widgets/EditProfileScrollingPage.ui:164
+#, kde-format
+msgctxt "@option:radio Hide the scroll bar"
+msgid "Hidden"
+msgstr "يوشۇرۇن"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/EditProfileScrollingPage.ui:198
+#, kde-format
+msgid "Highlighting:"
+msgstr "يورۇتۇش:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, highlightScrolledLinesButton)
+#: widgets/EditProfileScrollingPage.ui:208
+#, kde-format
+msgid "Highlight the lines coming into view"
+msgstr "كۆرۈنۈشكە كىرگەن قۇرنى يورۇتىدۇ"
+
+#. i18n: ectx: property (text), widget (QLabel, labelReflowLines)
+#: widgets/EditProfileScrollingPage.ui:221
+#, kde-format
+msgid "Reflow Lines:"
+msgstr "قۇرنى قايتا رەتلەيدۇ:"
+
 #. i18n: ectx: property (text), widget (QCheckBox, reflowLinesButton)
-#: widgets/EditProfileScrollingPage.ui:251
+#: widgets/EditProfileScrollingPage.ui:231
 #, kde-format
 msgid "Reflow lines when terminal resizes"
 msgstr "تېرمىنال چوڭلۇقى ئۆزگەرگەندە قۇرنى قايتا رەتلەيدۇ"
 
-#. i18n: ectx: property (text), widget (QLabel, labelSize)
-#: widgets/EditProfileScrollingPage.ui:280
+#. i18n: ectx: property (text), widget (QLabel, labelMarkerColor)
+#: widgets/EditProfileScrollingPage.ui:254
 #, kde-format
-msgid "Scrollbar position:"
-msgstr "سىيرىغۇچ بالداق ئورنى:"
+msgid "Color of scrollbar markers:"
+msgstr "سىيرىغۇچ بالداق بەلگىسىنىڭ رەڭگى:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelSearhcHighlighterColor)
+#: widgets/EditProfileScrollingPage.ui:264
+#, kde-format
+msgid "Color of scrollbar search highlighting lines:"
+msgstr "ئىزدىگەندە سىيرىغۇچ بالداق قۇر رەڭگىنى يورۇتىدۇ:"
 
 #. i18n: ectx: property (text), widget (QLabel, lableSearchHighlighterOpacity)
-#: widgets/EditProfileScrollingPage.ui:290
+#: widgets/EditProfileScrollingPage.ui:282
 #, kde-format
 msgid "Search highlighting line opacity:"
 msgstr "ئىزدىگەندە قۇرنىڭ غۇۋالىقىنى يورۇتىدۇ:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelMarkerSize)
+#: widgets/EditProfileScrollingPage.ui:305
+#, kde-format
+msgid "Size of each marker:"
+msgstr ""
+
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, markerSizeWidget)
+#: widgets/EditProfileScrollingPage.ui:314
+#, no-c-format, kde-format
+msgid " %"
+msgstr " %"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: widgets/EditProfileScrollingPage.ui:330
+#, fuzzy, kde-format
+#| msgid "Size of each marker (as a percentage of scrollbar length):"
+msgid "<i>Percentage of scrollbar length.</i>"
+msgstr "ھەر بىر بەلگىنىڭ چوڭلۇقى (سىيرىغۇچ بالداق ئۇزۇنلۇقىنىڭ پىرسەنتى):"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_5)
 #: widgets/EditProfileTabsPage.ui:43
@@ -5724,7 +5812,7 @@ msgstr "Konsole ئۇدا جىمجىت تۇرغان ۋاقىتنىڭ بوسۇغا
 msgctxt "@item number of lines"
 msgid "%v line"
 msgid_plural "%v lines"
-msgstr[0] ""
+msgstr[0] "%v قۇر"
 
 #: widgets/HistorySizeWidget.cpp:56
 #, kde-format
@@ -5748,6 +5836,10 @@ msgid ""
 "Konsole → Temporary Files</emphasis> to select the location of the temporary "
 "files."
 msgstr ""
+"بۇ تاللانمىنى ئىشلەتكەندە، تارىخ خاتىرىسى سانلىق مەلۇماتى شىفىرلانمىغان "
+"ۋاقىتلىق ھۆججەتكە يېزىلىدۇ. بۇ ۋاقىتلىق ھۆججەت Konsole ئادەتتىكىدەك "
+"يېپىلغاندا ئۆزلۈكىدىن ئۆچۈرۈلىدۇ.<nl/><emphasis>تەڭشەك ← Konsole سەپلىمە ← "
+"ۋاقىتلىق ھۆججەت</emphasis> ئارقىلىق ۋاقىتلىق ھۆججەتنىڭ ئورنى تاللىنىدۇ."
 
 #. i18n: ectx: property (toolTip), widget (QRadioButton, fixedSizeHistoryButton)
 #: widgets/HistorySizeWidget.ui:60
@@ -6099,7 +6191,10 @@ msgctxt ""
 "%1 is the type of container (e.g. Distrobox, Toolbox, Kapsule etc.), %2 its "
 "name"
 msgid "%1: %2"
-msgstr ""
+msgstr "%1: %2"
+
+#~ msgid "Badge Overlay Options"
+#~ msgstr "تارتۇق دەستىلەش تاللانمىسى"
 
 #~ msgctxt "@item:inmenu"
 #~ msgid "Case sensitive"
