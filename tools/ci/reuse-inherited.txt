@@ -2,10 +2,11 @@
 # SPDX-License-Identifier: CC0-1.0
 #
 # Licensing problems that tools/ci/reuse-check.py tolerates. Every entry was
-# inherited from upstream Konsole (c3cf096c4, possibly renamed since), where
+# inherited from upstream Konsole (possibly renamed since), where
 # `reuse lint` reports the same problem: files without copyright or licensing
 # information, and license texts that no file uses. Do not add Kmux files here;
 # give them SPDX tags or a REUSE.toml annotation instead.
+# Most entries came from c3cf096c4; later additions note their source below.
 LICENSES/LGPL-2.1-only.txt
 LICENSES/LGPL-3.0-only.txt
 LICENSES/LicenseRef-KDE-Accepted-LGPL.txt
@@ -75,6 +76,8 @@ doc/user/README.keyboard
 doc/user/README.linux.console
 doc/user/README.moreColors
 po/af/kmux.po
+# New upstream handbook translation, merged through 9f2abbe96.
+po/ar/docs/konsole/index.docbook
 po/ar/kmux.po
 po/ast/kmux.po
 po/az/kmux.po
